@@ -1,7 +1,7 @@
 {
   "version": 1,
   "publicationMode": "authorized-public-snapshots",
-  "preparedAt": "2026-11-30T23:24:42.239152+08:00",
+  "preparedAt": "2026-12-01T23:15:17+08:00",
   "datasets": [
     {
       "id": "finance",
@@ -123,11 +123,11 @@
       "file": "./health.json",
       "status": "ready",
       "coverage": "partial",
-      "generatedAt": "2026-11-30T23:16:29.904469+08:00",
-      "sourceAsOf": "2026-11-30T09:27:00+08:00",
-      "records": 5,
-      "bytes": 4873,
-      "sha256": "df5cbd8880cae8b7cf6acc546407494a17d75393eb89653943648c44a9d33455"
+      "generatedAt": "2026-12-01T23:14:27.304006+08:00",
+      "sourceAsOf": "2026-12-01T09:34:00+08:00",
+      "records": 6,
+      "bytes": 5242,
+      "sha256": "8d66c2f133fe07a38c676092b2c1ae054ad018297ec64712b986259c4f00d4f5"
     },
     {
       "id": "knowledge",
@@ -135,11 +135,11 @@
       "file": "./knowledge.json",
       "status": "ready",
       "coverage": "partial",
-      "generatedAt": "2026-11-30T23:16:29.904469+08:00",
-      "sourceAsOf": "2026-11-30T09:35:21+08:00",
+      "generatedAt": "2026-12-01T23:14:27.304006+08:00",
+      "sourceAsOf": "2026-12-01T09:33:51+08:00",
       "records": 6,
-      "bytes": 6055,
-      "sha256": "ea3a50a793ce55987fb52ee1659f4d42c28a6cad5373167c2723cc39878fb1e2"
+      "bytes": 6058,
+      "sha256": "37eb8e14eeb012d9ecb61991af1eb34713d83de987c9c17ffd5c1265325006ec"
     },
     {
       "id": "system",
@@ -147,11 +147,11 @@
       "file": "./system.json",
       "status": "ready",
       "coverage": "partial",
-      "generatedAt": "2026-11-30T23:16:29.904469+08:00",
-      "sourceAsOf": "2026-11-30T22:45:13.026716+08:00",
-      "records": 16,
-      "bytes": 11915,
-      "sha256": "c2e50f1c77f8353f54b55b541b88dda6bbfe7280de0d4313e1e0602159f3aaea"
+      "generatedAt": "2026-12-01T23:14:27.304006+08:00",
+      "sourceAsOf": "2026-12-01T22:47:05.514281+08:00",
+      "records": 17,
+      "bytes": 12505,
+      "sha256": "851f774c7a6ee9c8fa08272c516c872d29507e9f0e532c8112dbe138c167ed43"
     },
     {
       "id": "household-budget",
