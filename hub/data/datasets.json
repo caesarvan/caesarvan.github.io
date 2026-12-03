@@ -1,7 +1,7 @@
 {
   "version": 1,
   "publicationMode": "authorized-public-snapshots",
-  "preparedAt": "2026-12-02T23:34:50.894730+08:00",
+  "preparedAt": "2026-12-03T23:25:30+08:00",
   "datasets": [
     {
       "id": "finance",
@@ -123,11 +123,11 @@
       "file": "./health.json",
       "status": "ready",
       "coverage": "partial",
-      "generatedAt": "2026-12-02T23:18:13.152732+08:00",
-      "sourceAsOf": "2026-12-02T09:32:00+08:00",
+      "generatedAt": "2026-12-03T23:22:21.694028+08:00",
+      "sourceAsOf": "2026-12-03T09:30:00+08:00",
       "records": 6,
-      "bytes": 5323,
-      "sha256": "7d4a5aa3fd33b101edc2c8830dc834d433b7f80558fc9c9296eb357d3a5b9d57"
+      "bytes": 5515,
+      "sha256": "5e8bd376f4a3ec40a6e1f48db117fe200721c46b92fb5fc16a043e65f630a789"
     },
     {
       "id": "knowledge",
@@ -135,11 +135,11 @@
       "file": "./knowledge.json",
       "status": "ready",
       "coverage": "partial",
-      "generatedAt": "2026-12-02T23:18:13.152732+08:00",
-      "sourceAsOf": "2026-12-02T09:39:21+08:00",
+      "generatedAt": "2026-12-03T23:22:21.694028+08:00",
+      "sourceAsOf": "2026-12-03T09:43:14+08:00",
       "records": 6,
-      "bytes": 6053,
-      "sha256": "a1cb23edacc7dfb2b18d2342f83865e0137cba976f28b5fc2f473d2a47530c63"
+      "bytes": 6166,
+      "sha256": "4e9b5da7da93a369918f6721f621654b2a8e297b64e8f483de81b2f0a4a4e97d"
     },
     {
       "id": "system",
@@ -147,11 +147,11 @@
       "file": "./system.json",
       "status": "ready",
       "coverage": "partial",
-      "generatedAt": "2026-12-02T23:18:13.152732+08:00",
-      "sourceAsOf": "2026-12-02T23:15:27.919829+08:00",
-      "records": 18,
-      "bytes": 13101,
-      "sha256": "5dde55c494285961b76e5811368d3659e00b5925c17a34cfcd5dddd0095b203c"
+      "generatedAt": "2026-12-03T23:22:21.694028+08:00",
+      "sourceAsOf": "2026-12-03T23:14:37.635605+08:00",
+      "records": 19,
+      "bytes": 13739,
+      "sha256": "e9880404e7439a205d0dbe3608a2151c35a1150e1a00b12b41c92faee9389775"
     },
     {
       "id": "household-budget",
