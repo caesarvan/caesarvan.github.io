@@ -1,27 +1,27 @@
 {
   "version": 1,
   "publicationMode": "authorized-public-snapshots",
-  "preparedAt": "2026-12-04T23:21:33+08:00",
+  "preparedAt": "2026-12-04T23:34:32.199202+08:00",
   "datasets": [
     {
       "id": "finance",
       "type": "snapshot",
       "file": "./finance.json",
       "status": "ready",
-      "generatedAt": "2026-12-02T23:31:08+08:00",
+      "generatedAt": "2026-12-04T23:28:20+08:00",
       "records": 15249,
       "bytes": 9238920,
-      "sha256": "eb749ba01ec02728d0fe98cf2c4976b40027b12c4177773f90bd065582212f1e"
+      "sha256": "a17d4e6bc8fa27a7ff371d42004cd74e01b98fff8cb31c46f6b83bccb193856c"
     },
     {
       "id": "finance-unified",
       "type": "ledger",
       "file": "./finance-unified.json",
       "status": "ready",
-      "generatedAt": "2026-12-02T23:31:07+08:00",
-      "records": 32604,
-      "bytes": 3615,
-      "sha256": "15e02ed30e0d2220408fa4c29ca9c3a6cb0983796f5883e6d96274ff12d4c328"
+      "generatedAt": "2026-12-04T23:26:58+08:00",
+      "records": 33363,
+      "bytes": 3617,
+      "sha256": "a6123a830f99fae2a71f742fdb567721a81f157bb31b6981899a7a8748ff6e7b"
     },
     {
       "id": "webank",
