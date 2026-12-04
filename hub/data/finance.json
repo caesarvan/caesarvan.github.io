@@ -1,7 +1,7 @@
 {
   "surface": "dashboard",
   "title": "个人财务总览",
-  "generatedAt": "2026-12-04T23:28:20+08:00",
+  "generatedAt": "2026-12-05T06:11:25+08:00",
   "status": "reviewed",
   "buildStatus": "complete",
   "filters": [
@@ -549,7 +549,7 @@
           "account": "账户1",
           "amount": 168,
           "bank": "农业银行",
-          "category": "待分类消费",
+          "category": "家居家装",
           "cents": 16800,
           "currency": "CNY",
           "date": "2025-01-21",
@@ -561,7 +561,9 @@
           "natureLabel": "消费",
           "postingDate": "2025-01-21",
           "sourceCount": 1,
-          "sourceRefs": "S0039"
+          "sourceRefs": "S0039",
+          "categoryBeforeOrderReview": "待分类消费",
+          "categoryEvidence": "{\"basis\": \"根据已核实的商品或商户类别归类\", \"matchedTerm\": \"\", \"rule\": \"reviewed-category-decision\", \"reviewedAt\": \"2026-12-05T06:09:50.408885+08:00\"}"
         },
         {
           "account": "账户1",
@@ -843,7 +845,7 @@
           "account": "账户1",
           "amount": 5,
           "bank": "农业银行",
-          "category": "待分类消费",
+          "category": "生活服务",
           "cents": 500,
           "currency": "CNY",
           "date": "2025-01-25",
@@ -855,7 +857,9 @@
           "natureLabel": "消费",
           "postingDate": "2025-01-25",
           "sourceCount": 1,
-          "sourceRefs": "S0039"
+          "sourceRefs": "S0039",
+          "categoryBeforeOrderReview": "待分类消费",
+          "categoryEvidence": "{\"basis\": \"根据已核实的商品或商户类别归类\", \"matchedTerm\": \"\", \"rule\": \"reviewed-category-decision\", \"reviewedAt\": \"2026-12-05T06:09:50.408885+08:00\"}"
         },
         {
           "account": "账户1",
@@ -1086,7 +1090,7 @@
           "account": "账户1",
           "amount": 14.9,
           "bank": "农业银行",
-          "category": "待分类消费",
+          "category": "食品日用",
           "cents": 1490,
           "currency": "CNY",
           "date": "2025-01-27",
@@ -1098,7 +1102,9 @@
           "natureLabel": "消费",
           "postingDate": "2025-01-27",
           "sourceCount": 1,
-          "sourceRefs": "S0039"
+          "sourceRefs": "S0039",
+          "categoryBeforeOrderReview": "待分类消费",
+          "categoryEvidence": "{\"basis\": \"根据已核实的商品或商户类别归类\", \"matchedTerm\": \"\", \"rule\": \"reviewed-category-decision\", \"reviewedAt\": \"2026-12-05T06:09:50.408885+08:00\"}"
         },
         {
           "account": "账户1",
@@ -1706,7 +1712,7 @@
           "account": "账户1",
           "amount": 46,
           "bank": "农业银行",
-          "category": "待分类消费",
+          "category": "餐饮",
           "cents": 4600,
           "currency": "CNY",
           "date": "2025-02-01",
@@ -1718,7 +1724,9 @@
           "natureLabel": "消费",
           "postingDate": "2025-02-01",
           "sourceCount": 1,
-          "sourceRefs": "S0039"
+          "sourceRefs": "S0039",
+          "categoryBeforeOrderReview": "待分类消费",
+          "categoryEvidence": "{\"basis\": \"根据已核实的商品或商户类别归类\", \"matchedTerm\": \"\", \"rule\": \"reviewed-category-decision\", \"reviewedAt\": \"2026-12-05T06:09:50.408885+08:00\"}"
         },
         {
           "account": "账户1",
@@ -2378,7 +2386,7 @@
           "account": "账户1",
           "amount": 113.68,
           "bank": "农业银行",
-          "category": "待分类消费",
+          "category": "生活服务",
           "cents": 11368,
           "currency": "CNY",
           "date": "2025-02-06",
@@ -2390,7 +2398,9 @@
           "natureLabel": "消费",
           "postingDate": "2025-02-06",
           "sourceCount": 1,
-          "sourceRefs": "S0039"
+          "sourceRefs": "S0039",
+          "categoryBeforeOrderReview": "待分类消费",
+          "categoryEvidence": "{\"basis\": \"根据已核实的商品或商户类别归类\", \"matchedTerm\": \"\", \"rule\": \"reviewed-category-decision\", \"reviewedAt\": \"2026-12-05T06:09:50.408885+08:00\"}"
         },
         {
           "account": "账户1",
@@ -2432,7 +2442,7 @@
           "account": "账户1",
           "amount": 88.8,
           "bank": "农业银行",
-          "category": "待分类消费",
+          "category": "生活服务",
           "cents": 8880,
           "currency": "CNY",
           "date": "2025-02-06",
@@ -2444,7 +2454,9 @@
           "natureLabel": "消费",
           "postingDate": "2025-02-06",
           "sourceCount": 1,
-          "sourceRefs": "S0039"
+          "sourceRefs": "S0039",
+          "categoryBeforeOrderReview": "待分类消费",
+          "categoryEvidence": "{\"basis\": \"根据已核实的商品或商户类别归类\", \"matchedTerm\": \"\", \"rule\": \"reviewed-category-decision\", \"reviewedAt\": \"2026-12-05T06:09:50.408885+08:00\"}"
         },
         {
           "account": "账户1",
@@ -4370,7 +4382,7 @@
           "account": "账户1",
           "amount": 27,
           "bank": "农业银行",
-          "category": "待分类消费",
+          "category": "餐饮",
           "cents": 2700,
           "currency": "CNY",
           "date": "2025-02-23",
@@ -4382,7 +4394,9 @@
           "natureLabel": "消费",
           "postingDate": "2025-02-23",
           "sourceCount": 1,
-          "sourceRefs": "S0068"
+          "sourceRefs": "S0068",
+          "categoryBeforeOrderReview": "待分类消费",
+          "categoryEvidence": "{\"basis\": \"根据已核实的商品或商户类别归类\", \"matchedTerm\": \"\", \"rule\": \"reviewed-category-decision\", \"reviewedAt\": \"2026-12-05T06:09:50.408885+08:00\"}"
         },
         {
           "account": "账户1",
@@ -4498,7 +4512,7 @@
           "account": "账户1",
           "amount": 5,
           "bank": "农业银行",
-          "category": "待分类消费",
+          "category": "生活服务",
           "cents": 500,
           "currency": "CNY",
           "date": "2025-02-25",
@@ -4510,7 +4524,9 @@
           "natureLabel": "消费",
           "postingDate": "2025-02-25",
           "sourceCount": 1,
-          "sourceRefs": "S0068"
+          "sourceRefs": "S0068",
+          "categoryBeforeOrderReview": "待分类消费",
+          "categoryEvidence": "{\"basis\": \"根据已核实的商品或商户类别归类\", \"matchedTerm\": \"\", \"rule\": \"reviewed-category-decision\", \"reviewedAt\": \"2026-12-05T06:09:50.408885+08:00\"}"
         },
         {
           "account": "账户1",
@@ -6838,7 +6854,7 @@
           "account": "账户1",
           "amount": 5,
           "bank": "农业银行",
-          "category": "待分类消费",
+          "category": "生活服务",
           "cents": 500,
           "currency": "CNY",
           "date": "2025-03-28",
@@ -6850,7 +6866,9 @@
           "natureLabel": "消费",
           "postingDate": "2025-03-28",
           "sourceCount": 1,
-          "sourceRefs": "S0098"
+          "sourceRefs": "S0098",
+          "categoryBeforeOrderReview": "待分类消费",
+          "categoryEvidence": "{\"basis\": \"根据已核实的商品或商户类别归类\", \"matchedTerm\": \"\", \"rule\": \"reviewed-category-decision\", \"reviewedAt\": \"2026-12-05T06:09:50.408885+08:00\"}"
         },
         {
           "account": "账户1",
@@ -7108,7 +7126,7 @@
           "account": "账户1",
           "amount": 348,
           "bank": "农业银行",
-          "category": "待分类消费",
+          "category": "服饰鞋包",
           "cents": 34800,
           "currency": "CNY",
           "date": "2025-03-30",
@@ -7120,7 +7138,9 @@
           "natureLabel": "消费",
           "postingDate": "2025-03-30",
           "sourceCount": 1,
-          "sourceRefs": "S0098"
+          "sourceRefs": "S0098",
+          "categoryBeforeOrderReview": "待分类消费",
+          "categoryEvidence": "{\"basis\": \"根据已核实的商品或商户类别归类\", \"matchedTerm\": \"\", \"rule\": \"reviewed-category-decision\", \"reviewedAt\": \"2026-12-05T06:09:50.408885+08:00\"}"
         },
         {
           "account": "账户1",
@@ -7555,7 +7575,7 @@
           "account": "账户1",
           "amount": 61,
           "bank": "农业银行",
-          "category": "待分类消费",
+          "category": "餐饮",
           "cents": 6100,
           "currency": "CNY",
           "date": "2025-04-03",
@@ -7567,7 +7587,9 @@
           "natureLabel": "消费",
           "postingDate": "2025-04-03",
           "sourceCount": 1,
-          "sourceRefs": "S0098"
+          "sourceRefs": "S0098",
+          "categoryBeforeOrderReview": "待分类消费",
+          "categoryEvidence": "{\"basis\": \"根据已核实的商品或商户类别归类\", \"matchedTerm\": \"\", \"rule\": \"reviewed-category-decision\", \"reviewedAt\": \"2026-12-05T06:09:50.408885+08:00\"}"
         },
         {
           "account": "账户1",
@@ -8898,7 +8920,7 @@
           "account": "账户1",
           "amount": 52,
           "bank": "农业银行",
-          "category": "待分类消费",
+          "category": "餐饮",
           "cents": 5200,
           "currency": "CNY",
           "date": "2025-04-13",
@@ -8910,7 +8932,9 @@
           "natureLabel": "消费",
           "postingDate": "2025-04-13",
           "sourceCount": 1,
-          "sourceRefs": "S0098"
+          "sourceRefs": "S0098",
+          "categoryBeforeOrderReview": "待分类消费",
+          "categoryEvidence": "{\"basis\": \"根据已核实的商品或商户类别归类\", \"matchedTerm\": \"\", \"rule\": \"reviewed-category-decision\", \"reviewedAt\": \"2026-12-05T06:09:50.408885+08:00\"}"
         },
         {
           "account": "账户1",
@@ -10531,7 +10555,7 @@
           "account": "账户1",
           "amount": 5,
           "bank": "农业银行",
-          "category": "待分类消费",
+          "category": "生活服务",
           "cents": 500,
           "currency": "CNY",
           "date": "2025-04-28",
@@ -10543,7 +10567,9 @@
           "natureLabel": "消费",
           "postingDate": "2025-04-28",
           "sourceCount": 1,
-          "sourceRefs": "S0150"
+          "sourceRefs": "S0150",
+          "categoryBeforeOrderReview": "待分类消费",
+          "categoryEvidence": "{\"basis\": \"根据已核实的商品或商户类别归类\", \"matchedTerm\": \"\", \"rule\": \"reviewed-category-decision\", \"reviewedAt\": \"2026-12-05T06:09:50.408885+08:00\"}"
         },
         {
           "account": "账户1",
@@ -11828,7 +11854,7 @@
           "account": "账户1",
           "amount": 108,
           "bank": "农业银行",
-          "category": "待分类消费",
+          "category": "餐饮",
           "cents": 10800,
           "currency": "CNY",
           "date": "2025-05-09",
@@ -11840,7 +11866,9 @@
           "natureLabel": "消费",
           "postingDate": "2025-05-09",
           "sourceCount": 1,
-          "sourceRefs": "S0150"
+          "sourceRefs": "S0150",
+          "categoryBeforeOrderReview": "待分类消费",
+          "categoryEvidence": "{\"basis\": \"根据已核实的商品或商户类别归类\", \"matchedTerm\": \"\", \"rule\": \"reviewed-category-decision\", \"reviewedAt\": \"2026-12-05T06:09:50.408885+08:00\"}"
         },
         {
           "account": "账户1",
@@ -14683,7 +14711,7 @@
           "account": "账户1",
           "amount": 5,
           "bank": "农业银行",
-          "category": "待分类消费",
+          "category": "生活服务",
           "cents": 500,
           "currency": "CNY",
           "date": "2025-05-29",
@@ -14695,7 +14723,9 @@
           "natureLabel": "消费",
           "postingDate": "2025-05-29",
           "sourceCount": 1,
-          "sourceRefs": "S0194"
+          "sourceRefs": "S0194",
+          "categoryBeforeOrderReview": "待分类消费",
+          "categoryEvidence": "{\"basis\": \"根据已核实的商品或商户类别归类\", \"matchedTerm\": \"\", \"rule\": \"reviewed-category-decision\", \"reviewedAt\": \"2026-12-05T06:09:50.408885+08:00\"}"
         },
         {
           "account": "账户1",
@@ -14773,7 +14803,7 @@
           "account": "账户1",
           "amount": 38,
           "bank": "农业银行",
-          "category": "待分类消费",
+          "category": "餐饮",
           "cents": 3800,
           "currency": "CNY",
           "date": "2025-05-31",
@@ -14785,7 +14815,9 @@
           "natureLabel": "消费",
           "postingDate": "2025-05-31",
           "sourceCount": 1,
-          "sourceRefs": "S0194"
+          "sourceRefs": "S0194",
+          "categoryBeforeOrderReview": "待分类消费",
+          "categoryEvidence": "{\"basis\": \"根据已核实的商品或商户类别归类\", \"matchedTerm\": \"\", \"rule\": \"reviewed-category-decision\", \"reviewedAt\": \"2026-12-05T06:09:50.408885+08:00\"}"
         },
         {
           "account": "账户1",
@@ -15389,7 +15421,7 @@
           "account": "账户1",
           "amount": 38.9,
           "bank": "农业银行",
-          "category": "待分类消费",
+          "category": "餐饮",
           "cents": 3890,
           "currency": "CNY",
           "date": "2025-06-06",
@@ -15401,7 +15433,9 @@
           "natureLabel": "消费",
           "postingDate": "2025-06-06",
           "sourceCount": 1,
-          "sourceRefs": "S0194"
+          "sourceRefs": "S0194",
+          "categoryBeforeOrderReview": "待分类消费",
+          "categoryEvidence": "{\"basis\": \"根据已核实的商品或商户类别归类\", \"matchedTerm\": \"\", \"rule\": \"reviewed-category-decision\", \"reviewedAt\": \"2026-12-05T06:09:50.408885+08:00\"}"
         },
         {
           "account": "账户1",
@@ -16464,7 +16498,7 @@
           "account": "账户1",
           "amount": 22,
           "bank": "农业银行",
-          "category": "待分类消费",
+          "category": "餐饮",
           "cents": 2200,
           "currency": "CNY",
           "date": "2025-06-15",
@@ -16476,7 +16510,9 @@
           "natureLabel": "消费",
           "postingDate": "2025-06-15",
           "sourceCount": 1,
-          "sourceRefs": "S0194"
+          "sourceRefs": "S0194",
+          "categoryBeforeOrderReview": "待分类消费",
+          "categoryEvidence": "{\"basis\": \"根据已核实的商品或商户类别归类\", \"matchedTerm\": \"\", \"rule\": \"reviewed-category-decision\", \"reviewedAt\": \"2026-12-05T06:09:50.408885+08:00\"}"
         },
         {
           "account": "账户1",
@@ -17670,7 +17706,7 @@
           "account": "账户1",
           "amount": 250,
           "bank": "农业银行",
-          "category": "待分类消费",
+          "category": "休闲娱乐",
           "cents": 25000,
           "currency": "CNY",
           "date": "2025-06-27",
@@ -17682,7 +17718,9 @@
           "natureLabel": "消费",
           "postingDate": "2025-06-27",
           "sourceCount": 1,
-          "sourceRefs": "S0240"
+          "sourceRefs": "S0240",
+          "categoryBeforeOrderReview": "待分类消费",
+          "categoryEvidence": "{\"basis\": \"根据已核实的商品或商户类别归类\", \"matchedTerm\": \"\", \"rule\": \"reviewed-category-decision\", \"reviewedAt\": \"2026-12-05T06:09:50.408885+08:00\"}"
         },
         {
           "account": "账户1",
@@ -17940,7 +17978,7 @@
           "account": "账户1",
           "amount": 5,
           "bank": "农业银行",
-          "category": "待分类消费",
+          "category": "生活服务",
           "cents": 500,
           "currency": "CNY",
           "date": "2025-06-29",
@@ -17952,7 +17990,9 @@
           "natureLabel": "消费",
           "postingDate": "2025-06-29",
           "sourceCount": 1,
-          "sourceRefs": "S0240"
+          "sourceRefs": "S0240",
+          "categoryBeforeOrderReview": "待分类消费",
+          "categoryEvidence": "{\"basis\": \"根据已核实的商品或商户类别归类\", \"matchedTerm\": \"\", \"rule\": \"reviewed-category-decision\", \"reviewedAt\": \"2026-12-05T06:09:50.408885+08:00\"}"
         },
         {
           "account": "账户1",
@@ -21009,7 +21049,7 @@
           "account": "账户1",
           "amount": 5,
           "bank": "农业银行",
-          "category": "待分类消费",
+          "category": "生活服务",
           "cents": 500,
           "currency": "CNY",
           "date": "2025-07-30",
@@ -21021,7 +21061,9 @@
           "natureLabel": "消费",
           "postingDate": "2025-07-30",
           "sourceCount": 1,
-          "sourceRefs": "S0266"
+          "sourceRefs": "S0266",
+          "categoryBeforeOrderReview": "待分类消费",
+          "categoryEvidence": "{\"basis\": \"根据已核实的商品或商户类别归类\", \"matchedTerm\": \"\", \"rule\": \"reviewed-category-decision\", \"reviewedAt\": \"2026-12-05T06:09:50.408885+08:00\"}"
         },
         {
           "account": "账户1",
@@ -22305,7 +22347,7 @@
           "account": "账户1",
           "amount": 49,
           "bank": "农业银行",
-          "category": "待分类消费",
+          "category": "餐饮",
           "cents": 4900,
           "currency": "CNY",
           "date": "2025-08-09",
@@ -22317,7 +22359,9 @@
           "natureLabel": "消费",
           "postingDate": "2025-08-09",
           "sourceCount": 1,
-          "sourceRefs": "S0266"
+          "sourceRefs": "S0266",
+          "categoryBeforeOrderReview": "待分类消费",
+          "categoryEvidence": "{\"basis\": \"根据已核实的商品或商户类别归类\", \"matchedTerm\": \"\", \"rule\": \"reviewed-category-decision\", \"reviewedAt\": \"2026-12-05T06:09:50.408885+08:00\"}"
         },
         {
           "account": "账户1",
@@ -22989,7 +23033,7 @@
           "account": "账户1",
           "amount": 72,
           "bank": "农业银行",
-          "category": "待分类消费",
+          "category": "餐饮",
           "cents": 7200,
           "currency": "CNY",
           "date": "2025-08-16",
@@ -23001,7 +23045,9 @@
           "natureLabel": "消费",
           "postingDate": "2025-08-16",
           "sourceCount": 1,
-          "sourceRefs": "S0266"
+          "sourceRefs": "S0266",
+          "categoryBeforeOrderReview": "待分类消费",
+          "categoryEvidence": "{\"basis\": \"根据已核实的商品或商户类别归类\", \"matchedTerm\": \"\", \"rule\": \"reviewed-category-decision\", \"reviewedAt\": \"2026-12-05T06:09:50.408885+08:00\"}"
         },
         {
           "account": "账户1",
@@ -24250,7 +24296,7 @@
           "account": "账户1",
           "amount": 5,
           "bank": "农业银行",
-          "category": "待分类消费",
+          "category": "生活服务",
           "cents": 500,
           "currency": "CNY",
           "date": "2025-08-30",
@@ -24262,7 +24308,9 @@
           "natureLabel": "消费",
           "postingDate": "2025-08-30",
           "sourceCount": 1,
-          "sourceRefs": "S0293"
+          "sourceRefs": "S0293",
+          "categoryBeforeOrderReview": "待分类消费",
+          "categoryEvidence": "{\"basis\": \"根据已核实的商品或商户类别归类\", \"matchedTerm\": \"\", \"rule\": \"reviewed-category-decision\", \"reviewedAt\": \"2026-12-05T06:09:50.408885+08:00\"}"
         },
         {
           "account": "账户1",
@@ -24304,7 +24352,7 @@
           "account": "账户1",
           "amount": 22,
           "bank": "农业银行",
-          "category": "待分类消费",
+          "category": "餐饮",
           "cents": 2200,
           "currency": "CNY",
           "date": "2025-08-30",
@@ -24316,7 +24364,9 @@
           "natureLabel": "消费",
           "postingDate": "2025-08-30",
           "sourceCount": 1,
-          "sourceRefs": "S0293"
+          "sourceRefs": "S0293",
+          "categoryBeforeOrderReview": "待分类消费",
+          "categoryEvidence": "{\"basis\": \"根据已核实的商品或商户类别归类\", \"matchedTerm\": \"\", \"rule\": \"reviewed-category-decision\", \"reviewedAt\": \"2026-12-05T06:09:50.408885+08:00\"}"
         },
         {
           "account": "账户1",
@@ -24520,7 +24570,7 @@
           "account": "账户1",
           "amount": 132,
           "bank": "农业银行",
-          "category": "待分类消费",
+          "category": "餐饮",
           "cents": 13200,
           "currency": "CNY",
           "date": "2025-09-02",
@@ -24532,7 +24582,9 @@
           "natureLabel": "消费",
           "postingDate": "2025-09-02",
           "sourceCount": 1,
-          "sourceRefs": "S0293"
+          "sourceRefs": "S0293",
+          "categoryBeforeOrderReview": "待分类消费",
+          "categoryEvidence": "{\"basis\": \"根据已核实的商品或商户类别归类\", \"matchedTerm\": \"\", \"rule\": \"reviewed-category-decision\", \"reviewedAt\": \"2026-12-05T06:09:50.408885+08:00\"}"
         },
         {
           "account": "账户1",
@@ -27849,7 +27901,7 @@
           "account": "账户1",
           "amount": 5,
           "bank": "农业银行",
-          "category": "待分类消费",
+          "category": "生活服务",
           "cents": 500,
           "currency": "CNY",
           "date": "2025-09-30",
@@ -27861,7 +27913,9 @@
           "natureLabel": "消费",
           "postingDate": "2025-09-30",
           "sourceCount": 1,
-          "sourceRefs": "S0326"
+          "sourceRefs": "S0326",
+          "categoryBeforeOrderReview": "待分类消费",
+          "categoryEvidence": "{\"basis\": \"根据已核实的商品或商户类别归类\", \"matchedTerm\": \"\", \"rule\": \"reviewed-category-decision\", \"reviewedAt\": \"2026-12-05T06:09:50.408885+08:00\"}"
         },
         {
           "account": "账户1",
@@ -27887,7 +27941,7 @@
           "account": "账户1",
           "amount": 39,
           "bank": "农业银行",
-          "category": "待分类消费",
+          "category": "餐饮",
           "categoryOriginal": null,
           "cents": 3900,
           "currency": "CNY",
@@ -27901,7 +27955,9 @@
           "postingDate": "2025-10-01",
           "sourceCount": 2,
           "sourceRefs": "S0326, F0133",
-          "supplementNote": "已与 family-finance 唯一匹配，补充来源；金额与日期保留"
+          "supplementNote": "已与 family-finance 唯一匹配，补充来源；金额与日期保留",
+          "categoryBeforeOrderReview": "待分类消费",
+          "categoryEvidence": "{\"basis\": \"根据已核实的商品或商户类别归类\", \"matchedTerm\": \"\", \"rule\": \"reviewed-category-decision\", \"reviewedAt\": \"2026-12-05T06:09:50.408885+08:00\"}"
         },
         {
           "account": "账户2",
@@ -29616,7 +29672,7 @@
           "account": "账户1",
           "amount": 65,
           "bank": "农业银行",
-          "category": "待分类消费",
+          "category": "餐饮",
           "categoryOriginal": null,
           "cents": 6500,
           "currency": "CNY",
@@ -29630,7 +29686,9 @@
           "postingDate": "2025-10-11",
           "sourceCount": 2,
           "sourceRefs": "S0326, F0203",
-          "supplementNote": "已与 family-finance 唯一匹配，补充来源；金额与日期保留"
+          "supplementNote": "已与 family-finance 唯一匹配，补充来源；金额与日期保留",
+          "categoryBeforeOrderReview": "待分类消费",
+          "categoryEvidence": "{\"basis\": \"根据已核实的商品或商户类别归类\", \"matchedTerm\": \"\", \"rule\": \"reviewed-category-decision\", \"reviewedAt\": \"2026-12-05T06:09:50.408885+08:00\"}"
         },
         {
           "account": "账户1",
@@ -29692,7 +29750,7 @@
           "account": "账户1",
           "amount": 7.8,
           "bank": "农业银行",
-          "category": "待分类消费",
+          "category": "餐饮",
           "categoryOriginal": null,
           "cents": 780,
           "currency": "CNY",
@@ -29706,7 +29764,9 @@
           "postingDate": "2025-10-11",
           "sourceCount": 2,
           "sourceRefs": "S0326, F0204",
-          "supplementNote": "已与 family-finance 唯一匹配，补充来源；金额与日期保留"
+          "supplementNote": "已与 family-finance 唯一匹配，补充来源；金额与日期保留",
+          "categoryBeforeOrderReview": "待分类消费",
+          "categoryEvidence": "{\"basis\": \"根据已核实的商品或商户类别归类\", \"matchedTerm\": \"\", \"rule\": \"reviewed-category-decision\", \"reviewedAt\": \"2026-12-05T06:09:50.408885+08:00\"}"
         },
         {
           "account": "账户1",
@@ -30646,7 +30706,7 @@
           "account": "账户1",
           "amount": 5,
           "bank": "农业银行",
-          "category": "待分类消费",
+          "category": "生活服务",
           "cents": 500,
           "currency": "CNY",
           "date": "2025-10-31",
@@ -30658,7 +30718,9 @@
           "natureLabel": "消费",
           "postingDate": "2025-10-31",
           "sourceCount": 1,
-          "sourceRefs": "S0386"
+          "sourceRefs": "S0386",
+          "categoryBeforeOrderReview": "待分类消费",
+          "categoryEvidence": "{\"basis\": \"根据已核实的商品或商户类别归类\", \"matchedTerm\": \"\", \"rule\": \"reviewed-category-decision\", \"reviewedAt\": \"2026-12-05T06:09:50.408885+08:00\"}"
         },
         {
           "account": "账户1",
@@ -31884,7 +31946,7 @@
           "account": "账户1",
           "amount": 40,
           "bank": "农业银行",
-          "category": "待分类消费",
+          "category": "餐饮",
           "categoryOriginal": null,
           "cents": 4000,
           "currency": "CNY",
@@ -31898,7 +31960,9 @@
           "postingDate": "2025-11-29",
           "sourceCount": 2,
           "sourceRefs": "S0429, F0444",
-          "supplementNote": "已与 family-finance 唯一匹配，补充来源；金额与日期保留"
+          "supplementNote": "已与 family-finance 唯一匹配，补充来源；金额与日期保留",
+          "categoryBeforeOrderReview": "待分类消费",
+          "categoryEvidence": "{\"basis\": \"根据已核实的商品或商户类别归类\", \"matchedTerm\": \"\", \"rule\": \"reviewed-category-decision\", \"reviewedAt\": \"2026-12-05T06:09:50.408885+08:00\"}"
         },
         {
           "account": "账户1",
@@ -32002,7 +32066,7 @@
           "account": "账户1",
           "amount": 5,
           "bank": "农业银行",
-          "category": "待分类消费",
+          "category": "生活服务",
           "cents": 500,
           "currency": "CNY",
           "date": "2025-12-01",
@@ -32014,7 +32078,9 @@
           "natureLabel": "消费",
           "postingDate": "2025-12-01",
           "sourceCount": 1,
-          "sourceRefs": "S0429"
+          "sourceRefs": "S0429",
+          "categoryBeforeOrderReview": "待分类消费",
+          "categoryEvidence": "{\"basis\": \"根据已核实的商品或商户类别归类\", \"matchedTerm\": \"\", \"rule\": \"reviewed-category-decision\", \"reviewedAt\": \"2026-12-05T06:09:50.408885+08:00\"}"
         },
         {
           "account": "账户1",
@@ -33240,7 +33306,7 @@
           "account": "账户1",
           "amount": 37.71,
           "bank": "农业银行",
-          "category": "待分类消费",
+          "category": "餐饮",
           "categoryOriginal": null,
           "cents": 3771,
           "currency": "CNY",
@@ -33254,7 +33320,9 @@
           "postingDate": "2025-12-20",
           "sourceCount": 2,
           "sourceRefs": "S0475, F0550",
-          "supplementNote": "已与 family-finance 唯一匹配，补充来源；金额与日期保留"
+          "supplementNote": "已与 family-finance 唯一匹配，补充来源；金额与日期保留",
+          "categoryBeforeOrderReview": "待分类消费",
+          "categoryEvidence": "{\"basis\": \"根据已核实的商品或商户类别归类\", \"matchedTerm\": \"\", \"rule\": \"reviewed-category-decision\", \"reviewedAt\": \"2026-12-05T06:09:50.408885+08:00\"}"
         },
         {
           "account": "账户1",
@@ -33660,7 +33728,7 @@
           "account": "账户1",
           "amount": 5,
           "bank": "农业银行",
-          "category": "待分类消费",
+          "category": "生活服务",
           "cents": 500,
           "currency": "CNY",
           "date": "2026-01-01",
@@ -33672,7 +33740,9 @@
           "natureLabel": "消费",
           "postingDate": "2026-01-01",
           "sourceCount": 1,
-          "sourceRefs": "S0475"
+          "sourceRefs": "S0475",
+          "categoryBeforeOrderReview": "待分类消费",
+          "categoryEvidence": "{\"basis\": \"根据已核实的商品或商户类别归类\", \"matchedTerm\": \"\", \"rule\": \"reviewed-category-decision\", \"reviewedAt\": \"2026-12-05T06:09:50.408885+08:00\"}"
         },
         {
           "account": "账户1",
@@ -33768,7 +33838,7 @@
           "account": "账户1",
           "amount": 35.5,
           "bank": "农业银行",
-          "category": "待分类消费",
+          "category": "餐饮",
           "categoryOriginal": null,
           "cents": 3550,
           "currency": "CNY",
@@ -33782,7 +33852,9 @@
           "postingDate": "2026-01-02",
           "sourceCount": 2,
           "sourceRefs": "S0475, F0635",
-          "supplementNote": "已与 family-finance 唯一匹配，补充来源；金额与日期保留"
+          "supplementNote": "已与 family-finance 唯一匹配，补充来源；金额与日期保留",
+          "categoryBeforeOrderReview": "待分类消费",
+          "categoryEvidence": "{\"basis\": \"根据已核实的商品或商户类别归类\", \"matchedTerm\": \"\", \"rule\": \"reviewed-category-decision\", \"reviewedAt\": \"2026-12-05T06:09:50.408885+08:00\"}"
         },
         {
           "account": "账户1",
@@ -38007,7 +38079,7 @@
           "account": "账户1",
           "amount": 284,
           "bank": "农业银行",
-          "category": "待分类消费",
+          "category": "餐饮",
           "categoryOriginal": null,
           "cents": 28400,
           "currency": "CNY",
@@ -38021,7 +38093,9 @@
           "postingDate": "2026-04-30",
           "sourceCount": 3,
           "sourceRefs": "S0825, S1003, F1313",
-          "supplementNote": "已与 family-finance 唯一匹配，补充来源；金额与日期保留"
+          "supplementNote": "已与 family-finance 唯一匹配，补充来源；金额与日期保留",
+          "categoryBeforeOrderReview": "待分类消费",
+          "categoryEvidence": "{\"basis\": \"根据已核实的商品或商户类别归类\", \"matchedTerm\": \"\", \"rule\": \"reviewed-category-decision\", \"reviewedAt\": \"2026-12-05T06:09:50.408885+08:00\"}"
         },
         {
           "account": "账户1",
@@ -38107,7 +38181,7 @@
           "account": "账户1",
           "amount": 4.52,
           "bank": "农业银行",
-          "category": "待分类消费",
+          "category": "餐饮",
           "categoryOriginal": null,
           "cents": 452,
           "currency": "CNY",
@@ -38121,7 +38195,9 @@
           "postingDate": "2026-05-01",
           "sourceCount": 3,
           "sourceRefs": "S0825, S1003, F1330",
-          "supplementNote": "已与 family-finance 唯一匹配，补充来源；金额与日期保留"
+          "supplementNote": "已与 family-finance 唯一匹配，补充来源；金额与日期保留",
+          "categoryBeforeOrderReview": "待分类消费",
+          "categoryEvidence": "{\"basis\": \"根据已核实的商品或商户类别归类\", \"matchedTerm\": \"\", \"rule\": \"reviewed-category-decision\", \"reviewedAt\": \"2026-12-05T06:09:50.408885+08:00\"}"
         },
         {
           "account": "账户1",
@@ -38167,7 +38243,7 @@
           "account": "账户1",
           "amount": 26,
           "bank": "农业银行",
-          "category": "待分类消费",
+          "category": "餐饮",
           "categoryOriginal": null,
           "cents": 2600,
           "currency": "CNY",
@@ -38181,7 +38257,9 @@
           "postingDate": "2026-05-01",
           "sourceCount": 3,
           "sourceRefs": "S0825, S1003, F1331",
-          "supplementNote": "已与 family-finance 唯一匹配，补充来源；金额与日期保留"
+          "supplementNote": "已与 family-finance 唯一匹配，补充来源；金额与日期保留",
+          "categoryBeforeOrderReview": "待分类消费",
+          "categoryEvidence": "{\"basis\": \"根据已核实的商品或商户类别归类\", \"matchedTerm\": \"\", \"rule\": \"reviewed-category-decision\", \"reviewedAt\": \"2026-12-05T06:09:50.408885+08:00\"}"
         },
         {
           "account": "账户1",
@@ -38623,7 +38701,7 @@
           "account": "账户1",
           "amount": 515,
           "bank": "农业银行",
-          "category": "待分类消费",
+          "category": "餐饮",
           "categoryOriginal": null,
           "cents": 51500,
           "currency": "CNY",
@@ -38637,7 +38715,9 @@
           "postingDate": "2026-05-04",
           "sourceCount": 3,
           "sourceRefs": "S0825, S1003, F1345",
-          "supplementNote": "已与 family-finance 唯一匹配，补充来源；金额与日期保留"
+          "supplementNote": "已与 family-finance 唯一匹配，补充来源；金额与日期保留",
+          "categoryBeforeOrderReview": "待分类消费",
+          "categoryEvidence": "{\"basis\": \"根据已核实的商品或商户类别归类\", \"matchedTerm\": \"\", \"rule\": \"reviewed-category-decision\", \"reviewedAt\": \"2026-12-05T06:09:50.408885+08:00\"}"
         },
         {
           "account": "账户1",
@@ -38979,7 +39059,7 @@
           "account": "账户1",
           "amount": 5,
           "bank": "农业银行",
-          "category": "待分类消费",
+          "category": "生活服务",
           "categoryOriginal": null,
           "cents": 500,
           "currency": "CNY",
@@ -38993,7 +39073,9 @@
           "postingDate": "2026-05-05",
           "sourceCount": 3,
           "sourceRefs": "S0825, S1003, F1356",
-          "supplementNote": "已与 family-finance 唯一匹配，补充来源；金额与日期保留"
+          "supplementNote": "已与 family-finance 唯一匹配，补充来源；金额与日期保留",
+          "categoryBeforeOrderReview": "待分类消费",
+          "categoryEvidence": "{\"basis\": \"根据已核实的商品或商户类别归类\", \"matchedTerm\": \"\", \"rule\": \"reviewed-category-decision\", \"reviewedAt\": \"2026-12-05T06:09:50.408885+08:00\"}"
         },
         {
           "account": "账户3",
@@ -40894,7 +40976,7 @@
           "account": "账户1",
           "amount": 418,
           "bank": "农业银行",
-          "category": "待分类消费",
+          "category": "服饰鞋包",
           "categoryOriginal": null,
           "cents": 41800,
           "currency": "CNY",
@@ -40908,7 +40990,9 @@
           "postingDate": "2026-05-17",
           "sourceCount": 3,
           "sourceRefs": "S0893, S1004, F1437",
-          "supplementNote": "已与 family-finance 唯一匹配，补充来源；金额与日期保留"
+          "supplementNote": "已与 family-finance 唯一匹配，补充来源；金额与日期保留",
+          "categoryBeforeOrderReview": "待分类消费",
+          "categoryEvidence": "{\"basis\": \"根据已核实的商品或商户类别归类\", \"matchedTerm\": \"\", \"rule\": \"reviewed-category-decision\", \"reviewedAt\": \"2026-12-05T06:09:50.408885+08:00\"}"
         },
         {
           "account": "账户1",
@@ -42731,7 +42815,7 @@
           "account": "账户1",
           "amount": 28,
           "bank": "农业银行",
-          "category": "待分类消费",
+          "category": "餐饮",
           "categoryOriginal": null,
           "cents": 2800,
           "currency": "CNY",
@@ -42745,7 +42829,9 @@
           "postingDate": "2026-05-28",
           "sourceCount": 3,
           "sourceRefs": "S0893, S1004, F1514",
-          "supplementNote": "已与 family-finance 唯一匹配，补充来源；金额与日期保留"
+          "supplementNote": "已与 family-finance 唯一匹配，补充来源；金额与日期保留",
+          "categoryBeforeOrderReview": "待分类消费",
+          "categoryEvidence": "{\"basis\": \"根据已核实的商品或商户类别归类\", \"matchedTerm\": \"\", \"rule\": \"reviewed-category-decision\", \"reviewedAt\": \"2026-12-05T06:09:50.408885+08:00\"}"
         },
         {
           "account": "账户1",
@@ -42971,7 +43057,7 @@
           "account": "账户1",
           "amount": 36.18,
           "bank": "农业银行",
-          "category": "待分类消费",
+          "category": "餐饮",
           "categoryOriginal": null,
           "cents": 3618,
           "currency": "CNY",
@@ -42985,7 +43071,9 @@
           "postingDate": "2026-05-31",
           "sourceCount": 3,
           "sourceRefs": "S0893, S1004, F1523",
-          "supplementNote": "已与 family-finance 唯一匹配，补充来源；金额与日期保留"
+          "supplementNote": "已与 family-finance 唯一匹配，补充来源；金额与日期保留",
+          "categoryBeforeOrderReview": "待分类消费",
+          "categoryEvidence": "{\"basis\": \"根据已核实的商品或商户类别归类\", \"matchedTerm\": \"\", \"rule\": \"reviewed-category-decision\", \"reviewedAt\": \"2026-12-05T06:09:50.408885+08:00\"}"
         },
         {
           "account": "账户1",
@@ -43416,7 +43504,7 @@
           "account": "账户1",
           "amount": 54,
           "bank": "农业银行",
-          "category": "待分类消费",
+          "category": "餐饮",
           "categoryOriginal": null,
           "cents": 5400,
           "currency": "CNY",
@@ -43430,7 +43518,9 @@
           "postingDate": "2026-06-04",
           "sourceCount": 3,
           "sourceRefs": "S0893, S1004, F1545",
-          "supplementNote": "已与 family-finance 唯一匹配，补充来源；金额与日期保留"
+          "supplementNote": "已与 family-finance 唯一匹配，补充来源；金额与日期保留",
+          "categoryBeforeOrderReview": "待分类消费",
+          "categoryEvidence": "{\"basis\": \"根据已核实的商品或商户类别归类\", \"matchedTerm\": \"\", \"rule\": \"reviewed-category-decision\", \"reviewedAt\": \"2026-12-05T06:09:50.408885+08:00\"}"
         },
         {
           "account": "账户1",
@@ -43572,7 +43662,7 @@
           "account": "账户1",
           "amount": 5,
           "bank": "农业银行",
-          "category": "待分类消费",
+          "category": "生活服务",
           "categoryOriginal": null,
           "cents": 500,
           "currency": "CNY",
@@ -43586,7 +43676,9 @@
           "postingDate": "2026-06-05",
           "sourceCount": 3,
           "sourceRefs": "S0893, S1004, F1548",
-          "supplementNote": "已与 family-finance 唯一匹配，补充来源；金额与日期保留"
+          "supplementNote": "已与 family-finance 唯一匹配，补充来源；金额与日期保留",
+          "categoryBeforeOrderReview": "待分类消费",
+          "categoryEvidence": "{\"basis\": \"根据已核实的商品或商户类别归类\", \"matchedTerm\": \"\", \"rule\": \"reviewed-category-decision\", \"reviewedAt\": \"2026-12-05T06:09:50.408885+08:00\"}"
         },
         {
           "account": "账户1",
@@ -43901,7 +43993,7 @@
           "account": "账户1",
           "amount": 189.85,
           "bank": "农业银行",
-          "category": "待分类消费",
+          "category": "食品日用",
           "categoryOriginal": null,
           "cents": 18985,
           "currency": "CNY",
@@ -43915,7 +44007,9 @@
           "postingDate": "2026-06-07",
           "sourceCount": 3,
           "sourceRefs": "S0893, S1004, F1568",
-          "supplementNote": "已与 family-finance 唯一匹配，补充来源；金额与日期保留"
+          "supplementNote": "已与 family-finance 唯一匹配，补充来源；金额与日期保留",
+          "categoryBeforeOrderReview": "待分类消费",
+          "categoryEvidence": "{\"basis\": \"根据已核实的商品或商户类别归类\", \"matchedTerm\": \"\", \"rule\": \"reviewed-category-decision\", \"reviewedAt\": \"2026-12-05T06:09:50.408885+08:00\"}"
         },
         {
           "account": "账户1",
@@ -44906,7 +45000,7 @@
           "account": "账户1",
           "amount": 32.8,
           "bank": "农业银行",
-          "category": "待分类消费",
+          "category": "餐饮",
           "categoryOriginal": null,
           "cents": 3280,
           "currency": "CNY",
@@ -44920,7 +45014,9 @@
           "postingDate": "2026-06-13",
           "sourceCount": 3,
           "sourceRefs": "S0893, S1004, F1611",
-          "supplementNote": "已与 family-finance 唯一匹配，补充来源；金额与日期保留"
+          "supplementNote": "已与 family-finance 唯一匹配，补充来源；金额与日期保留",
+          "categoryBeforeOrderReview": "待分类消费",
+          "categoryEvidence": "{\"basis\": \"根据已核实的商品或商户类别归类\", \"matchedTerm\": \"\", \"rule\": \"reviewed-category-decision\", \"reviewedAt\": \"2026-12-05T06:09:50.408885+08:00\"}"
         },
         {
           "account": "账户1",
@@ -45108,7 +45204,7 @@
           "account": "账户1",
           "amount": 155,
           "bank": "农业银行",
-          "category": "待分类消费",
+          "category": "餐饮",
           "categoryOriginal": null,
           "cents": 15500,
           "currency": "CNY",
@@ -45122,7 +45218,9 @@
           "postingDate": "2026-06-14",
           "sourceCount": 3,
           "sourceRefs": "S0893, S1004, F1614",
-          "supplementNote": "已与 family-finance 唯一匹配，补充来源；金额与日期保留"
+          "supplementNote": "已与 family-finance 唯一匹配，补充来源；金额与日期保留",
+          "categoryBeforeOrderReview": "待分类消费",
+          "categoryEvidence": "{\"basis\": \"根据已核实的商品或商户类别归类\", \"matchedTerm\": \"\", \"rule\": \"reviewed-category-decision\", \"reviewedAt\": \"2026-12-05T06:09:50.408885+08:00\"}"
         },
         {
           "account": "账户1",
@@ -45176,7 +45274,7 @@
           "account": "账户1",
           "amount": 30,
           "bank": "农业银行",
-          "category": "待分类消费",
+          "category": "餐饮",
           "categoryOriginal": null,
           "cents": 3000,
           "currency": "CNY",
@@ -45190,13 +45288,15 @@
           "postingDate": "2026-06-14",
           "sourceCount": 3,
           "sourceRefs": "S0893, S1004, F1624",
-          "supplementNote": "已与 family-finance 唯一匹配，补充来源；金额与日期保留"
+          "supplementNote": "已与 family-finance 唯一匹配，补充来源；金额与日期保留",
+          "categoryBeforeOrderReview": "待分类消费",
+          "categoryEvidence": "{\"basis\": \"根据已核实的商品或商户类别归类\", \"matchedTerm\": \"\", \"rule\": \"reviewed-category-decision\", \"reviewedAt\": \"2026-12-05T06:09:50.408885+08:00\"}"
         },
         {
           "account": "账户1",
           "amount": 125,
           "bank": "农业银行",
-          "category": "待分类消费",
+          "category": "餐饮",
           "categoryOriginal": null,
           "cents": 12500,
           "currency": "CNY",
@@ -45210,7 +45310,9 @@
           "postingDate": "2026-06-14",
           "sourceCount": 3,
           "sourceRefs": "S0893, S1004, F1623",
-          "supplementNote": "已与 family-finance 唯一匹配，补充来源；金额与日期保留"
+          "supplementNote": "已与 family-finance 唯一匹配，补充来源；金额与日期保留",
+          "categoryBeforeOrderReview": "待分类消费",
+          "categoryEvidence": "{\"basis\": \"根据已核实的商品或商户类别归类\", \"matchedTerm\": \"\", \"rule\": \"reviewed-category-decision\", \"reviewedAt\": \"2026-12-05T06:09:50.408885+08:00\"}"
         },
         {
           "account": "账户1",
@@ -45236,7 +45338,7 @@
           "account": "账户1",
           "amount": 22,
           "bank": "农业银行",
-          "category": "待分类消费",
+          "category": "餐饮",
           "categoryOriginal": null,
           "cents": 2200,
           "currency": "CNY",
@@ -45250,7 +45352,9 @@
           "postingDate": "2026-06-14",
           "sourceCount": 3,
           "sourceRefs": "S0893, S1004, F1626",
-          "supplementNote": "已与 family-finance 唯一匹配，补充来源；金额与日期保留"
+          "supplementNote": "已与 family-finance 唯一匹配，补充来源；金额与日期保留",
+          "categoryBeforeOrderReview": "待分类消费",
+          "categoryEvidence": "{\"basis\": \"根据已核实的商品或商户类别归类\", \"matchedTerm\": \"\", \"rule\": \"reviewed-category-decision\", \"reviewedAt\": \"2026-12-05T06:09:50.408885+08:00\"}"
         },
         {
           "account": "账户1",
@@ -45394,7 +45498,7 @@
           "account": "账户3",
           "amount": 47.54,
           "bank": "农业银行",
-          "category": "待分类消费",
+          "category": "餐饮",
           "categoryOriginal": null,
           "cents": 4754,
           "currency": "CNY",
@@ -45408,7 +45512,9 @@
           "postingDate": "2026-06-15",
           "sourceCount": 3,
           "sourceRefs": "S0893, S1004, F1628",
-          "supplementNote": "已与 family-finance 唯一匹配，补充来源；金额与日期保留"
+          "supplementNote": "已与 family-finance 唯一匹配，补充来源；金额与日期保留",
+          "categoryBeforeOrderReview": "待分类消费",
+          "categoryEvidence": "{\"basis\": \"根据已核实的商品或商户类别归类\", \"matchedTerm\": \"\", \"rule\": \"reviewed-category-decision\", \"reviewedAt\": \"2026-12-05T06:09:50.408885+08:00\"}"
         },
         {
           "account": "账户1",
@@ -45897,7 +46003,7 @@
           "account": "账户1",
           "amount": 50,
           "bank": "农业银行",
-          "category": "待分类消费",
+          "category": "休闲娱乐",
           "categoryOriginal": null,
           "cents": 5000,
           "currency": "CNY",
@@ -45911,7 +46017,9 @@
           "postingDate": "2026-06-18",
           "sourceCount": 3,
           "sourceRefs": "S1035, S1005, F1654",
-          "supplementNote": "已与 family-finance 唯一匹配，补充来源；金额与日期保留"
+          "supplementNote": "已与 family-finance 唯一匹配，补充来源；金额与日期保留",
+          "categoryBeforeOrderReview": "待分类消费",
+          "categoryEvidence": "{\"basis\": \"根据已核实的商品或商户类别归类\", \"matchedTerm\": \"\", \"rule\": \"reviewed-category-decision\", \"reviewedAt\": \"2026-12-05T06:09:50.408885+08:00\"}"
         },
         {
           "account": "账户1",
@@ -45995,7 +46103,7 @@
           "account": "账户3",
           "amount": 41.02,
           "bank": "农业银行",
-          "category": "待分类消费",
+          "category": "餐饮",
           "categoryOriginal": null,
           "cents": 4102,
           "currency": "CNY",
@@ -46009,7 +46117,9 @@
           "postingDate": "2026-06-18",
           "sourceCount": 3,
           "sourceRefs": "S1035, S1005, F1647",
-          "supplementNote": "已与 family-finance 唯一匹配，补充来源；金额与日期保留"
+          "supplementNote": "已与 family-finance 唯一匹配，补充来源；金额与日期保留",
+          "categoryBeforeOrderReview": "待分类消费",
+          "categoryEvidence": "{\"basis\": \"根据已核实的商品或商户类别归类\", \"matchedTerm\": \"\", \"rule\": \"reviewed-category-decision\", \"reviewedAt\": \"2026-12-05T06:09:50.408885+08:00\"}"
         },
         {
           "account": "账户3",
@@ -46171,7 +46281,7 @@
           "account": "账户3",
           "amount": 48.4,
           "bank": "农业银行",
-          "category": "待分类消费",
+          "category": "食品日用",
           "categoryOriginal": null,
           "cents": 4840,
           "currency": "CNY",
@@ -46185,7 +46295,9 @@
           "postingDate": "2026-06-19",
           "sourceCount": 3,
           "sourceRefs": "S1035, S1005, F1662",
-          "supplementNote": "已与 family-finance 唯一匹配，补充来源；金额与日期保留"
+          "supplementNote": "已与 family-finance 唯一匹配，补充来源；金额与日期保留",
+          "categoryBeforeOrderReview": "待分类消费",
+          "categoryEvidence": "{\"basis\": \"根据已核实的商品或商户类别归类\", \"matchedTerm\": \"\", \"rule\": \"reviewed-category-decision\", \"reviewedAt\": \"2026-12-05T06:09:50.408885+08:00\"}"
         },
         {
           "account": "账户1",
@@ -46494,7 +46606,7 @@
           "account": "账户3",
           "amount": 34.2,
           "bank": "农业银行",
-          "category": "待分类消费",
+          "category": "餐饮",
           "categoryOriginal": null,
           "cents": 3420,
           "currency": "CNY",
@@ -46508,7 +46620,9 @@
           "postingDate": "2026-06-20",
           "sourceCount": 3,
           "sourceRefs": "S1035, S1005, F1677",
-          "supplementNote": "已与 family-finance 唯一匹配，补充来源；金额与日期保留"
+          "supplementNote": "已与 family-finance 唯一匹配，补充来源；金额与日期保留",
+          "categoryBeforeOrderReview": "待分类消费",
+          "categoryEvidence": "{\"basis\": \"根据已核实的商品或商户类别归类\", \"matchedTerm\": \"\", \"rule\": \"reviewed-category-decision\", \"reviewedAt\": \"2026-12-05T06:09:50.408885+08:00\"}"
         },
         {
           "account": "账户3",
@@ -46534,7 +46648,7 @@
           "account": "账户3",
           "amount": 45,
           "bank": "农业银行",
-          "category": "待分类消费",
+          "category": "餐饮",
           "categoryOriginal": null,
           "cents": 4500,
           "currency": "CNY",
@@ -46548,7 +46662,9 @@
           "postingDate": "2026-06-20",
           "sourceCount": 3,
           "sourceRefs": "S1035, S1005, F1679",
-          "supplementNote": "已与 family-finance 唯一匹配，补充来源；金额与日期保留"
+          "supplementNote": "已与 family-finance 唯一匹配，补充来源；金额与日期保留",
+          "categoryBeforeOrderReview": "待分类消费",
+          "categoryEvidence": "{\"basis\": \"根据已核实的商品或商户类别归类\", \"matchedTerm\": \"\", \"rule\": \"reviewed-category-decision\", \"reviewedAt\": \"2026-12-05T06:09:50.408885+08:00\"}"
         },
         {
           "account": "账户1",
@@ -47087,7 +47203,7 @@
           "account": "账户3",
           "amount": 12.9,
           "bank": "农业银行",
-          "category": "待分类消费",
+          "category": "餐饮",
           "categoryOriginal": null,
           "cents": 1290,
           "currency": "CNY",
@@ -47101,7 +47217,9 @@
           "postingDate": "2026-06-23",
           "sourceCount": 3,
           "sourceRefs": "S1035, S1005, F1704",
-          "supplementNote": "已与 family-finance 唯一匹配，补充来源；金额与日期保留"
+          "supplementNote": "已与 family-finance 唯一匹配，补充来源；金额与日期保留",
+          "categoryBeforeOrderReview": "待分类消费",
+          "categoryEvidence": "{\"basis\": \"根据已核实的商品或商户类别归类\", \"matchedTerm\": \"\", \"rule\": \"reviewed-category-decision\", \"reviewedAt\": \"2026-12-05T06:09:50.408885+08:00\"}"
         },
         {
           "account": "账户1",
@@ -47145,7 +47263,7 @@
           "account": "账户1",
           "amount": 25,
           "bank": "农业银行",
-          "category": "待分类消费",
+          "category": "休闲娱乐",
           "categoryOriginal": null,
           "cents": 2500,
           "currency": "CNY",
@@ -47159,13 +47277,15 @@
           "postingDate": "2026-06-24",
           "sourceCount": 3,
           "sourceRefs": "S1035, S1005, F1720",
-          "supplementNote": "已与 family-finance 唯一匹配，补充来源；金额与日期保留"
+          "supplementNote": "已与 family-finance 唯一匹配，补充来源；金额与日期保留",
+          "categoryBeforeOrderReview": "待分类消费",
+          "categoryEvidence": "{\"basis\": \"根据已核实的商品或商户类别归类\", \"matchedTerm\": \"\", \"rule\": \"reviewed-category-decision\", \"reviewedAt\": \"2026-12-05T06:09:50.408885+08:00\"}"
         },
         {
           "account": "账户3",
           "amount": 36.71,
           "bank": "农业银行",
-          "category": "待分类消费",
+          "category": "餐饮",
           "categoryOriginal": null,
           "cents": 3671,
           "currency": "CNY",
@@ -47179,7 +47299,9 @@
           "postingDate": "2026-06-24",
           "sourceCount": 3,
           "sourceRefs": "S1035, S1005, F1710",
-          "supplementNote": "已与 family-finance 唯一匹配，补充来源；金额与日期保留"
+          "supplementNote": "已与 family-finance 唯一匹配，补充来源；金额与日期保留",
+          "categoryBeforeOrderReview": "待分类消费",
+          "categoryEvidence": "{\"basis\": \"根据已核实的商品或商户类别归类\", \"matchedTerm\": \"\", \"rule\": \"reviewed-category-decision\", \"reviewedAt\": \"2026-12-05T06:09:50.408885+08:00\"}"
         },
         {
           "account": "账户1",
@@ -47400,7 +47522,7 @@
           "account": "账户1",
           "amount": 420,
           "bank": "农业银行",
-          "category": "购物",
+          "category": "医疗健康",
           "categoryOriginal": null,
           "cents": 42000,
           "currency": "CNY",
@@ -47417,7 +47539,9 @@
           "purchasePurpose": "【预约留药】诺和盈 司美格鲁肽注射液3ml(1.34mg/ml)/支/盒",
           "sourceCount": 3,
           "sourceRefs": "S1035, S1005, F1726",
-          "supplementNote": "已与 family-finance 唯一匹配，补充来源；金额与日期保留"
+          "supplementNote": "已与 family-finance 唯一匹配，补充来源；金额与日期保留",
+          "categoryBeforeOrderReview": "购物",
+          "categoryEvidence": "{\"basis\": \"根据已核实的商品或商户类别归类\", \"matchedTerm\": \"\", \"rule\": \"reviewed-category-decision\", \"reviewedAt\": \"2026-12-05T06:09:50.408885+08:00\"}"
         },
         {
           "account": "账户1",
@@ -48131,7 +48255,7 @@
           "account": "账户3",
           "amount": 14,
           "bank": "农业银行",
-          "category": "待分类消费",
+          "category": "休闲娱乐",
           "categoryOriginal": null,
           "cents": 1400,
           "currency": "CNY",
@@ -48145,7 +48269,9 @@
           "postingDate": "2026-06-28",
           "sourceCount": 3,
           "sourceRefs": "S1035, S1005, F1757",
-          "supplementNote": "已与 family-finance 唯一匹配，补充来源；金额与日期保留"
+          "supplementNote": "已与 family-finance 唯一匹配，补充来源；金额与日期保留",
+          "categoryBeforeOrderReview": "待分类消费",
+          "categoryEvidence": "{\"basis\": \"根据已核实的商品或商户类别归类\", \"matchedTerm\": \"\", \"rule\": \"reviewed-category-decision\", \"reviewedAt\": \"2026-12-05T06:09:50.408885+08:00\"}"
         },
         {
           "account": "账户1",
@@ -48231,7 +48357,7 @@
           "account": "账户3",
           "amount": 1,
           "bank": "农业银行",
-          "category": "待分类消费",
+          "category": "生活服务",
           "categoryOriginal": null,
           "cents": 100,
           "currency": "CNY",
@@ -48245,7 +48371,9 @@
           "postingDate": "2026-06-28",
           "sourceCount": 3,
           "sourceRefs": "S1035, S1005, F1755",
-          "supplementNote": "已与 family-finance 唯一匹配，补充来源；金额与日期保留"
+          "supplementNote": "已与 family-finance 唯一匹配，补充来源；金额与日期保留",
+          "categoryBeforeOrderReview": "待分类消费",
+          "categoryEvidence": "{\"basis\": \"根据已核实的商品或商户类别归类\", \"matchedTerm\": \"\", \"rule\": \"reviewed-category-decision\", \"reviewedAt\": \"2026-12-05T06:09:50.408885+08:00\"}"
         },
         {
           "account": "账户1",
@@ -48392,7 +48520,7 @@
           "account": "账户3",
           "amount": 8.87,
           "bank": "农业银行",
-          "category": "待分类消费",
+          "category": "餐饮",
           "categoryOriginal": null,
           "cents": 887,
           "currency": "CNY",
@@ -48406,7 +48534,9 @@
           "postingDate": "2026-06-29",
           "sourceCount": 3,
           "sourceRefs": "S1035, S1005, F1772",
-          "supplementNote": "已与 family-finance 唯一匹配，补充来源；金额与日期保留"
+          "supplementNote": "已与 family-finance 唯一匹配，补充来源；金额与日期保留",
+          "categoryBeforeOrderReview": "待分类消费",
+          "categoryEvidence": "{\"basis\": \"根据已核实的商品或商户类别归类\", \"matchedTerm\": \"\", \"rule\": \"reviewed-category-decision\", \"reviewedAt\": \"2026-12-05T06:09:50.408885+08:00\"}"
         },
         {
           "account": "账户1",
@@ -48640,7 +48770,7 @@
           "account": "账户3",
           "amount": 22,
           "bank": "农业银行",
-          "category": "待分类消费",
+          "category": "餐饮",
           "categoryOriginal": null,
           "cents": 2200,
           "currency": "CNY",
@@ -48654,7 +48784,9 @@
           "postingDate": "2026-06-29",
           "sourceCount": 3,
           "sourceRefs": "S1035, S1005, F1776",
-          "supplementNote": "已与 family-finance 唯一匹配，补充来源；金额与日期保留"
+          "supplementNote": "已与 family-finance 唯一匹配，补充来源；金额与日期保留",
+          "categoryBeforeOrderReview": "待分类消费",
+          "categoryEvidence": "{\"basis\": \"根据已核实的商品或商户类别归类\", \"matchedTerm\": \"\", \"rule\": \"reviewed-category-decision\", \"reviewedAt\": \"2026-12-05T06:09:50.408885+08:00\"}"
         },
         {
           "account": "账户1",
@@ -48780,7 +48912,7 @@
           "account": "账户3",
           "amount": 78,
           "bank": "农业银行",
-          "category": "待分类消费",
+          "category": "餐饮",
           "categoryOriginal": null,
           "cents": 7800,
           "currency": "CNY",
@@ -48794,7 +48926,9 @@
           "postingDate": "2026-06-30",
           "sourceCount": 3,
           "sourceRefs": "S1035, S1005, F1790",
-          "supplementNote": "已与 family-finance 唯一匹配，补充来源；金额与日期保留"
+          "supplementNote": "已与 family-finance 唯一匹配，补充来源；金额与日期保留",
+          "categoryBeforeOrderReview": "待分类消费",
+          "categoryEvidence": "{\"basis\": \"根据已核实的商品或商户类别归类\", \"matchedTerm\": \"\", \"rule\": \"reviewed-category-decision\", \"reviewedAt\": \"2026-12-05T06:09:50.408885+08:00\"}"
         },
         {
           "account": "账户3",
@@ -49175,7 +49309,7 @@
           "account": "账户1",
           "amount": 144.8,
           "bank": "农业银行",
-          "category": "购物",
+          "category": "食品日用",
           "categoryOriginal": null,
           "cents": 14480,
           "currency": "CNY",
@@ -49192,7 +49326,9 @@
           "purchasePurpose": "4月产】泰国进口if椰子水果汁椰子汁饮料椰子水整箱 1L*12瓶",
           "sourceCount": 3,
           "sourceRefs": "S1035, S1005, F1816",
-          "supplementNote": "已与 family-finance 唯一匹配，补充来源；金额与日期保留"
+          "supplementNote": "已与 family-finance 唯一匹配，补充来源；金额与日期保留",
+          "categoryBeforeOrderReview": "购物",
+          "categoryEvidence": "{\"basis\": \"根据已核实的商品或商户类别归类\", \"matchedTerm\": \"\", \"rule\": \"reviewed-category-decision\", \"reviewedAt\": \"2026-12-05T06:09:50.408885+08:00\"}"
         },
         {
           "account": "账户1",
@@ -49842,7 +49978,7 @@
           "account": "账户1",
           "amount": 5,
           "bank": "农业银行",
-          "category": "待分类消费",
+          "category": "生活服务",
           "categoryOriginal": null,
           "cents": 500,
           "currency": "CNY",
@@ -49856,7 +49992,9 @@
           "postingDate": "2026-07-06",
           "sourceCount": 3,
           "sourceRefs": "S1035, S1005, F1847",
-          "supplementNote": "已与 family-finance 唯一匹配，补充来源；金额与日期保留"
+          "supplementNote": "已与 family-finance 唯一匹配，补充来源；金额与日期保留",
+          "categoryBeforeOrderReview": "待分类消费",
+          "categoryEvidence": "{\"basis\": \"根据已核实的商品或商户类别归类\", \"matchedTerm\": \"\", \"rule\": \"reviewed-category-decision\", \"reviewedAt\": \"2026-12-05T06:09:50.408885+08:00\"}"
         },
         {
           "account": "账户3",
@@ -50007,7 +50145,7 @@
           "account": "账户3",
           "amount": 10,
           "bank": "农业银行",
-          "category": "待分类消费",
+          "category": "餐饮",
           "categoryOriginal": null,
           "cents": 1000,
           "currency": "CNY",
@@ -50021,7 +50159,9 @@
           "postingDate": "2026-07-07",
           "sourceCount": 3,
           "sourceRefs": "S1035, S1005, F1856",
-          "supplementNote": "已与 family-finance 唯一匹配，补充来源；金额与日期保留"
+          "supplementNote": "已与 family-finance 唯一匹配，补充来源；金额与日期保留",
+          "categoryBeforeOrderReview": "待分类消费",
+          "categoryEvidence": "{\"basis\": \"根据已核实的商品或商户类别归类\", \"matchedTerm\": \"\", \"rule\": \"reviewed-category-decision\", \"reviewedAt\": \"2026-12-05T06:09:50.408885+08:00\"}"
         },
         {
           "account": "账户3",
@@ -51026,7 +51166,7 @@
           "account": "账户1",
           "amount": 37,
           "bank": "农业银行",
-          "category": "待分类消费",
+          "category": "餐饮",
           "categoryOriginal": null,
           "cents": 3700,
           "currency": "CNY",
@@ -51040,7 +51180,9 @@
           "postingDate": "2026-07-13",
           "sourceCount": 3,
           "sourceRefs": "S1035, S1005, F1917",
-          "supplementNote": "已与 family-finance 唯一匹配，补充来源；金额与日期保留"
+          "supplementNote": "已与 family-finance 唯一匹配，补充来源；金额与日期保留",
+          "categoryBeforeOrderReview": "待分类消费",
+          "categoryEvidence": "{\"basis\": \"根据已核实的商品或商户类别归类\", \"matchedTerm\": \"\", \"rule\": \"reviewed-category-decision\", \"reviewedAt\": \"2026-12-05T06:09:50.408885+08:00\"}"
         },
         {
           "account": "账户1",
@@ -51466,7 +51608,7 @@
           "account": "账户1",
           "amount": 30,
           "bank": "农业银行",
-          "category": "待分类消费",
+          "category": "生活服务",
           "cents": 3000,
           "currency": "CNY",
           "date": "2026-07-14",
@@ -51478,7 +51620,9 @@
           "natureLabel": "消费",
           "postingDate": "2026-07-14",
           "sourceCount": 2,
-          "sourceRefs": "S1035, S1005"
+          "sourceRefs": "S1035, S1005",
+          "categoryBeforeOrderReview": "待分类消费",
+          "categoryEvidence": "{\"basis\": \"根据已核实的商品或商户类别归类\", \"matchedTerm\": \"\", \"rule\": \"reviewed-category-decision\", \"reviewedAt\": \"2026-12-05T06:09:50.408885+08:00\"}"
         },
         {
           "account": "账户1",
@@ -51567,7 +51711,7 @@
           "account": "账户1",
           "amount": 113.68,
           "bank": "农业银行",
-          "category": "待分类消费",
+          "category": "生活服务",
           "categoryOriginal": null,
           "cents": 11368,
           "currency": "CNY",
@@ -51581,7 +51725,9 @@
           "postingDate": "2026-07-14",
           "sourceCount": 3,
           "sourceRefs": "S1035, S1005, F1939",
-          "supplementNote": "已与 family-finance 唯一匹配，补充来源；金额与日期保留"
+          "supplementNote": "已与 family-finance 唯一匹配，补充来源；金额与日期保留",
+          "categoryBeforeOrderReview": "待分类消费",
+          "categoryEvidence": "{\"basis\": \"根据已核实的商品或商户类别归类\", \"matchedTerm\": \"\", \"rule\": \"reviewed-category-decision\", \"reviewedAt\": \"2026-12-05T06:09:50.408885+08:00\"}"
         },
         {
           "account": "账户1",
@@ -52050,7 +52196,7 @@
           "account": "账户1",
           "amount": 39,
           "bank": "农业银行",
-          "category": "待分类消费",
+          "category": "餐饮",
           "categoryOriginal": null,
           "cents": 3900,
           "currency": "CNY",
@@ -52064,7 +52210,9 @@
           "postingDate": "2026-07-17",
           "sourceCount": 3,
           "sourceRefs": "S1265, S1133, F1957",
-          "supplementNote": "已与 family-finance 唯一匹配，补充来源；金额与日期保留"
+          "supplementNote": "已与 family-finance 唯一匹配，补充来源；金额与日期保留",
+          "categoryBeforeOrderReview": "待分类消费",
+          "categoryEvidence": "{\"basis\": \"根据已核实的商品或商户类别归类\", \"matchedTerm\": \"\", \"rule\": \"reviewed-category-decision\", \"reviewedAt\": \"2026-12-05T06:09:50.408885+08:00\"}"
         },
         {
           "account": "账户1",
@@ -52349,7 +52497,7 @@
           "account": "账户1",
           "amount": 328,
           "bank": "农业银行",
-          "category": "待分类消费",
+          "category": "餐饮",
           "categoryOriginal": null,
           "cents": 32800,
           "currency": "CNY",
@@ -52363,13 +52511,15 @@
           "postingDate": "2026-07-20",
           "sourceCount": 3,
           "sourceRefs": "S1265, S1133, F1970",
-          "supplementNote": "已与 family-finance 唯一匹配，补充来源；金额与日期保留"
+          "supplementNote": "已与 family-finance 唯一匹配，补充来源；金额与日期保留",
+          "categoryBeforeOrderReview": "待分类消费",
+          "categoryEvidence": "{\"basis\": \"根据已核实的商品或商户类别归类\", \"matchedTerm\": \"\", \"rule\": \"reviewed-category-decision\", \"reviewedAt\": \"2026-12-05T06:09:50.408885+08:00\"}"
         },
         {
           "account": "账户1",
           "amount": 416,
           "bank": "农业银行",
-          "category": "待分类消费",
+          "category": "餐饮",
           "categoryOriginal": null,
           "cents": 41600,
           "currency": "CNY",
@@ -52383,7 +52533,9 @@
           "postingDate": "2026-07-20",
           "sourceCount": 3,
           "sourceRefs": "S1265, S1133, F1974",
-          "supplementNote": "已与 family-finance 唯一匹配，补充来源；金额与日期保留"
+          "supplementNote": "已与 family-finance 唯一匹配，补充来源；金额与日期保留",
+          "categoryBeforeOrderReview": "待分类消费",
+          "categoryEvidence": "{\"basis\": \"根据已核实的商品或商户类别归类\", \"matchedTerm\": \"\", \"rule\": \"reviewed-category-decision\", \"reviewedAt\": \"2026-12-05T06:09:50.408885+08:00\"}"
         },
         {
           "account": "账户1",
@@ -52788,7 +52940,7 @@
           "account": "账户1",
           "amount": 31,
           "bank": "农业银行",
-          "category": "待分类消费",
+          "category": "餐饮",
           "categoryOriginal": null,
           "cents": 3100,
           "currency": "CNY",
@@ -52802,7 +52954,9 @@
           "postingDate": "2026-07-22",
           "sourceCount": 4,
           "sourceRefs": "S1265, S1133, S1018, F1981",
-          "supplementNote": "已与 family-finance 唯一匹配，补充来源；金额与日期保留"
+          "supplementNote": "已与 family-finance 唯一匹配，补充来源；金额与日期保留",
+          "categoryBeforeOrderReview": "待分类消费",
+          "categoryEvidence": "{\"basis\": \"根据已核实的商品或商户类别归类\", \"matchedTerm\": \"\", \"rule\": \"reviewed-category-decision\", \"reviewedAt\": \"2026-12-05T06:09:50.408885+08:00\"}"
         },
         {
           "account": "账户1",
@@ -53090,7 +53244,7 @@
           "account": "账户1",
           "amount": 44.9,
           "bank": "农业银行",
-          "category": "待分类消费",
+          "category": "餐饮",
           "categoryOriginal": null,
           "cents": 4490,
           "currency": "CNY",
@@ -53104,7 +53258,9 @@
           "postingDate": "2026-07-23",
           "sourceCount": 4,
           "sourceRefs": "S1265, S1133, S1015, F1990",
-          "supplementNote": "已与 family-finance 唯一匹配，补充来源；金额与日期保留"
+          "supplementNote": "已与 family-finance 唯一匹配，补充来源；金额与日期保留",
+          "categoryBeforeOrderReview": "待分类消费",
+          "categoryEvidence": "{\"basis\": \"根据已核实的商品或商户类别归类\", \"matchedTerm\": \"\", \"rule\": \"reviewed-category-decision\", \"reviewedAt\": \"2026-12-05T06:09:50.408885+08:00\"}"
         },
         {
           "account": "账户1",
@@ -54219,7 +54375,7 @@
           "account": "账户1",
           "amount": 0,
           "bank": "华为云",
-          "category": "待分类消费",
+          "category": "订阅软件",
           "cents": 0,
           "currency": "CNY",
           "date": "2026-07-28",
@@ -54231,7 +54387,9 @@
           "natureLabel": "消费",
           "postingDate": "2026-07-28",
           "sourceCount": 1,
-          "sourceRefs": "S0963"
+          "sourceRefs": "S0963",
+          "categoryBeforeOrderReview": "待分类消费",
+          "categoryEvidence": "{\"basis\": \"根据已核实的商品或商户类别归类\", \"matchedTerm\": \"\", \"rule\": \"reviewed-category-decision\", \"reviewedAt\": \"2026-12-05T06:09:50.408885+08:00\"}"
         },
         {
           "account": "账户1",
@@ -54661,7 +54819,7 @@
           "account": "账户1",
           "amount": 45,
           "bank": "农业银行",
-          "category": "待分类消费",
+          "category": "餐饮",
           "categoryOriginal": null,
           "cents": 4500,
           "currency": "CNY",
@@ -54675,7 +54833,9 @@
           "postingDate": "2026-08-01",
           "sourceCount": 4,
           "sourceRefs": "S1265, S1133, S0945, F2031",
-          "supplementNote": "已与 family-finance 唯一匹配，补充来源；金额与日期保留"
+          "supplementNote": "已与 family-finance 唯一匹配，补充来源；金额与日期保留",
+          "categoryBeforeOrderReview": "待分类消费",
+          "categoryEvidence": "{\"basis\": \"根据已核实的商品或商户类别归类\", \"matchedTerm\": \"\", \"rule\": \"reviewed-category-decision\", \"reviewedAt\": \"2026-12-05T06:09:50.408885+08:00\"}"
         },
         {
           "account": "账户1",
@@ -54701,7 +54861,7 @@
           "account": "账户1",
           "amount": 30,
           "bank": "农业银行",
-          "category": "待分类消费",
+          "category": "餐饮",
           "categoryOriginal": null,
           "cents": 3000,
           "currency": "CNY",
@@ -54715,7 +54875,9 @@
           "postingDate": "2026-08-01",
           "sourceCount": 4,
           "sourceRefs": "S1265, S1133, S1445, F2030",
-          "supplementNote": "已与 family-finance 唯一匹配，补充来源；金额与日期保留"
+          "supplementNote": "已与 family-finance 唯一匹配，补充来源；金额与日期保留",
+          "categoryBeforeOrderReview": "待分类消费",
+          "categoryEvidence": "{\"basis\": \"根据已核实的商品或商户类别归类\", \"matchedTerm\": \"\", \"rule\": \"reviewed-category-decision\", \"reviewedAt\": \"2026-12-05T06:09:50.408885+08:00\"}"
         },
         {
           "account": "账户1",
@@ -55048,7 +55210,7 @@
           "account": "账户1",
           "amount": 168.9,
           "bank": "农业银行",
-          "category": "待分类消费",
+          "category": "服饰鞋包",
           "categoryOriginal": null,
           "cents": 16890,
           "currency": "CNY",
@@ -55062,7 +55224,9 @@
           "postingDate": "2026-08-02",
           "sourceCount": 4,
           "sourceRefs": "S1265, S1133, S1433, F2045",
-          "supplementNote": "已与 family-finance 唯一匹配，补充来源；金额与日期保留"
+          "supplementNote": "已与 family-finance 唯一匹配，补充来源；金额与日期保留",
+          "categoryBeforeOrderReview": "待分类消费",
+          "categoryEvidence": "{\"basis\": \"根据已核实的商品或商户类别归类\", \"matchedTerm\": \"\", \"rule\": \"reviewed-category-decision\", \"reviewedAt\": \"2026-12-05T06:09:50.408885+08:00\"}"
         },
         {
           "account": "账户1",
@@ -55368,7 +55532,7 @@
           "account": "账户1",
           "amount": 8,
           "bank": "农业银行",
-          "category": "待分类消费",
+          "category": "休闲娱乐",
           "categoryOriginal": null,
           "cents": 800,
           "currency": "CNY",
@@ -55382,13 +55546,15 @@
           "postingDate": "2026-08-03",
           "sourceCount": 4,
           "sourceRefs": "S1265, S1133, S1414, F2060",
-          "supplementNote": "已与 family-finance 唯一匹配，补充来源；金额与日期保留"
+          "supplementNote": "已与 family-finance 唯一匹配，补充来源；金额与日期保留",
+          "categoryBeforeOrderReview": "待分类消费",
+          "categoryEvidence": "{\"basis\": \"根据已核实的商品或商户类别归类\", \"matchedTerm\": \"\", \"rule\": \"reviewed-category-decision\", \"reviewedAt\": \"2026-12-05T06:09:50.408885+08:00\"}"
         },
         {
           "account": "账户1",
           "amount": 125,
           "bank": "农业银行",
-          "category": "待分类消费",
+          "category": "餐饮",
           "categoryOriginal": null,
           "cents": 12500,
           "currency": "CNY",
@@ -55402,13 +55568,15 @@
           "postingDate": "2026-08-03",
           "sourceCount": 4,
           "sourceRefs": "S1265, S1133, S1421, F2052",
-          "supplementNote": "已与 family-finance 唯一匹配，补充来源；金额与日期保留"
+          "supplementNote": "已与 family-finance 唯一匹配，补充来源；金额与日期保留",
+          "categoryBeforeOrderReview": "待分类消费",
+          "categoryEvidence": "{\"basis\": \"根据已核实的商品或商户类别归类\", \"matchedTerm\": \"\", \"rule\": \"reviewed-category-decision\", \"reviewedAt\": \"2026-12-05T06:09:50.408885+08:00\"}"
         },
         {
           "account": "账户1",
           "amount": 106.2,
           "bank": "农业银行",
-          "category": "待分类消费",
+          "category": "休闲娱乐",
           "categoryOriginal": null,
           "cents": 10620,
           "currency": "CNY",
@@ -55422,7 +55590,9 @@
           "postingDate": "2026-08-03",
           "sourceCount": 4,
           "sourceRefs": "S1265, S1133, S1415, F2049",
-          "supplementNote": "已与 family-finance 唯一匹配，补充来源；金额与日期保留"
+          "supplementNote": "已与 family-finance 唯一匹配，补充来源；金额与日期保留",
+          "categoryBeforeOrderReview": "待分类消费",
+          "categoryEvidence": "{\"basis\": \"根据已核实的商品或商户类别归类\", \"matchedTerm\": \"\", \"rule\": \"reviewed-category-decision\", \"reviewedAt\": \"2026-12-05T06:09:50.408885+08:00\"}"
         },
         {
           "account": "账户1",
@@ -55686,7 +55856,7 @@
           "account": "账户1",
           "amount": 15.78,
           "bank": "农业银行",
-          "category": "待分类消费",
+          "category": "餐饮",
           "categoryOriginal": null,
           "cents": 1578,
           "currency": "CNY",
@@ -55700,7 +55870,9 @@
           "postingDate": "2026-08-04",
           "sourceCount": 4,
           "sourceRefs": "S1265, S1133, S1410, F2063",
-          "supplementNote": "已与 family-finance 唯一匹配，补充来源；金额与日期保留"
+          "supplementNote": "已与 family-finance 唯一匹配，补充来源；金额与日期保留",
+          "categoryBeforeOrderReview": "待分类消费",
+          "categoryEvidence": "{\"basis\": \"根据已核实的商品或商户类别归类\", \"matchedTerm\": \"\", \"rule\": \"reviewed-category-decision\", \"reviewedAt\": \"2026-12-05T06:09:50.408885+08:00\"}"
         },
         {
           "account": "账户1",
@@ -56317,7 +56489,7 @@
           "account": "账户1",
           "amount": 5,
           "bank": "农业银行",
-          "category": "待分类消费",
+          "category": "生活服务",
           "categoryOriginal": null,
           "cents": 500,
           "currency": "CNY",
@@ -56331,7 +56503,9 @@
           "postingDate": "2026-08-06",
           "sourceCount": 4,
           "sourceRefs": "S1265, S1133, S1387, F2077",
-          "supplementNote": "已与 family-finance 唯一匹配，补充来源；金额与日期保留"
+          "supplementNote": "已与 family-finance 唯一匹配，补充来源；金额与日期保留",
+          "categoryBeforeOrderReview": "待分类消费",
+          "categoryEvidence": "{\"basis\": \"根据已核实的商品或商户类别归类\", \"matchedTerm\": \"\", \"rule\": \"reviewed-category-decision\", \"reviewedAt\": \"2026-12-05T06:09:50.408885+08:00\"}"
         },
         {
           "account": "账户1",
@@ -58442,7 +58616,7 @@
           "account": "账户1",
           "amount": 20.52,
           "bank": "农业银行",
-          "category": "待分类消费",
+          "category": "餐饮",
           "categoryOriginal": null,
           "cents": 2052,
           "currency": "CNY",
@@ -58456,7 +58630,9 @@
           "postingDate": "2026-08-16",
           "sourceCount": 4,
           "sourceRefs": "S1265, S1133, S1284, F2134",
-          "supplementNote": "已与 family-finance 唯一匹配，补充来源；金额与日期保留"
+          "supplementNote": "已与 family-finance 唯一匹配，补充来源；金额与日期保留",
+          "categoryBeforeOrderReview": "待分类消费",
+          "categoryEvidence": "{\"basis\": \"根据已核实的商品或商户类别归类\", \"matchedTerm\": \"\", \"rule\": \"reviewed-category-decision\", \"reviewedAt\": \"2026-12-05T06:09:50.408885+08:00\"}"
         },
         {
           "account": "账户1",
@@ -59128,7 +59304,7 @@
           "account": "账户1",
           "amount": 24.4,
           "bank": "农业银行",
-          "category": "待分类消费",
+          "category": "餐饮",
           "categoryOriginal": null,
           "cents": 2440,
           "currency": "CNY",
@@ -59142,7 +59318,9 @@
           "postingDate": "2026-08-19",
           "sourceCount": 3,
           "sourceRefs": "S1681, S1258, F2158",
-          "supplementNote": "已与 family-finance 唯一匹配，补充来源；金额与日期保留"
+          "supplementNote": "已与 family-finance 唯一匹配，补充来源；金额与日期保留",
+          "categoryBeforeOrderReview": "待分类消费",
+          "categoryEvidence": "{\"basis\": \"根据已核实的商品或商户类别归类\", \"matchedTerm\": \"\", \"rule\": \"reviewed-category-decision\", \"reviewedAt\": \"2026-12-05T06:09:50.408885+08:00\"}"
         },
         {
           "account": "账户1",
@@ -59987,7 +60165,7 @@
           "account": "账户1",
           "amount": 255.6,
           "bank": "农业银行",
-          "category": "待分类消费",
+          "category": "生活服务",
           "categoryOriginal": null,
           "cents": 25560,
           "currency": "CNY",
@@ -60001,7 +60179,9 @@
           "postingDate": "2026-08-22",
           "sourceCount": 3,
           "sourceRefs": "S1681, S1219, F2177",
-          "supplementNote": "已与 family-finance 唯一匹配，补充来源；金额与日期保留"
+          "supplementNote": "已与 family-finance 唯一匹配，补充来源；金额与日期保留",
+          "categoryBeforeOrderReview": "待分类消费",
+          "categoryEvidence": "{\"basis\": \"根据已核实的商品或商户类别归类\", \"matchedTerm\": \"\", \"rule\": \"reviewed-category-decision\", \"reviewedAt\": \"2026-12-05T06:09:50.408885+08:00\"}"
         },
         {
           "account": "账户1",
@@ -60027,7 +60207,7 @@
           "account": "账户1",
           "amount": 363.12,
           "bank": "农业银行",
-          "category": "待分类消费",
+          "category": "生活服务",
           "categoryOriginal": null,
           "cents": 36312,
           "currency": "CNY",
@@ -60041,7 +60221,9 @@
           "postingDate": "2026-08-22",
           "sourceCount": 3,
           "sourceRefs": "S1681, S1217, F2178",
-          "supplementNote": "已与 family-finance 唯一匹配，补充来源；金额与日期保留"
+          "supplementNote": "已与 family-finance 唯一匹配，补充来源；金额与日期保留",
+          "categoryBeforeOrderReview": "待分类消费",
+          "categoryEvidence": "{\"basis\": \"根据已核实的商品或商户类别归类\", \"matchedTerm\": \"\", \"rule\": \"reviewed-category-decision\", \"reviewedAt\": \"2026-12-05T06:09:50.408885+08:00\"}"
         },
         {
           "account": "账户1",
@@ -60125,7 +60307,7 @@
           "account": "账户1",
           "amount": 40,
           "bank": "农业银行",
-          "category": "待分类消费",
+          "category": "餐饮",
           "categoryOriginal": null,
           "cents": 4000,
           "currency": "CNY",
@@ -60139,7 +60321,9 @@
           "postingDate": "2026-08-22",
           "sourceCount": 3,
           "sourceRefs": "S1681, S1221, F2175",
-          "supplementNote": "已与 family-finance 唯一匹配，补充来源；金额与日期保留"
+          "supplementNote": "已与 family-finance 唯一匹配，补充来源；金额与日期保留",
+          "categoryBeforeOrderReview": "待分类消费",
+          "categoryEvidence": "{\"basis\": \"根据已核实的商品或商户类别归类\", \"matchedTerm\": \"\", \"rule\": \"reviewed-category-decision\", \"reviewedAt\": \"2026-12-05T06:09:50.408885+08:00\"}"
         },
         {
           "account": "账户1",
@@ -63135,7 +63319,7 @@
           "account": "账户1",
           "amount": 66.8,
           "bank": "农业银行",
-          "category": "待分类消费",
+          "category": "休闲娱乐",
           "categoryOriginal": null,
           "cents": 6680,
           "currency": "CNY",
@@ -63149,7 +63333,9 @@
           "postingDate": "2026-08-30",
           "sourceCount": 3,
           "sourceRefs": "S1681, S1096, F2256",
-          "supplementNote": "已与 family-finance 唯一匹配，补充来源；金额与日期保留"
+          "supplementNote": "已与 family-finance 唯一匹配，补充来源；金额与日期保留",
+          "categoryBeforeOrderReview": "待分类消费",
+          "categoryEvidence": "{\"basis\": \"根据已核实的商品或商户类别归类\", \"matchedTerm\": \"\", \"rule\": \"reviewed-category-decision\", \"reviewedAt\": \"2026-12-05T06:09:50.408885+08:00\"}"
         },
         {
           "account": "账户1",
@@ -63739,7 +63925,7 @@
           "account": "账户1",
           "amount": 1748.6,
           "bank": "农业银行",
-          "category": "待分类消费",
+          "category": "休闲娱乐",
           "categoryOriginal": null,
           "cents": 174860,
           "currency": "CNY",
@@ -63753,7 +63939,9 @@
           "postingDate": "2026-09-04",
           "sourceCount": 3,
           "sourceRefs": "S1681, S1779, F2276",
-          "supplementNote": "已与 family-finance 唯一匹配，补充来源；金额与日期保留"
+          "supplementNote": "已与 family-finance 唯一匹配，补充来源；金额与日期保留",
+          "categoryBeforeOrderReview": "待分类消费",
+          "categoryEvidence": "{\"basis\": \"根据已核实的商品或商户类别归类\", \"matchedTerm\": \"\", \"rule\": \"reviewed-category-decision\", \"reviewedAt\": \"2026-12-05T06:09:50.408885+08:00\"}"
         },
         {
           "account": "账户1",
@@ -64031,7 +64219,7 @@
           "account": "账户1",
           "amount": 5,
           "bank": "农业银行",
-          "category": "待分类消费",
+          "category": "生活服务",
           "cents": 500,
           "currency": "CNY",
           "date": "2026-09-06",
@@ -64043,7 +64231,9 @@
           "natureLabel": "消费",
           "postingDate": "2026-09-06",
           "sourceCount": 1,
-          "sourceRefs": "S1681"
+          "sourceRefs": "S1681",
+          "categoryBeforeOrderReview": "待分类消费",
+          "categoryEvidence": "{\"basis\": \"根据已核实的商品或商户类别归类\", \"matchedTerm\": \"\", \"rule\": \"reviewed-category-decision\", \"reviewedAt\": \"2026-12-05T06:09:50.408885+08:00\"}"
         },
         {
           "account": "账户1",
@@ -64193,7 +64383,7 @@
           "account": "账户1",
           "amount": 49.9,
           "bank": "农业银行",
-          "category": "待分类消费",
+          "category": "餐饮",
           "cents": 4990,
           "currency": "CNY",
           "date": "2026-09-07",
@@ -64205,7 +64395,9 @@
           "natureLabel": "消费",
           "postingDate": "2026-09-07",
           "sourceCount": 1,
-          "sourceRefs": "S1681"
+          "sourceRefs": "S1681",
+          "categoryBeforeOrderReview": "待分类消费",
+          "categoryEvidence": "{\"basis\": \"根据已核实的商品或商户类别归类\", \"matchedTerm\": \"\", \"rule\": \"reviewed-category-decision\", \"reviewedAt\": \"2026-12-05T06:09:50.408885+08:00\"}"
         },
         {
           "account": "账户1",
@@ -64359,7 +64551,7 @@
           "account": "账户1",
           "amount": 24.66,
           "bank": "农业银行",
-          "category": "待分类消费",
+          "category": "医疗健康",
           "cents": 2466,
           "currency": "CNY",
           "date": "2026-09-09",
@@ -64371,13 +64563,15 @@
           "natureLabel": "消费",
           "postingDate": "2026-09-09",
           "sourceCount": 2,
-          "sourceRefs": "S1681, S1762"
+          "sourceRefs": "S1681, S1762",
+          "categoryBeforeOrderReview": "待分类消费",
+          "categoryEvidence": "{\"basis\": \"根据已核实的商品或商户类别归类\", \"matchedTerm\": \"\", \"rule\": \"reviewed-category-decision\", \"reviewedAt\": \"2026-12-05T06:09:50.408885+08:00\"}"
         },
         {
           "account": "账户1",
           "amount": 29.9,
           "bank": "农业银行",
-          "category": "待分类消费",
+          "category": "医疗健康",
           "cents": 2990,
           "currency": "CNY",
           "date": "2026-09-09",
@@ -64389,7 +64583,9 @@
           "natureLabel": "消费",
           "postingDate": "2026-09-09",
           "sourceCount": 2,
-          "sourceRefs": "S1681, S1760"
+          "sourceRefs": "S1681, S1760",
+          "categoryBeforeOrderReview": "待分类消费",
+          "categoryEvidence": "{\"basis\": \"根据已核实的商品或商户类别归类\", \"matchedTerm\": \"\", \"rule\": \"reviewed-category-decision\", \"reviewedAt\": \"2026-12-05T06:09:50.408885+08:00\"}"
         },
         {
           "account": "账户1",
@@ -64905,7 +65101,7 @@
           "account": "账户1",
           "amount": 55.04,
           "bank": "工商银行",
-          "category": "购物",
+          "category": "数码电器",
           "cents": 5504,
           "currency": "CNY",
           "date": "2026-09-14",
@@ -64917,7 +65113,9 @@
           "natureLabel": "消费",
           "postingDate": "2026-09-14",
           "sourceCount": 1,
-          "sourceRefs": "S1716"
+          "sourceRefs": "S1716",
+          "categoryBeforeOrderReview": "购物",
+          "categoryEvidence": "{\"basis\": \"根据已核实的商品或商户类别归类\", \"matchedTerm\": \"\", \"rule\": \"reviewed-category-decision\", \"reviewedAt\": \"2026-12-05T06:09:50.408885+08:00\"}"
         },
         {
           "account": "账户1",
@@ -66079,7 +66277,7 @@
           "account": "账户1",
           "amount": 28.8,
           "bank": "农业银行",
-          "category": "待分类消费",
+          "category": "餐饮",
           "cents": 2880,
           "currency": "CNY",
           "date": "2026-09-19",
@@ -66091,13 +66289,15 @@
           "natureLabel": "消费",
           "postingDate": "2026-09-19",
           "sourceCount": 2,
-          "sourceRefs": "S1867, S1670"
+          "sourceRefs": "S1867, S1670",
+          "categoryBeforeOrderReview": "待分类消费",
+          "categoryEvidence": "{\"basis\": \"根据已核实的商品或商户类别归类\", \"matchedTerm\": \"\", \"rule\": \"reviewed-category-decision\", \"reviewedAt\": \"2026-12-05T06:09:50.408885+08:00\"}"
         },
         {
           "account": "账户1",
           "amount": 20.1,
           "bank": "农业银行",
-          "category": "待分类消费",
+          "category": "餐饮",
           "cents": 2010,
           "currency": "CNY",
           "date": "2026-09-19",
@@ -66109,7 +66309,9 @@
           "natureLabel": "消费",
           "postingDate": "2026-09-19",
           "sourceCount": 2,
-          "sourceRefs": "S1867, S1673"
+          "sourceRefs": "S1867, S1673",
+          "categoryBeforeOrderReview": "待分类消费",
+          "categoryEvidence": "{\"basis\": \"根据已核实的商品或商户类别归类\", \"matchedTerm\": \"\", \"rule\": \"reviewed-category-decision\", \"reviewedAt\": \"2026-12-05T06:09:50.408885+08:00\"}"
         },
         {
           "account": "账户1",
@@ -66351,7 +66553,7 @@
           "account": "账户1",
           "amount": 99,
           "bank": "农业银行",
-          "category": "待分类消费",
+          "category": "食品日用",
           "cents": 9900,
           "currency": "CNY",
           "date": "2026-09-20",
@@ -66363,7 +66565,9 @@
           "natureLabel": "消费",
           "postingDate": "2026-09-20",
           "sourceCount": 2,
-          "sourceRefs": "S1867, S1658"
+          "sourceRefs": "S1867, S1658",
+          "categoryBeforeOrderReview": "待分类消费",
+          "categoryEvidence": "{\"basis\": \"根据已核实的商品或商户类别归类\", \"matchedTerm\": \"\", \"rule\": \"reviewed-category-decision\", \"reviewedAt\": \"2026-12-05T06:09:50.408885+08:00\"}"
         },
         {
           "account": "账户1",
@@ -68433,7 +68637,7 @@
           "account": "账户1",
           "amount": 23.77,
           "bank": "农业银行",
-          "category": "待分类消费",
+          "category": "交通出行",
           "cents": 2377,
           "currency": "CNY",
           "date": "2026-09-25",
@@ -68445,7 +68649,9 @@
           "natureLabel": "消费",
           "postingDate": "2026-09-25",
           "sourceCount": 2,
-          "sourceRefs": "S1867, S1540"
+          "sourceRefs": "S1867, S1540",
+          "categoryBeforeOrderReview": "待分类消费",
+          "categoryEvidence": "{\"basis\": \"根据已核实的商品或商户类别归类\", \"matchedTerm\": \"\", \"rule\": \"reviewed-category-decision\", \"reviewedAt\": \"2026-12-05T06:09:50.408885+08:00\"}"
         },
         {
           "account": "账户1",
@@ -68955,7 +69161,7 @@
           "account": "账户1",
           "amount": 26.07,
           "bank": "农业银行",
-          "category": "待分类消费",
+          "category": "交通出行",
           "cents": 2607,
           "currency": "CNY",
           "date": "2026-09-28",
@@ -68967,7 +69173,9 @@
           "natureLabel": "消费",
           "postingDate": "2026-09-28",
           "sourceCount": 2,
-          "sourceRefs": "S1867, S1512"
+          "sourceRefs": "S1867, S1512",
+          "categoryBeforeOrderReview": "待分类消费",
+          "categoryEvidence": "{\"basis\": \"根据已核实的商品或商户类别归类\", \"matchedTerm\": \"\", \"rule\": \"reviewed-category-decision\", \"reviewedAt\": \"2026-12-05T06:09:50.408885+08:00\"}"
         },
         {
           "account": "账户1",
@@ -69693,7 +69901,7 @@
           "account": "账户1",
           "amount": 5,
           "bank": "农业银行",
-          "category": "待分类消费",
+          "category": "生活服务",
           "cents": 500,
           "currency": "CNY",
           "date": "2026-10-07",
@@ -69705,7 +69913,9 @@
           "natureLabel": "消费",
           "postingDate": "2026-10-07",
           "sourceCount": 2,
-          "sourceRefs": "S1867, S2055"
+          "sourceRefs": "S1867, S2055",
+          "categoryBeforeOrderReview": "待分类消费",
+          "categoryEvidence": "{\"basis\": \"根据已核实的商品或商户类别归类\", \"matchedTerm\": \"\", \"rule\": \"reviewed-category-decision\", \"reviewedAt\": \"2026-12-05T06:09:50.408885+08:00\"}"
         },
         {
           "account": "账户1",
@@ -72304,7 +72514,7 @@
           "account": "账户1",
           "amount": 25.6,
           "bank": "农业银行",
-          "category": "待分类消费",
+          "category": "餐饮",
           "cents": 2560,
           "currency": "CNY",
           "date": "2026-10-16",
@@ -72316,7 +72526,9 @@
           "natureLabel": "消费",
           "postingDate": "2026-10-16",
           "sourceCount": 2,
-          "sourceRefs": "S1867, S1885"
+          "sourceRefs": "S1867, S1885",
+          "categoryBeforeOrderReview": "待分类消费",
+          "categoryEvidence": "{\"basis\": \"根据已核实的商品或商户类别归类\", \"matchedTerm\": \"\", \"rule\": \"reviewed-category-decision\", \"reviewedAt\": \"2026-12-05T06:09:50.408885+08:00\"}"
         },
         {
           "account": "账户1",
@@ -79180,7 +79392,7 @@
           "account": "支付账户2",
           "amount": 17.8,
           "bank": "中信银行",
-          "category": "待分类消费",
+          "category": "食品日用",
           "categoryOriginal": "其他及待分类",
           "cents": 1780,
           "currency": "CNY",
@@ -79194,7 +79406,9 @@
           "postingDate": null,
           "sourceCount": 1,
           "sourceRefs": "F0646",
-          "supplementNote": "新增渠道支付；退款资料不完整"
+          "supplementNote": "新增渠道支付；退款资料不完整",
+          "categoryBeforeOrderReview": "待分类消费",
+          "categoryEvidence": "{\"basis\": \"根据已核实的商品或商户类别归类\", \"matchedTerm\": \"\", \"rule\": \"reviewed-category-decision\", \"reviewedAt\": \"2026-12-05T06:09:50.408885+08:00\"}"
         },
         {
           "account": "支付账户2",
@@ -80064,7 +80278,7 @@
           "account": "支付账户2",
           "amount": 14.1,
           "bank": "中信银行",
-          "category": "待分类消费",
+          "category": "食品日用",
           "categoryOriginal": "其他及待分类",
           "cents": 1410,
           "currency": "CNY",
@@ -80078,7 +80292,9 @@
           "postingDate": null,
           "sourceCount": 1,
           "sourceRefs": "F0705",
-          "supplementNote": "新增渠道支付；退款资料不完整"
+          "supplementNote": "新增渠道支付；退款资料不完整",
+          "categoryBeforeOrderReview": "待分类消费",
+          "categoryEvidence": "{\"basis\": \"根据已核实的商品或商户类别归类\", \"matchedTerm\": \"\", \"rule\": \"reviewed-category-decision\", \"reviewedAt\": \"2026-12-05T06:09:50.408885+08:00\"}"
         },
         {
           "account": "支付账户2",
@@ -80388,7 +80604,7 @@
           "account": "支付账户1",
           "amount": 49.8,
           "bank": "零钱",
-          "category": "待分类消费",
+          "category": "购物",
           "categoryOriginal": "其他及待分类",
           "cents": 4980,
           "currency": "CNY",
@@ -80402,7 +80618,9 @@
           "postingDate": null,
           "sourceCount": 1,
           "sourceRefs": "F0728",
-          "supplementNote": "新增渠道支付；退款资料不完整"
+          "supplementNote": "新增渠道支付；退款资料不完整",
+          "categoryBeforeOrderReview": "待分类消费",
+          "categoryEvidence": "{\"basis\": \"根据已核实的商品或商户类别归类\", \"matchedTerm\": \"\", \"rule\": \"reviewed-category-decision\", \"reviewedAt\": \"2026-12-05T06:09:50.408885+08:00\"}"
         },
         {
           "account": "账户2",
@@ -83860,7 +84078,7 @@
           "account": "支付账户2",
           "amount": 160.38,
           "bank": "中信银行",
-          "category": "待分类消费",
+          "category": "医疗健康",
           "categoryOriginal": "其他及待分类",
           "cents": 16038,
           "currency": "CNY",
@@ -83874,7 +84092,9 @@
           "postingDate": null,
           "sourceCount": 1,
           "sourceRefs": "F0917",
-          "supplementNote": "新增渠道支付；退款资料不完整"
+          "supplementNote": "新增渠道支付；退款资料不完整",
+          "categoryBeforeOrderReview": "待分类消费",
+          "categoryEvidence": "{\"basis\": \"根据已核实的商品或商户类别归类\", \"matchedTerm\": \"\", \"rule\": \"reviewed-category-decision\", \"reviewedAt\": \"2026-12-05T06:09:50.408885+08:00\"}"
         },
         {
           "account": "支付账户1",
@@ -85686,7 +85906,7 @@
           "account": "账户2",
           "amount": 6.9,
           "bank": "工商银行",
-          "category": "待分类消费",
+          "category": "订阅软件",
           "categoryOriginal": "其他及待分类",
           "cents": 690,
           "currency": "CNY",
@@ -85700,7 +85920,9 @@
           "postingDate": null,
           "sourceCount": 1,
           "sourceRefs": "F1033",
-          "supplementNote": "新增渠道支付；退款资料不完整"
+          "supplementNote": "新增渠道支付；退款资料不完整",
+          "categoryBeforeOrderReview": "待分类消费",
+          "categoryEvidence": "{\"basis\": \"根据已核实的商品或商户类别归类\", \"matchedTerm\": \"\", \"rule\": \"reviewed-category-decision\", \"reviewedAt\": \"2026-12-05T06:09:50.408885+08:00\"}"
         },
         {
           "account": "支付账户1",
@@ -87130,7 +87352,7 @@
           "account": "支付账户2",
           "amount": 52.79,
           "bank": "中信银行",
-          "category": "待分类消费",
+          "category": "购物",
           "categoryOriginal": "其他及待分类",
           "cents": 5279,
           "currency": "CNY",
@@ -87144,7 +87366,9 @@
           "postingDate": null,
           "sourceCount": 1,
           "sourceRefs": "F1134",
-          "supplementNote": "新增渠道支付；退款资料不完整"
+          "supplementNote": "新增渠道支付；退款资料不完整",
+          "categoryBeforeOrderReview": "待分类消费",
+          "categoryEvidence": "{\"basis\": \"根据已核实的商品或商户类别归类\", \"matchedTerm\": \"\", \"rule\": \"reviewed-category-decision\", \"reviewedAt\": \"2026-12-05T06:09:50.408885+08:00\"}"
         },
         {
           "account": "支付账户1",
@@ -92790,7 +93014,7 @@
           "account": "账户1",
           "amount": 39.9,
           "bank": "光大银行",
-          "category": "购物",
+          "category": "家居家装",
           "cents": 3990,
           "currency": "CNY",
           "date": "2026-10-23",
@@ -92803,7 +93027,9 @@
           "postingDate": "2026-10-23",
           "refreshFingerprint": "e85c96f9d3966044798dbaa8ce8b330a1d74ccf6f13d4f0112693c19fb8b750e",
           "sourceCount": 1,
-          "sourceRefs": "N9fa0d6413f19e01d"
+          "sourceRefs": "N9fa0d6413f19e01d",
+          "categoryBeforeOrderReview": "购物",
+          "categoryEvidence": "{\"basis\": \"根据已核实的商品或商户类别归类\", \"matchedTerm\": \"\", \"rule\": \"reviewed-category-decision\", \"reviewedAt\": \"2026-12-05T06:09:50.408885+08:00\"}"
         },
         {
           "account": "账户1",
@@ -92847,7 +93073,7 @@
           "account": "账户1",
           "amount": 25.0,
           "bank": "光大银行",
-          "category": "购物",
+          "category": "数码电器",
           "cents": 2500,
           "currency": "CNY",
           "date": "2026-10-24",
@@ -92860,7 +93086,9 @@
           "postingDate": "2026-10-24",
           "refreshFingerprint": "52b3c4e6dc896b94c0f1f8d496d5c18cfaebf3a4194e6bd9a38c569fc3a2397b",
           "sourceCount": 1,
-          "sourceRefs": "N9fa0d6413f19e01d"
+          "sourceRefs": "N9fa0d6413f19e01d",
+          "categoryBeforeOrderReview": "购物",
+          "categoryEvidence": "{\"basis\": \"根据已核实的商品或商户类别归类\", \"matchedTerm\": \"\", \"rule\": \"reviewed-category-decision\", \"reviewedAt\": \"2026-12-05T06:09:50.408885+08:00\"}"
         },
         {
           "account": "账户1",
@@ -94127,7 +94355,7 @@
           "merge_transactions.py",
           "merge-validation.json"
         ],
-        "executedAt": "2026-12-04T23:28:20+08:00",
+        "executedAt": "2026-12-05T06:11:25+08:00",
         "filters": [
           "交易日：2025-01-01至2026-10-20本次检索时点",
           "Asia/Shanghai；周一至周日；当前月/周未结束",
@@ -94652,7 +94880,7 @@
           "订单、核销、还款、转账、投资与估值不增加消费；候选关系不改变金额。"
         ],
         "asOfDate": "2026-12-01",
-        "executedAt": "2026-12-04T23:28:20+08:00",
+        "executedAt": "2026-12-05T06:11:25+08:00",
         "asOfDateBasis": "latest_observed_ledger_record_not_complete_account_coverage"
       }
     },
@@ -109703,7 +109931,7 @@
           }
         ],
         "asOfDate": "2026-10-22",
-        "preservedFromSnapshotSha256": "eb749ba01ec02728d0fe98cf2c4976b40027b12c4177773f90bd065582212f1e"
+        "preservedFromSnapshotSha256": "a17d4e6bc8fa27a7ff371d42004cd74e01b98fff8cb31c46f6b83bccb193856c"
       }
     },
     "data_quality": {
@@ -109793,7 +110021,7 @@
           }
         ],
         "asOfDate": "2026-10-22",
-        "preservedFromSnapshotSha256": "eb749ba01ec02728d0fe98cf2c4976b40027b12c4177773f90bd065582212f1e"
+        "preservedFromSnapshotSha256": "a17d4e6bc8fa27a7ff371d42004cd74e01b98fff8cb31c46f6b83bccb193856c"
       },
       "methods": [
         {
@@ -139474,7 +139702,7 @@
           }
         ],
         "asOfDate": "2026-10-22",
-        "preservedFromSnapshotSha256": "eb749ba01ec02728d0fe98cf2c4976b40027b12c4177773f90bd065582212f1e"
+        "preservedFromSnapshotSha256": "a17d4e6bc8fa27a7ff371d42004cd74e01b98fff8cb31c46f6b83bccb193856c"
       },
       "methods": [
         {
@@ -140034,7 +140262,7 @@
           }
         ],
         "asOfDate": "2026-10-22",
-        "preservedFromSnapshotSha256": "eb749ba01ec02728d0fe98cf2c4976b40027b12c4177773f90bd065582212f1e"
+        "preservedFromSnapshotSha256": "a17d4e6bc8fa27a7ff371d42004cd74e01b98fff8cb31c46f6b83bccb193856c"
       }
     },
     "loan_snapshots": {
@@ -140451,7 +140679,7 @@
           }
         ],
         "asOfDate": "2026-10-22",
-        "preservedFromSnapshotSha256": "eb749ba01ec02728d0fe98cf2c4976b40027b12c4177773f90bd065582212f1e"
+        "preservedFromSnapshotSha256": "a17d4e6bc8fa27a7ff371d42004cd74e01b98fff8cb31c46f6b83bccb193856c"
       }
     },
     "income_evidence": {
@@ -141120,7 +141348,7 @@
           }
         ],
         "asOfDate": "2026-10-22",
-        "preservedFromSnapshotSha256": "eb749ba01ec02728d0fe98cf2c4976b40027b12c4177773f90bd065582212f1e"
+        "preservedFromSnapshotSha256": "a17d4e6bc8fa27a7ff371d42004cd74e01b98fff8cb31c46f6b83bccb193856c"
       }
     },
     "equity_evidence": {
@@ -141393,7 +141621,7 @@
           }
         ],
         "asOfDate": "2026-10-22",
-        "preservedFromSnapshotSha256": "eb749ba01ec02728d0fe98cf2c4976b40027b12c4177773f90bd065582212f1e"
+        "preservedFromSnapshotSha256": "a17d4e6bc8fa27a7ff371d42004cd74e01b98fff8cb31c46f6b83bccb193856c"
       }
     },
     "property_evidence": {
@@ -141480,7 +141708,7 @@
           }
         ],
         "asOfDate": "2026-10-22",
-        "preservedFromSnapshotSha256": "eb749ba01ec02728d0fe98cf2c4976b40027b12c4177773f90bd065582212f1e"
+        "preservedFromSnapshotSha256": "a17d4e6bc8fa27a7ff371d42004cd74e01b98fff8cb31c46f6b83bccb193856c"
       }
     },
     "insurance_evidence": {
@@ -141753,7 +141981,7 @@
           }
         ],
         "asOfDate": "2026-10-22",
-        "preservedFromSnapshotSha256": "eb749ba01ec02728d0fe98cf2c4976b40027b12c4177773f90bd065582212f1e"
+        "preservedFromSnapshotSha256": "a17d4e6bc8fa27a7ff371d42004cd74e01b98fff8cb31c46f6b83bccb193856c"
       }
     },
     "supplement_issues": {
@@ -142133,7 +142361,7 @@
           }
         ],
         "asOfDate": "2026-10-22",
-        "preservedFromSnapshotSha256": "eb749ba01ec02728d0fe98cf2c4976b40027b12c4177773f90bd065582212f1e"
+        "preservedFromSnapshotSha256": "a17d4e6bc8fa27a7ff371d42004cd74e01b98fff8cb31c46f6b83bccb193856c"
       }
     },
     "compensation_policies": {
@@ -143377,7 +143605,7 @@
           }
         ],
         "asOfDate": "2026-10-22",
-        "preservedFromSnapshotSha256": "eb749ba01ec02728d0fe98cf2c4976b40027b12c4177773f90bd065582212f1e"
+        "preservedFromSnapshotSha256": "a17d4e6bc8fa27a7ff371d42004cd74e01b98fff8cb31c46f6b83bccb193856c"
       }
     },
     "supplement_sources": {
@@ -143577,7 +143805,7 @@
           }
         ],
         "asOfDate": "2026-10-22",
-        "preservedFromSnapshotSha256": "eb749ba01ec02728d0fe98cf2c4976b40027b12c4177773f90bd065582212f1e"
+        "preservedFromSnapshotSha256": "a17d4e6bc8fa27a7ff371d42004cd74e01b98fff8cb31c46f6b83bccb193856c"
       }
     },
     "refresh_review": {
@@ -147335,7 +147563,7 @@
           "本表为已发布历史辅助资料，本次账库导出未重检；原统计截止保留，不能代表本轮邮箱/账户全覆盖。"
         ],
         "asOfDate": "2026-10-22",
-        "preservedFromSnapshotSha256": "eb749ba01ec02728d0fe98cf2c4976b40027b12c4177773f90bd065582212f1e"
+        "preservedFromSnapshotSha256": "a17d4e6bc8fa27a7ff371d42004cd74e01b98fff8cb31c46f6b83bccb193856c"
       }
     },
     "bank_weekly_analysis": {
@@ -148584,7 +148812,7 @@
           "账本最近记录日不是完整账户或邮件覆盖水位；无记录不代表零。",
           "订单、核销、还款、转账、投资与估值不增加消费；候选关系不改变金额。"
         ],
-        "executedAt": "2026-12-04T23:28:20+08:00",
+        "executedAt": "2026-12-05T06:11:25+08:00",
         "asOfDate": "2026-12-01",
         "asOfDateBasis": "latest_observed_ledger_record_not_complete_account_coverage"
       }
@@ -148680,7 +148908,7 @@
           "本表为已发布历史辅助资料，本次账库导出未重检；原统计截止保留，不能代表本轮邮箱/账户全覆盖。"
         ],
         "asOfDate": "2026-10-22",
-        "preservedFromSnapshotSha256": "eb749ba01ec02728d0fe98cf2c4976b40027b12c4177773f90bd065582212f1e"
+        "preservedFromSnapshotSha256": "a17d4e6bc8fa27a7ff371d42004cd74e01b98fff8cb31c46f6b83bccb193856c"
       }
     },
     "order_evidence": {
@@ -148927,13 +149155,13 @@
           "currency": "CNY",
           "cents": 16800,
           "amount": 168,
-          "category": "待分类消费",
+          "category": "家居家装",
           "merchant": "网上消费 支付宝，BKT家居旗舰店",
           "sourceRefs": "S0039",
           "categoryBefore": "待分类消费",
           "purpose": "网上消费 支付宝，BKT家居旗舰店",
           "matchStatus": "原记录待补证据",
-          "basis": "沿用历史分类，未新增商品依据",
+          "basis": "根据已核实的商品或商户类别归类",
           "order": null,
           "refundTransactionIds": "[]"
         },
@@ -149179,13 +149407,13 @@
           "currency": "CNY",
           "cents": 500,
           "amount": 5,
-          "category": "待分类消费",
+          "category": "生活服务",
           "merchant": "网上消费 支付宝，丰巢网络技术有限公司",
           "sourceRefs": "S0039",
           "categoryBefore": "待分类消费",
           "purpose": "网上消费 支付宝，丰巢网络技术有限公司",
           "matchStatus": "原记录待补证据",
-          "basis": "沿用历史分类，未新增商品依据",
+          "basis": "根据已核实的商品或商户类别归类",
           "order": null,
           "refundTransactionIds": "[]"
         },
@@ -149323,13 +149551,13 @@
           "currency": "CNY",
           "cents": 1490,
           "amount": 14.9,
-          "category": "待分类消费",
+          "category": "食品日用",
           "merchant": "网上消费 财付通，昌客隆生鲜大卖场.",
           "sourceRefs": "S0039",
           "categoryBefore": "待分类消费",
           "purpose": "网上消费 财付通，昌客隆生鲜大卖场.",
           "matchStatus": "原记录待补证据",
-          "basis": "沿用历史分类，未新增商品依据",
+          "basis": "根据已核实的商品或商户类别归类",
           "order": null,
           "refundTransactionIds": "[]"
         },
@@ -149863,13 +150091,13 @@
           "currency": "CNY",
           "cents": 4600,
           "amount": 46,
-          "category": "待分类消费",
+          "category": "餐饮",
           "merchant": "网上消费 财付通，柠季·手打柠檬茶（宜昌兴发广场店）",
           "sourceRefs": "S0039",
           "categoryBefore": "待分类消费",
           "purpose": "网上消费 财付通，柠季·手打柠檬茶（宜昌兴发广场店）",
           "matchStatus": "原记录待补证据",
-          "basis": "沿用历史分类，未新增商品依据",
+          "basis": "根据已核实的商品或商户类别归类",
           "order": null,
           "refundTransactionIds": "[]"
         },
@@ -150421,13 +150649,13 @@
           "currency": "CNY",
           "cents": 11368,
           "amount": 113.68,
-          "category": "待分类消费",
+          "category": "生活服务",
           "merchant": "网上消费 支付宝，天津货拉拉科技有限公司",
           "sourceRefs": "S0039",
           "categoryBefore": "待分类消费",
           "purpose": "网上消费 支付宝，天津货拉拉科技有限公司",
           "matchStatus": "原记录待补证据",
-          "basis": "沿用历史分类，未新增商品依据",
+          "basis": "根据已核实的商品或商户类别归类",
           "order": null,
           "refundTransactionIds": "[]"
         },
@@ -150475,13 +150703,13 @@
           "currency": "CNY",
           "cents": 8880,
           "amount": 88.8,
-          "category": "待分类消费",
+          "category": "生活服务",
           "merchant": "网上消费 财付通，天津货拉拉科技有限公司",
           "sourceRefs": "S0039",
           "categoryBefore": "待分类消费",
           "purpose": "网上消费 财付通，天津货拉拉科技有限公司",
           "matchStatus": "原记录待补证据",
-          "basis": "沿用历史分类，未新增商品依据",
+          "basis": "根据已核实的商品或商户类别归类",
           "order": null,
           "refundTransactionIds": "[]"
         },
@@ -151897,13 +152125,13 @@
           "currency": "CNY",
           "cents": 2700,
           "amount": 27,
-          "category": "待分类消费",
+          "category": "餐饮",
           "merchant": "网上消费 财付通，喜茶-上海",
           "sourceRefs": "S0068",
           "categoryBefore": "待分类消费",
           "purpose": "网上消费 财付通，喜茶-上海",
           "matchStatus": "原记录待补证据",
-          "basis": "沿用历史分类，未新增商品依据",
+          "basis": "根据已核实的商品或商户类别归类",
           "order": null,
           "refundTransactionIds": "[]"
         },
@@ -151987,13 +152215,13 @@
           "currency": "CNY",
           "cents": 500,
           "amount": 5,
-          "category": "待分类消费",
+          "category": "生活服务",
           "merchant": "网上消费 支付宝，支付宝-消费-丰巢网络技术有限公司",
           "sourceRefs": "S0068",
           "categoryBefore": "待分类消费",
           "purpose": "网上消费 支付宝，支付宝-消费-丰巢网络技术有限公司",
           "matchStatus": "原记录待补证据",
-          "basis": "沿用历史分类，未新增商品依据",
+          "basis": "根据已核实的商品或商户类别归类",
           "order": null,
           "refundTransactionIds": "[]"
         },
@@ -153931,13 +154159,13 @@
           "currency": "CNY",
           "cents": 500,
           "amount": 5,
-          "category": "待分类消费",
+          "category": "生活服务",
           "merchant": "网上消费 支付宝，丰巢网络技术有限公司",
           "sourceRefs": "S0098",
           "categoryBefore": "待分类消费",
           "purpose": "网上消费 支付宝，丰巢网络技术有限公司",
           "matchStatus": "原记录待补证据",
-          "basis": "沿用历史分类，未新增商品依据",
+          "basis": "根据已核实的商品或商户类别归类",
           "order": null,
           "refundTransactionIds": "[]"
         },
@@ -154201,13 +154429,13 @@
           "currency": "CNY",
           "cents": 34800,
           "amount": 348,
-          "category": "待分类消费",
+          "category": "服饰鞋包",
           "merchant": "网上消费 财付通，优衣库",
           "sourceRefs": "S0098",
           "categoryBefore": "待分类消费",
           "purpose": "网上消费 财付通，优衣库",
           "matchStatus": "原记录待补证据",
-          "basis": "沿用历史分类，未新增商品依据",
+          "basis": "根据已核实的商品或商户类别归类",
           "order": null,
           "refundTransactionIds": "[]"
         },
@@ -154615,13 +154843,13 @@
           "currency": "CNY",
           "cents": 6100,
           "amount": 61,
-          "category": "待分类消费",
+          "category": "餐饮",
           "merchant": "网上消费 财付通，CHAGEE霸王茶姬",
           "sourceRefs": "S0098",
           "categoryBefore": "待分类消费",
           "purpose": "网上消费 财付通，CHAGEE霸王茶姬",
           "matchStatus": "原记录待补证据",
-          "basis": "沿用历史分类，未新增商品依据",
+          "basis": "根据已核实的商品或商户类别归类",
           "order": null,
           "refundTransactionIds": "[]"
         },
@@ -155533,13 +155761,13 @@
           "currency": "CNY",
           "cents": 5200,
           "amount": 52,
-          "category": "待分类消费",
+          "category": "餐饮",
           "merchant": "网上消费 财付通，裕莲茶楼（长泰广场店）",
           "sourceRefs": "S0098",
           "categoryBefore": "待分类消费",
           "purpose": "网上消费 财付通，裕莲茶楼（长泰广场店）",
           "matchStatus": "原记录待补证据",
-          "basis": "沿用历史分类，未新增商品依据",
+          "basis": "根据已核实的商品或商户类别归类",
           "order": null,
           "refundTransactionIds": "[]"
         },
@@ -156631,13 +156859,13 @@
           "currency": "CNY",
           "cents": 500,
           "amount": 5,
-          "category": "待分类消费",
+          "category": "生活服务",
           "merchant": "网上消费 支付宝，丰巢网络技术有限公司",
           "sourceRefs": "S0150",
           "categoryBefore": "待分类消费",
           "purpose": "网上消费 支付宝，丰巢网络技术有限公司",
           "matchStatus": "原记录待补证据",
-          "basis": "沿用历史分类，未新增商品依据",
+          "basis": "根据已核实的商品或商户类别归类",
           "order": null,
           "refundTransactionIds": "[]"
         },
@@ -157621,13 +157849,13 @@
           "currency": "CNY",
           "cents": 10800,
           "amount": 108,
-          "category": "待分类消费",
+          "category": "餐饮",
           "merchant": "网上消费 财付通，天辣小酒馆-吾悦店",
           "sourceRefs": "S0150",
           "categoryBefore": "待分类消费",
           "purpose": "网上消费 财付通，天辣小酒馆-吾悦店",
           "matchStatus": "原记录待补证据",
-          "basis": "沿用历史分类，未新增商品依据",
+          "basis": "根据已核实的商品或商户类别归类",
           "order": null,
           "refundTransactionIds": "[]"
         },
@@ -160087,13 +160315,13 @@
           "currency": "CNY",
           "cents": 500,
           "amount": 5,
-          "category": "待分类消费",
+          "category": "生活服务",
           "merchant": "网上消费 支付宝，丰巢网络技术有限公司",
           "sourceRefs": "S0194",
           "categoryBefore": "待分类消费",
           "purpose": "网上消费 支付宝，丰巢网络技术有限公司",
           "matchStatus": "原记录待补证据",
-          "basis": "沿用历史分类，未新增商品依据",
+          "basis": "根据已核实的商品或商户类别归类",
           "order": null,
           "refundTransactionIds": "[]"
         },
@@ -160159,13 +160387,13 @@
           "currency": "CNY",
           "cents": 3800,
           "amount": 38,
-          "category": "待分类消费",
+          "category": "餐饮",
           "merchant": "网上消费 财付通，野人先生现做冰淇淋",
           "sourceRefs": "S0194",
           "categoryBefore": "待分类消费",
           "purpose": "网上消费 财付通，野人先生现做冰淇淋",
           "matchStatus": "原记录待补证据",
-          "basis": "沿用历史分类，未新增商品依据",
+          "basis": "根据已核实的商品或商户类别归类",
           "order": null,
           "refundTransactionIds": "[]"
         },
@@ -160663,13 +160891,13 @@
           "currency": "CNY",
           "cents": 3890,
           "amount": 38.9,
-          "category": "待分类消费",
+          "category": "餐饮",
           "merchant": "网上消费 财付通，乔杉杉生烫牛肉米线",
           "sourceRefs": "S0194",
           "categoryBefore": "待分类消费",
           "purpose": "网上消费 财付通，乔杉杉生烫牛肉米线",
           "matchStatus": "原记录待补证据",
-          "basis": "沿用历史分类，未新增商品依据",
+          "basis": "根据已核实的商品或商户类别归类",
           "order": null,
           "refundTransactionIds": "[]"
         },
@@ -161545,13 +161773,13 @@
           "currency": "CNY",
           "cents": 2200,
           "amount": 22,
-          "category": "待分类消费",
+          "category": "餐饮",
           "merchant": "网上消费 财付通，原知原味快餐店",
           "sourceRefs": "S0194",
           "categoryBefore": "待分类消费",
           "purpose": "网上消费 财付通，原知原味快餐店",
           "matchStatus": "原记录待补证据",
-          "basis": "沿用历史分类，未新增商品依据",
+          "basis": "根据已核实的商品或商户类别归类",
           "order": null,
           "refundTransactionIds": "[]"
         },
@@ -162535,13 +162763,13 @@
           "currency": "CNY",
           "cents": 25000,
           "amount": 250,
-          "category": "待分类消费",
+          "category": "休闲娱乐",
           "merchant": "网上消费 财付通，上海益杆台球有限公司",
           "sourceRefs": "S0240",
           "categoryBefore": "待分类消费",
           "purpose": "网上消费 财付通，上海益杆台球有限公司",
           "matchStatus": "原记录待补证据",
-          "basis": "沿用历史分类，未新增商品依据",
+          "basis": "根据已核实的商品或商户类别归类",
           "order": null,
           "refundTransactionIds": "[]"
         },
@@ -162769,13 +162997,13 @@
           "currency": "CNY",
           "cents": 500,
           "amount": 5,
-          "category": "待分类消费",
+          "category": "生活服务",
           "merchant": "网上消费 支付宝，支付宝-消费-丰巢网络技术有限公司",
           "sourceRefs": "S0240",
           "categoryBefore": "待分类消费",
           "purpose": "网上消费 支付宝，支付宝-消费-丰巢网络技术有限公司",
           "matchStatus": "原记录待补证据",
-          "basis": "沿用历史分类，未新增商品依据",
+          "basis": "根据已核实的商品或商户类别归类",
           "order": null,
           "refundTransactionIds": "[]"
         },
@@ -165235,13 +165463,13 @@
           "currency": "CNY",
           "cents": 500,
           "amount": 5,
-          "category": "待分类消费",
+          "category": "生活服务",
           "merchant": "网上消费 支付宝，支付宝-消费-丰巢网络技术有限公司",
           "sourceRefs": "S0266",
           "categoryBefore": "待分类消费",
           "purpose": "网上消费 支付宝，支付宝-消费-丰巢网络技术有限公司",
           "matchStatus": "原记录待补证据",
-          "basis": "沿用历史分类，未新增商品依据",
+          "basis": "根据已核实的商品或商户类别归类",
           "order": null,
           "refundTransactionIds": "[]"
         },
@@ -166351,13 +166579,13 @@
           "currency": "CNY",
           "cents": 4900,
           "amount": 49,
-          "category": "待分类消费",
+          "category": "餐饮",
           "merchant": "网上消费 财付通，微信支付-裕莲茶楼（天空万科广场店）",
           "sourceRefs": "S0266",
           "categoryBefore": "待分类消费",
           "purpose": "网上消费 财付通，微信支付-裕莲茶楼（天空万科广场店）",
           "matchStatus": "原记录待补证据",
-          "basis": "沿用历史分类，未新增商品依据",
+          "basis": "根据已核实的商品或商户类别归类",
           "order": null,
           "refundTransactionIds": "[]"
         },
@@ -166873,13 +167101,13 @@
           "currency": "CNY",
           "cents": 7200,
           "amount": 72,
-          "category": "待分类消费",
+          "category": "餐饮",
           "merchant": "网上消费 财付通，裕莲茶楼（环贸店）",
           "sourceRefs": "S0266",
           "categoryBefore": "待分类消费",
           "purpose": "网上消费 财付通，裕莲茶楼（环贸店）",
           "matchStatus": "原记录待补证据",
-          "basis": "沿用历史分类，未新增商品依据",
+          "basis": "根据已核实的商品或商户类别归类",
           "order": null,
           "refundTransactionIds": "[]"
         },
@@ -167917,13 +168145,13 @@
           "currency": "CNY",
           "cents": 500,
           "amount": 5,
-          "category": "待分类消费",
+          "category": "生活服务",
           "merchant": "网上消费 支付宝，丰巢网络技术有限公司",
           "sourceRefs": "S0293",
           "categoryBefore": "待分类消费",
           "purpose": "网上消费 支付宝，丰巢网络技术有限公司",
           "matchStatus": "原记录待补证据",
-          "basis": "沿用历史分类，未新增商品依据",
+          "basis": "根据已核实的商品或商户类别归类",
           "order": null,
           "refundTransactionIds": "[]"
         },
@@ -167971,13 +168199,13 @@
           "currency": "CNY",
           "cents": 2200,
           "amount": 22,
-          "category": "待分类消费",
+          "category": "餐饮",
           "merchant": "网上消费 财付通，茶百道",
           "sourceRefs": "S0293",
           "categoryBefore": "待分类消费",
           "purpose": "网上消费 财付通，茶百道",
           "matchStatus": "原记录待补证据",
-          "basis": "沿用历史分类，未新增商品依据",
+          "basis": "根据已核实的商品或商户类别归类",
           "order": null,
           "refundTransactionIds": "[]"
         },
@@ -168187,13 +168415,13 @@
           "currency": "CNY",
           "cents": 13200,
           "amount": 132,
-          "category": "待分类消费",
+          "category": "餐饮",
           "merchant": "网上消费 财付通，微信支付-裕莲茶楼（长春万象城店）",
           "sourceRefs": "S0293",
           "categoryBefore": "待分类消费",
           "purpose": "网上消费 财付通，微信支付-裕莲茶楼（长春万象城店）",
           "matchStatus": "原记录待补证据",
-          "basis": "沿用历史分类，未新增商品依据",
+          "basis": "根据已核实的商品或商户类别归类",
           "order": null,
           "refundTransactionIds": "[]"
         },
@@ -170635,13 +170863,13 @@
           "currency": "CNY",
           "cents": 500,
           "amount": 5,
-          "category": "待分类消费",
+          "category": "生活服务",
           "merchant": "网上消费 支付宝，丰巢网络技术有限公司",
           "sourceRefs": "S0326",
           "categoryBefore": "待分类消费",
           "purpose": "网上消费 支付宝，丰巢网络技术有限公司",
           "matchStatus": "原记录待补证据",
-          "basis": "沿用历史分类，未新增商品依据",
+          "basis": "根据已核实的商品或商户类别归类",
           "order": null,
           "refundTransactionIds": "[]"
         },
@@ -170671,13 +170899,13 @@
           "currency": "CNY",
           "cents": 3900,
           "amount": 39,
-          "category": "待分类消费",
+          "category": "餐饮",
           "merchant": "网上消费 支付宝，云边坡牛肉趴呼米线",
           "sourceRefs": "S0326, F0133",
           "categoryBefore": "待分类消费",
           "purpose": "网上消费 支付宝，云边坡牛肉趴呼米线",
           "matchStatus": "原记录待补证据",
-          "basis": "沿用历史分类，未新增商品依据",
+          "basis": "根据已核实的商品或商户类别归类",
           "order": null,
           "refundTransactionIds": "[]"
         },
@@ -172183,13 +172411,13 @@
           "currency": "CNY",
           "cents": 6500,
           "amount": 65,
-          "category": "待分类消费",
+          "category": "餐饮",
           "merchant": "网上消费 支付宝，乔杉杉生烫牛肉米线",
           "sourceRefs": "S0326, F0203",
           "categoryBefore": "待分类消费",
           "purpose": "网上消费 支付宝，乔杉杉生烫牛肉米线",
           "matchStatus": "原记录待补证据",
-          "basis": "沿用历史分类，未新增商品依据",
+          "basis": "根据已核实的商品或商户类别归类",
           "order": null,
           "refundTransactionIds": "[]"
         },
@@ -172255,13 +172483,13 @@
           "currency": "CNY",
           "cents": 780,
           "amount": 7.8,
-          "category": "待分类消费",
+          "category": "餐饮",
           "merchant": "网上消费 支付宝，支付宝-消费-乔杉杉生烫牛肉米线",
           "sourceRefs": "S0326, F0204",
           "categoryBefore": "待分类消费",
           "purpose": "网上消费 支付宝，支付宝-消费-乔杉杉生烫牛肉米线",
           "matchStatus": "原记录待补证据",
-          "basis": "沿用历史分类，未新增商品依据",
+          "basis": "根据已核实的商品或商户类别归类",
           "order": null,
           "refundTransactionIds": "[]"
         },
@@ -172903,13 +173131,13 @@
           "currency": "CNY",
           "cents": 500,
           "amount": 5,
-          "category": "待分类消费",
+          "category": "生活服务",
           "merchant": "网上消费 支付宝，丰巢网络技术有限公司",
           "sourceRefs": "S0386",
           "categoryBefore": "待分类消费",
           "purpose": "网上消费 支付宝，丰巢网络技术有限公司",
           "matchStatus": "原记录待补证据",
-          "basis": "沿用历史分类，未新增商品依据",
+          "basis": "根据已核实的商品或商户类别归类",
           "order": null,
           "refundTransactionIds": "[]"
         },
@@ -173911,13 +174139,13 @@
           "currency": "CNY",
           "cents": 4000,
           "amount": 40,
-          "category": "待分类消费",
+          "category": "餐饮",
           "merchant": "网上消费 财付通，茶百道",
           "sourceRefs": "S0429, F0444",
           "categoryBefore": "待分类消费",
           "purpose": "网上消费 财付通，茶百道",
           "matchStatus": "原记录待补证据",
-          "basis": "沿用历史分类，未新增商品依据",
+          "basis": "根据已核实的商品或商户类别归类",
           "order": null,
           "refundTransactionIds": "[]"
         },
@@ -174019,13 +174247,13 @@
           "currency": "CNY",
           "cents": 500,
           "amount": 5,
-          "category": "待分类消费",
+          "category": "生活服务",
           "merchant": "网上消费 支付宝，丰巢网络技术有限公司",
           "sourceRefs": "S0429",
           "categoryBefore": "待分类消费",
           "purpose": "网上消费 支付宝，丰巢网络技术有限公司",
           "matchStatus": "原记录待补证据",
-          "basis": "沿用历史分类，未新增商品依据",
+          "basis": "根据已核实的商品或商户类别归类",
           "order": null,
           "refundTransactionIds": "[]"
         },
@@ -175063,13 +175291,13 @@
           "currency": "CNY",
           "cents": 3771,
           "amount": 37.71,
-          "category": "待分类消费",
+          "category": "餐饮",
           "merchant": "网上消费 支付宝，支付宝-消费-野人先生现做冰淇淋",
           "sourceRefs": "S0475, F0550",
           "categoryBefore": "待分类消费",
           "purpose": "网上消费 支付宝，支付宝-消费-野人先生现做冰淇淋",
           "matchStatus": "原记录待补证据",
-          "basis": "沿用历史分类，未新增商品依据",
+          "basis": "根据已核实的商品或商户类别归类",
           "order": null,
           "refundTransactionIds": "[]"
         },
@@ -175387,13 +175615,13 @@
           "currency": "CNY",
           "cents": 500,
           "amount": 5,
-          "category": "待分类消费",
+          "category": "生活服务",
           "merchant": "网上消费 支付宝，丰巢网络技术有限公司",
           "sourceRefs": "S0475",
           "categoryBefore": "待分类消费",
           "purpose": "网上消费 支付宝，丰巢网络技术有限公司",
           "matchStatus": "原记录待补证据",
-          "basis": "沿用历史分类，未新增商品依据",
+          "basis": "根据已核实的商品或商户类别归类",
           "order": null,
           "refundTransactionIds": "[]"
         },
@@ -175495,13 +175723,13 @@
           "currency": "CNY",
           "cents": 3550,
           "amount": 35.5,
-          "category": "待分类消费",
+          "category": "餐饮",
           "merchant": "网上消费 支付宝，大胡子冰可可",
           "sourceRefs": "S0475, F0635",
           "categoryBefore": "待分类消费",
           "purpose": "网上消费 支付宝，大胡子冰可可",
           "matchStatus": "原记录待补证据",
-          "basis": "沿用历史分类，未新增商品依据",
+          "basis": "根据已核实的商品或商户类别归类",
           "order": null,
           "refundTransactionIds": "[]"
         },
@@ -177655,13 +177883,13 @@
           "currency": "CNY",
           "cents": 28400,
           "amount": 284,
-          "category": "待分类消费",
+          "category": "餐饮",
           "merchant": "网上消费 美团支付，大众点评App炙音烧鸟小酒馆",
           "sourceRefs": "S0825, S1003, F1313",
           "categoryBefore": "待分类消费",
           "purpose": "网上消费 美团支付，大众点评App炙音烧鸟小酒馆",
           "matchStatus": "原记录待补证据",
-          "basis": "沿用历史分类，未新增商品依据",
+          "basis": "根据已核实的商品或商户类别归类",
           "order": null,
           "refundTransactionIds": "[]"
         },
@@ -177745,13 +177973,13 @@
           "currency": "CNY",
           "cents": 452,
           "amount": 4.52,
-          "category": "待分类消费",
+          "category": "餐饮",
           "merchant": "网上消费 财付通，苏州市簌粟饮品有限公司",
           "sourceRefs": "S0825, S1003, F1330",
           "categoryBefore": "待分类消费",
           "purpose": "网上消费 财付通，苏州市簌粟饮品有限公司",
           "matchStatus": "原记录待补证据",
-          "basis": "沿用历史分类，未新增商品依据",
+          "basis": "根据已核实的商品或商户类别归类",
           "order": null,
           "refundTransactionIds": "[]"
         },
@@ -177799,13 +178027,13 @@
           "currency": "CNY",
           "cents": 2600,
           "amount": 26,
-          "category": "待分类消费",
+          "category": "餐饮",
           "merchant": "网上消费 财付通，微信支付-夜匠·impop鲜串酒厂（时尚水岸店）",
           "sourceRefs": "S0825, S1003, F1331",
           "categoryBefore": "待分类消费",
           "purpose": "网上消费 财付通，微信支付-夜匠·impop鲜串酒厂（时尚水岸店）",
           "matchStatus": "原记录待补证据",
-          "basis": "沿用历史分类，未新增商品依据",
+          "basis": "根据已核实的商品或商户类别归类",
           "order": null,
           "refundTransactionIds": "[]"
         },
@@ -177997,13 +178225,13 @@
           "currency": "CNY",
           "cents": 51500,
           "amount": 515,
-          "category": "待分类消费",
+          "category": "餐饮",
           "merchant": "网上消费 财付通，寿司郎上海中山公园龙之梦店上海分",
           "sourceRefs": "S0825, S1003, F1345",
           "categoryBefore": "待分类消费",
           "purpose": "网上消费 财付通，寿司郎上海中山公园龙之梦店上海分",
           "matchStatus": "原记录待补证据",
-          "basis": "沿用历史分类，未新增商品依据",
+          "basis": "根据已核实的商品或商户类别归类",
           "order": null,
           "refundTransactionIds": "[]"
         },
@@ -178303,13 +178531,13 @@
           "currency": "CNY",
           "cents": 500,
           "amount": 5,
-          "category": "待分类消费",
+          "category": "生活服务",
           "merchant": "网上消费 支付宝，丰巢网络技术有限公司",
           "sourceRefs": "S0825, S1003, F1356",
           "categoryBefore": "待分类消费",
           "purpose": "网上消费 支付宝，丰巢网络技术有限公司",
           "matchStatus": "原记录待补证据",
-          "basis": "沿用历史分类，未新增商品依据",
+          "basis": "根据已核实的商品或商户类别归类",
           "order": null,
           "refundTransactionIds": "[]"
         },
@@ -179779,13 +180007,13 @@
           "currency": "CNY",
           "cents": 41800,
           "amount": 418,
-          "category": "待分类消费",
+          "category": "服饰鞋包",
           "merchant": "网上消费 财付通，优衣库",
           "sourceRefs": "S0893, S1004, F1437",
           "categoryBefore": "待分类消费",
           "purpose": "网上消费 财付通，优衣库",
           "matchStatus": "原记录待补证据",
-          "basis": "沿用历史分类，未新增商品依据",
+          "basis": "根据已核实的商品或商户类别归类",
           "order": null,
           "refundTransactionIds": "[]"
         },
@@ -181039,13 +181267,13 @@
           "currency": "CNY",
           "cents": 2800,
           "amount": 28,
-          "category": "待分类消费",
+          "category": "餐饮",
           "merchant": "网上消费 财付通，野人先生现做冰淇淋",
           "sourceRefs": "S0893, S1004, F1514",
           "categoryBefore": "待分类消费",
           "purpose": "网上消费 财付通，野人先生现做冰淇淋",
           "matchStatus": "原记录待补证据",
-          "basis": "沿用历史分类，未新增商品依据",
+          "basis": "根据已核实的商品或商户类别归类",
           "order": null,
           "refundTransactionIds": "[]"
         },
@@ -181237,13 +181465,13 @@
           "currency": "CNY",
           "cents": 3618,
           "amount": 36.18,
-          "category": "待分类消费",
+          "category": "餐饮",
           "merchant": "网上消费 支付宝，支付宝-消费-紫燕食品集团股份有限公司",
           "sourceRefs": "S0893, S1004, F1523",
           "categoryBefore": "待分类消费",
           "purpose": "网上消费 支付宝，支付宝-消费-紫燕食品集团股份有限公司",
           "matchStatus": "原记录待补证据",
-          "basis": "沿用历史分类，未新增商品依据",
+          "basis": "根据已核实的商品或商户类别归类",
           "order": null,
           "refundTransactionIds": "[]"
         },
@@ -181579,13 +181807,13 @@
           "currency": "CNY",
           "cents": 5400,
           "amount": 54,
-          "category": "待分类消费",
+          "category": "餐饮",
           "merchant": "网上消费 财付通，313羊庄·铁锅烀羊肉",
           "sourceRefs": "S0893, S1004, F1545",
           "categoryBefore": "待分类消费",
           "purpose": "网上消费 财付通，313羊庄·铁锅烀羊肉",
           "matchStatus": "原记录待补证据",
-          "basis": "沿用历史分类，未新增商品依据",
+          "basis": "根据已核实的商品或商户类别归类",
           "order": null,
           "refundTransactionIds": "[]"
         },
@@ -181723,13 +181951,13 @@
           "currency": "CNY",
           "cents": 500,
           "amount": 5,
-          "category": "待分类消费",
+          "category": "生活服务",
           "merchant": "网上消费 支付宝，丰巢网络技术有限公司",
           "sourceRefs": "S0893, S1004, F1548",
           "categoryBefore": "待分类消费",
           "purpose": "网上消费 支付宝，丰巢网络技术有限公司",
           "matchStatus": "原记录待补证据",
-          "basis": "沿用历史分类，未新增商品依据",
+          "basis": "根据已核实的商品或商户类别归类",
           "order": null,
           "refundTransactionIds": "[]"
         },
@@ -182011,13 +182239,13 @@
           "currency": "CNY",
           "cents": 18985,
           "amount": 189.85,
-          "category": "待分类消费",
+          "category": "食品日用",
           "merchant": "网上消费 财付通，金贸火腿有限公司第二门店",
           "sourceRefs": "S0893, S1004, F1568",
           "categoryBefore": "待分类消费",
           "purpose": "网上消费 财付通，金贸火腿有限公司第二门店",
           "matchStatus": "原记录待补证据",
-          "basis": "沿用历史分类，未新增商品依据",
+          "basis": "根据已核实的商品或商户类别归类",
           "order": null,
           "refundTransactionIds": "[]"
         },
@@ -182749,13 +182977,13 @@
           "currency": "CNY",
           "cents": 3280,
           "amount": 32.8,
-          "category": "待分类消费",
+          "category": "餐饮",
           "merchant": "网上消费 财付通，苏州市继之饮品有限公司",
           "sourceRefs": "S0893, S1004, F1611",
           "categoryBefore": "待分类消费",
           "purpose": "网上消费 财付通，苏州市继之饮品有限公司",
           "matchStatus": "原记录待补证据",
-          "basis": "沿用历史分类，未新增商品依据",
+          "basis": "根据已核实的商品或商户类别归类",
           "order": null,
           "refundTransactionIds": "[]"
         },
@@ -182911,13 +183139,13 @@
           "currency": "CNY",
           "cents": 15500,
           "amount": 155,
-          "category": "待分类消费",
+          "category": "餐饮",
           "merchant": "网上消费 财付通，姑苏区椿武里米线店（个体工商户）",
           "sourceRefs": "S0893, S1004, F1614",
           "categoryBefore": "待分类消费",
           "purpose": "网上消费 财付通，姑苏区椿武里米线店（个体工商户）",
           "matchStatus": "原记录待补证据",
-          "basis": "沿用历史分类，未新增商品依据",
+          "basis": "根据已核实的商品或商户类别归类",
           "order": null,
           "refundTransactionIds": "[]"
         },
@@ -182965,13 +183193,13 @@
           "currency": "CNY",
           "cents": 3000,
           "amount": 30,
-          "category": "待分类消费",
+          "category": "餐饮",
           "merchant": "网上消费 财付通，姑苏区椿武里米线店（个体工商户）",
           "sourceRefs": "S0893, S1004, F1624",
           "categoryBefore": "待分类消费",
           "purpose": "网上消费 财付通，姑苏区椿武里米线店（个体工商户）",
           "matchStatus": "原记录待补证据",
-          "basis": "沿用历史分类，未新增商品依据",
+          "basis": "根据已核实的商品或商户类别归类",
           "order": null,
           "refundTransactionIds": "[]"
         },
@@ -182983,13 +183211,13 @@
           "currency": "CNY",
           "cents": 12500,
           "amount": 125,
-          "category": "待分类消费",
+          "category": "餐饮",
           "merchant": "网上消费 财付通，姑苏区椿武里米线店（个体工商户）",
           "sourceRefs": "S0893, S1004, F1623",
           "categoryBefore": "待分类消费",
           "purpose": "网上消费 财付通，姑苏区椿武里米线店（个体工商户）",
           "matchStatus": "原记录待补证据",
-          "basis": "沿用历史分类，未新增商品依据",
+          "basis": "根据已核实的商品或商户类别归类",
           "order": null,
           "refundTransactionIds": "[]"
         },
@@ -183019,13 +183247,13 @@
           "currency": "CNY",
           "cents": 2200,
           "amount": 22,
-          "category": "待分类消费",
+          "category": "餐饮",
           "merchant": "网上消费 财付通，细记港九大牌档（仁恒仓街店）",
           "sourceRefs": "S0893, S1004, F1626",
           "categoryBefore": "待分类消费",
           "purpose": "网上消费 财付通，细记港九大牌档（仁恒仓街店）",
           "matchStatus": "原记录待补证据",
-          "basis": "沿用历史分类，未新增商品依据",
+          "basis": "根据已核实的商品或商户类别归类",
           "order": null,
           "refundTransactionIds": "[]"
         },
@@ -183109,13 +183337,13 @@
           "currency": "CNY",
           "cents": 4754,
           "amount": 47.54,
-          "category": "待分类消费",
+          "category": "餐饮",
           "merchant": "网上消费 支付宝，支付宝-消费-成都你六姐上海青浦富绅时代店",
           "sourceRefs": "S0893, S1004, F1628",
           "categoryBefore": "待分类消费",
           "purpose": "网上消费 支付宝，支付宝-消费-成都你六姐上海青浦富绅时代店",
           "matchStatus": "原记录待补证据",
-          "basis": "沿用历史分类，未新增商品依据",
+          "basis": "根据已核实的商品或商户类别归类",
           "order": null,
           "refundTransactionIds": "[]"
         },
@@ -183415,13 +183643,13 @@
           "currency": "CNY",
           "cents": 5000,
           "amount": 50,
-          "category": "待分类消费",
+          "category": "休闲娱乐",
           "merchant": "网上消费 财付通，乐动力汾湖",
           "sourceRefs": "S1035, S1005, F1654",
           "categoryBefore": "待分类消费",
           "purpose": "网上消费 财付通，乐动力汾湖",
           "matchStatus": "原记录待补证据",
-          "basis": "沿用历史分类，未新增商品依据",
+          "basis": "根据已核实的商品或商户类别归类",
           "order": null,
           "refundTransactionIds": "[]"
         },
@@ -183505,13 +183733,13 @@
           "currency": "CNY",
           "cents": 4102,
           "amount": 41.02,
-          "category": "待分类消费",
+          "category": "餐饮",
           "merchant": "网上消费 支付宝，成都你六姐店",
           "sourceRefs": "S1035, S1005, F1647",
           "categoryBefore": "待分类消费",
           "purpose": "网上消费 支付宝，成都你六姐店",
           "matchStatus": "原记录待补证据",
-          "basis": "沿用历史分类，未新增商品依据",
+          "basis": "根据已核实的商品或商户类别归类",
           "order": null,
           "refundTransactionIds": "[]"
         },
@@ -183649,13 +183877,13 @@
           "currency": "CNY",
           "cents": 4840,
           "amount": 48.4,
-          "category": "待分类消费",
+          "category": "食品日用",
           "merchant": "网上消费 支付宝，养馋记嘉兴江南摩尔店",
           "sourceRefs": "S1035, S1005, F1662",
           "categoryBefore": "待分类消费",
           "purpose": "网上消费 支付宝，养馋记嘉兴江南摩尔店",
           "matchStatus": "原记录待补证据",
-          "basis": "沿用历史分类，未新增商品依据",
+          "basis": "根据已核实的商品或商户类别归类",
           "order": null,
           "refundTransactionIds": "[]"
         },
@@ -183883,13 +184111,13 @@
           "currency": "CNY",
           "cents": 3420,
           "amount": 34.2,
-          "category": "待分类消费",
+          "category": "餐饮",
           "merchant": "网上消费 财付通，CHAGEE霸王茶姬",
           "sourceRefs": "S1035, S1005, F1677",
           "categoryBefore": "待分类消费",
           "purpose": "网上消费 财付通，CHAGEE霸王茶姬",
           "matchStatus": "原记录待补证据",
-          "basis": "沿用历史分类，未新增商品依据",
+          "basis": "根据已核实的商品或商户类别归类",
           "order": null,
           "refundTransactionIds": "[]"
         },
@@ -183919,13 +184147,13 @@
           "currency": "CNY",
           "cents": 4500,
           "amount": 45,
-          "category": "待分类消费",
+          "category": "餐饮",
           "merchant": "网上消费 财付通，椿田熟成茶行",
           "sourceRefs": "S1035, S1005, F1679",
           "categoryBefore": "待分类消费",
           "purpose": "网上消费 财付通，椿田熟成茶行",
           "matchStatus": "原记录待补证据",
-          "basis": "沿用历史分类，未新增商品依据",
+          "basis": "根据已核实的商品或商户类别归类",
           "order": null,
           "refundTransactionIds": "[]"
         },
@@ -184315,13 +184543,13 @@
           "currency": "CNY",
           "cents": 1290,
           "amount": 12.9,
-          "category": "待分类消费",
+          "category": "餐饮",
           "merchant": "网上消费 财付通，CoCo都可",
           "sourceRefs": "S1035, S1005, F1704",
           "categoryBefore": "待分类消费",
           "purpose": "网上消费 财付通，CoCo都可",
           "matchStatus": "原记录待补证据",
-          "basis": "沿用历史分类，未新增商品依据",
+          "basis": "根据已核实的商品或商户类别归类",
           "order": null,
           "refundTransactionIds": "[]"
         },
@@ -184351,13 +184579,13 @@
           "currency": "CNY",
           "cents": 2500,
           "amount": 25,
-          "category": "待分类消费",
+          "category": "休闲娱乐",
           "merchant": "网上消费 支付宝，苏州吴江橙小狮体育文化有限公司",
           "sourceRefs": "S1035, S1005, F1720",
           "categoryBefore": "待分类消费",
           "purpose": "网上消费 支付宝，苏州吴江橙小狮体育文化有限公司",
           "matchStatus": "原记录待补证据",
-          "basis": "沿用历史分类，未新增商品依据",
+          "basis": "根据已核实的商品或商户类别归类",
           "order": null,
           "refundTransactionIds": "[]"
         },
@@ -184369,13 +184597,13 @@
           "currency": "CNY",
           "cents": 3671,
           "amount": 36.71,
-          "category": "待分类消费",
+          "category": "餐饮",
           "merchant": "网上消费 支付宝，成都你六姐店",
           "sourceRefs": "S1035, S1005, F1710",
           "categoryBefore": "待分类消费",
           "purpose": "网上消费 支付宝，成都你六姐店",
           "matchStatus": "原记录待补证据",
-          "basis": "沿用历史分类，未新增商品依据",
+          "basis": "根据已核实的商品或商户类别归类",
           "order": null,
           "refundTransactionIds": "[]"
         },
@@ -184567,7 +184795,7 @@
           "currency": "CNY",
           "cents": 42000,
           "amount": 420,
-          "category": "购物",
+          "category": "医疗健康",
           "merchant": "网上消费 支付宝，拼多多平台商户",
           "sourceRefs": "S1035, S1005, F1726",
           "categoryBefore": "购物",
@@ -185179,13 +185407,13 @@
           "currency": "CNY",
           "cents": 1400,
           "amount": 14,
-          "category": "待分类消费",
+          "category": "休闲娱乐",
           "merchant": "网上消费 财付通，拖马斯健身会所旗舰店",
           "sourceRefs": "S1035, S1005, F1757",
           "categoryBefore": "待分类消费",
           "purpose": "网上消费 财付通，拖马斯健身会所旗舰店",
           "matchStatus": "原记录待补证据",
-          "basis": "沿用历史分类，未新增商品依据",
+          "basis": "根据已核实的商品或商户类别归类",
           "order": null,
           "refundTransactionIds": "[]"
         },
@@ -185269,13 +185497,13 @@
           "currency": "CNY",
           "cents": 100,
           "amount": 1,
-          "category": "待分类消费",
+          "category": "生活服务",
           "merchant": "网上消费 支付宝，深圳市丰巢科技有限公司",
           "sourceRefs": "S1035, S1005, F1755",
           "categoryBefore": "待分类消费",
           "purpose": "网上消费 支付宝，深圳市丰巢科技有限公司",
           "matchStatus": "原记录待补证据",
-          "basis": "沿用历史分类，未新增商品依据",
+          "basis": "根据已核实的商品或商户类别归类",
           "order": null,
           "refundTransactionIds": "[]"
         },
@@ -185377,13 +185605,13 @@
           "currency": "CNY",
           "cents": 887,
           "amount": 8.87,
-          "category": "待分类消费",
+          "category": "餐饮",
           "merchant": "网上消费 支付宝，十尾鲜上海青浦招商花园城店",
           "sourceRefs": "S1035, S1005, F1772",
           "categoryBefore": "待分类消费",
           "purpose": "网上消费 支付宝，十尾鲜上海青浦招商花园城店",
           "matchStatus": "原记录待补证据",
-          "basis": "沿用历史分类，未新增商品依据",
+          "basis": "根据已核实的商品或商户类别归类",
           "order": null,
           "refundTransactionIds": "[]"
         },
@@ -185593,13 +185821,13 @@
           "currency": "CNY",
           "cents": 2200,
           "amount": 22,
-          "category": "待分类消费",
+          "category": "餐饮",
           "merchant": "网上消费 财付通，椿田熟成茶行",
           "sourceRefs": "S1035, S1005, F1776",
           "categoryBefore": "待分类消费",
           "purpose": "网上消费 财付通，椿田熟成茶行",
           "matchStatus": "原记录待补证据",
-          "basis": "沿用历史分类，未新增商品依据",
+          "basis": "根据已核实的商品或商户类别归类",
           "order": null,
           "refundTransactionIds": "[]"
         },
@@ -185701,13 +185929,13 @@
           "currency": "CNY",
           "cents": 7800,
           "amount": 78,
-          "category": "待分类消费",
+          "category": "餐饮",
           "merchant": "网上消费 财付通，萨莉亚淀山湖大道二店",
           "sourceRefs": "S1035, S1005, F1790",
           "categoryBefore": "待分类消费",
           "purpose": "网上消费 财付通，萨莉亚淀山湖大道二店",
           "matchStatus": "原记录待补证据",
-          "basis": "沿用历史分类，未新增商品依据",
+          "basis": "根据已核实的商品或商户类别归类",
           "order": null,
           "refundTransactionIds": "[]"
         },
@@ -186007,7 +186235,7 @@
           "currency": "CNY",
           "cents": 14480,
           "amount": 144.8,
-          "category": "购物",
+          "category": "食品日用",
           "merchant": "网上消费 支付宝，支付宝-消费-拼多多平台商户",
           "sourceRefs": "S1035, S1005, F1816",
           "categoryBefore": "购物",
@@ -186511,13 +186739,13 @@
           "currency": "CNY",
           "cents": 500,
           "amount": 5,
-          "category": "待分类消费",
+          "category": "生活服务",
           "merchant": "网上消费 支付宝，丰巢网络技术有限公司",
           "sourceRefs": "S1035, S1005, F1847",
           "categoryBefore": "待分类消费",
           "purpose": "网上消费 支付宝，丰巢网络技术有限公司",
           "matchStatus": "原记录待补证据",
-          "basis": "沿用历史分类，未新增商品依据",
+          "basis": "根据已核实的商品或商户类别归类",
           "order": null,
           "refundTransactionIds": "[]"
         },
@@ -186655,13 +186883,13 @@
           "currency": "CNY",
           "cents": 1000,
           "amount": 10,
-          "category": "待分类消费",
+          "category": "餐饮",
           "merchant": "网上消费 支付宝，支付宝-消费-巡茶",
           "sourceRefs": "S1035, S1005, F1856",
           "categoryBefore": "待分类消费",
           "purpose": "网上消费 支付宝，支付宝-消费-巡茶",
           "matchStatus": "原记录待补证据",
-          "basis": "沿用历史分类，未新增商品依据",
+          "basis": "根据已核实的商品或商户类别归类",
           "order": null,
           "refundTransactionIds": "[]"
         },
@@ -187447,13 +187675,13 @@
           "currency": "CNY",
           "cents": 3700,
           "amount": 37,
-          "category": "待分类消费",
+          "category": "餐饮",
           "merchant": "网上消费 财付通，裕莲茶楼（上海打浦桥日月光店）",
           "sourceRefs": "S1035, S1005, F1917",
           "categoryBefore": "待分类消费",
           "purpose": "网上消费 财付通，裕莲茶楼（上海打浦桥日月光店）",
           "matchStatus": "原记录待补证据",
-          "basis": "沿用历史分类，未新增商品依据",
+          "basis": "根据已核实的商品或商户类别归类",
           "order": null,
           "refundTransactionIds": "[]"
         },
@@ -187735,13 +187963,13 @@
           "currency": "CNY",
           "cents": 3000,
           "amount": 30,
-          "category": "待分类消费",
+          "category": "生活服务",
           "merchant": "网上消费 财付通，货拉拉",
           "sourceRefs": "S1035, S1005",
           "categoryBefore": "待分类消费",
           "purpose": "网上消费 财付通，货拉拉",
           "matchStatus": "原记录待补证据",
-          "basis": "沿用历史分类，未新增商品依据",
+          "basis": "根据已核实的商品或商户类别归类",
           "order": null,
           "refundTransactionIds": "[]"
         },
@@ -187825,13 +188053,13 @@
           "currency": "CNY",
           "cents": 11368,
           "amount": 113.68,
-          "category": "待分类消费",
+          "category": "生活服务",
           "merchant": "网上消费 财付通，货拉拉",
           "sourceRefs": "S1035, S1005, F1939",
           "categoryBefore": "待分类消费",
           "purpose": "网上消费 财付通，货拉拉",
           "matchStatus": "原记录待补证据",
-          "basis": "沿用历史分类，未新增商品依据",
+          "basis": "根据已核实的商品或商户类别归类",
           "order": null,
           "refundTransactionIds": "[]"
         },
@@ -188149,13 +188377,13 @@
           "currency": "CNY",
           "cents": 3900,
           "amount": 39,
-          "category": "待分类消费",
+          "category": "餐饮",
           "merchant": "网上消费 支付宝，锡山区福爱五洲快餐店",
           "sourceRefs": "S1265, S1133, F1957",
           "categoryBefore": "待分类消费",
           "purpose": "网上消费 支付宝，锡山区福爱五洲快餐店",
           "matchStatus": "原记录待补证据",
-          "basis": "沿用历史分类，未新增商品依据",
+          "basis": "根据已核实的商品或商户类别归类",
           "order": null,
           "refundTransactionIds": "[]"
         },
@@ -188365,13 +188593,13 @@
           "currency": "CNY",
           "cents": 32800,
           "amount": 328,
-          "category": "待分类消费",
+          "category": "餐饮",
           "merchant": "网上消费 财付通，北京南门涮肉有限公司",
           "sourceRefs": "S1265, S1133, F1970",
           "categoryBefore": "待分类消费",
           "purpose": "网上消费 财付通，北京南门涮肉有限公司",
           "matchStatus": "原记录待补证据",
-          "basis": "沿用历史分类，未新增商品依据",
+          "basis": "根据已核实的商品或商户类别归类",
           "order": null,
           "refundTransactionIds": "[]"
         },
@@ -188383,13 +188611,13 @@
           "currency": "CNY",
           "cents": 41600,
           "amount": 416,
-          "category": "待分类消费",
+          "category": "餐饮",
           "merchant": "网上消费 财付通，微信支付-酒鬼金居酒屋のんべい（东升科技园店）",
           "sourceRefs": "S1265, S1133, F1974",
           "categoryBefore": "待分类消费",
           "purpose": "网上消费 财付通，微信支付-酒鬼金居酒屋のんべい（东升科技园店）",
           "matchStatus": "原记录待补证据",
-          "basis": "沿用历史分类，未新增商品依据",
+          "basis": "根据已核实的商品或商户类别归类",
           "order": null,
           "refundTransactionIds": "[]"
         },
@@ -188563,13 +188791,13 @@
           "currency": "CNY",
           "cents": 3100,
           "amount": 31,
-          "category": "待分类消费",
+          "category": "餐饮",
           "merchant": "网上消费 美团支付，美团外卖App沂蒙山特色炒鸡（回龙观东大街一",
           "sourceRefs": "S1265, S1133, S1018, F1981",
           "categoryBefore": "待分类消费",
           "purpose": "网上消费 美团支付，美团外卖App沂蒙山特色炒鸡（回龙观东大街一",
           "matchStatus": "原记录待补证据",
-          "basis": "沿用历史分类，未新增商品依据",
+          "basis": "根据已核实的商品或商户类别归类",
           "order": null,
           "refundTransactionIds": "[]"
         },
@@ -188671,13 +188899,13 @@
           "currency": "CNY",
           "cents": 4490,
           "amount": 44.9,
-          "category": "待分类消费",
+          "category": "餐饮",
           "merchant": "网上消费 美团支付，美团外卖App秦聚源脆皮烤鸭北京烤鸭（安宁庄",
           "sourceRefs": "S1265, S1133, S1015, F1990",
           "categoryBefore": "待分类消费",
           "purpose": "网上消费 美团支付，美团外卖App秦聚源脆皮烤鸭北京烤鸭（安宁庄",
           "matchStatus": "原记录待补证据",
-          "basis": "沿用历史分类，未新增商品依据",
+          "basis": "根据已核实的商品或商户类别归类",
           "order": null,
           "refundTransactionIds": "[]"
         },
@@ -189085,13 +189313,13 @@
           "currency": "CNY",
           "cents": 0,
           "amount": 0,
-          "category": "待分类消费",
+          "category": "订阅软件",
           "merchant": "华为云 消费",
           "sourceRefs": "S0963",
           "categoryBefore": "待分类消费",
           "purpose": "华为云 消费",
           "matchStatus": "原记录待补证据",
-          "basis": "沿用历史分类，未新增商品依据",
+          "basis": "根据已核实的商品或商户类别归类",
           "order": null,
           "refundTransactionIds": "[]"
         },
@@ -189301,13 +189529,13 @@
           "currency": "CNY",
           "cents": 4500,
           "amount": 45,
-          "category": "待分类消费",
+          "category": "餐饮",
           "merchant": "网上消费 美团支付，美团外卖App桃圆记糖水铺子",
           "sourceRefs": "S1265, S1133, S0945, F2031",
           "categoryBefore": "待分类消费",
           "purpose": "网上消费 美团支付，美团外卖App桃圆记糖水铺子",
           "matchStatus": "原记录待补证据",
-          "basis": "沿用历史分类，未新增商品依据",
+          "basis": "根据已核实的商品或商户类别归类",
           "order": null,
           "refundTransactionIds": "[]"
         },
@@ -189337,13 +189565,13 @@
           "currency": "CNY",
           "cents": 3000,
           "amount": 30,
-          "category": "待分类消费",
+          "category": "餐饮",
           "merchant": "网上消费 美团支付，美团外卖AppChaTraMue手标泰式茶（CP静安店）",
           "sourceRefs": "S1265, S1133, S1445, F2030",
           "categoryBefore": "待分类消费",
           "purpose": "网上消费 美团支付，美团外卖AppChaTraMue手标泰式茶（CP静安店）",
           "matchStatus": "原记录待补证据",
-          "basis": "沿用历史分类，未新增商品依据",
+          "basis": "根据已核实的商品或商户类别归类",
           "order": null,
           "refundTransactionIds": "[]"
         },
@@ -189571,13 +189799,13 @@
           "currency": "CNY",
           "cents": 16890,
           "amount": 168.9,
-          "category": "待分类消费",
+          "category": "服饰鞋包",
           "merchant": "网上消费 支付宝，支付宝-消费-AY男装的店",
           "sourceRefs": "S1265, S1133, S1433, F2045",
           "categoryBefore": "待分类消费",
           "purpose": "网上消费 支付宝，支付宝-消费-AY男装的店",
           "matchStatus": "原记录待补证据",
-          "basis": "沿用历史分类，未新增商品依据",
+          "basis": "根据已核实的商品或商户类别归类",
           "order": null,
           "refundTransactionIds": "[]"
         },
@@ -189697,13 +189925,13 @@
           "currency": "CNY",
           "cents": 800,
           "amount": 8,
-          "category": "待分类消费",
+          "category": "休闲娱乐",
           "merchant": "网上消费 支付宝，天源宝石浴宫",
           "sourceRefs": "S1265, S1133, S1414, F2060",
           "categoryBefore": "待分类消费",
           "purpose": "网上消费 支付宝，天源宝石浴宫",
           "matchStatus": "原记录待补证据",
-          "basis": "沿用历史分类，未新增商品依据",
+          "basis": "根据已核实的商品或商户类别归类",
           "order": null,
           "refundTransactionIds": "[]"
         },
@@ -189715,13 +189943,13 @@
           "currency": "CNY",
           "cents": 12500,
           "amount": 125,
-          "category": "待分类消费",
+          "category": "餐饮",
           "merchant": "网上消费 财付通，小福地家常菜",
           "sourceRefs": "S1265, S1133, S1421, F2052",
           "categoryBefore": "待分类消费",
           "purpose": "网上消费 财付通，小福地家常菜",
           "matchStatus": "原记录待补证据",
-          "basis": "沿用历史分类，未新增商品依据",
+          "basis": "根据已核实的商品或商户类别归类",
           "order": null,
           "refundTransactionIds": "[]"
         },
@@ -189733,13 +189961,13 @@
           "currency": "CNY",
           "cents": 10620,
           "amount": 106.2,
-          "category": "待分类消费",
+          "category": "休闲娱乐",
           "merchant": "网上消费 美团支付，大众点评App天源宝石浴宫(和平店)",
           "sourceRefs": "S1265, S1133, S1415, F2049",
           "categoryBefore": "待分类消费",
           "purpose": "网上消费 美团支付，大众点评App天源宝石浴宫(和平店)",
           "matchStatus": "原记录待补证据",
-          "basis": "沿用历史分类，未新增商品依据",
+          "basis": "根据已核实的商品或商户类别归类",
           "order": null,
           "refundTransactionIds": "[]"
         },
@@ -189805,13 +190033,13 @@
           "currency": "CNY",
           "cents": 1578,
           "amount": 15.78,
-          "category": "待分类消费",
+          "category": "餐饮",
           "merchant": "网上消费 美团支付，美团外卖App阿嬷芋圆（和平沈音店）",
           "sourceRefs": "S1265, S1133, S1410, F2063",
           "categoryBefore": "待分类消费",
           "purpose": "网上消费 美团支付，美团外卖App阿嬷芋圆（和平沈音店）",
           "matchStatus": "原记录待补证据",
-          "basis": "沿用历史分类，未新增商品依据",
+          "basis": "根据已核实的商品或商户类别归类",
           "order": null,
           "refundTransactionIds": "[]"
         },
@@ -190093,13 +190321,13 @@
           "currency": "CNY",
           "cents": 500,
           "amount": 5,
-          "category": "待分类消费",
+          "category": "生活服务",
           "merchant": "网上消费 支付宝，丰巢网络技术有限公司",
           "sourceRefs": "S1265, S1133, S1387, F2077",
           "categoryBefore": "待分类消费",
           "purpose": "网上消费 支付宝，丰巢网络技术有限公司",
           "matchStatus": "原记录待补证据",
-          "basis": "沿用历史分类，未新增商品依据",
+          "basis": "根据已核实的商品或商户类别归类",
           "order": null,
           "refundTransactionIds": "[]"
         },
@@ -191101,13 +191329,13 @@
           "currency": "CNY",
           "cents": 2052,
           "amount": 20.52,
-          "category": "待分类消费",
+          "category": "餐饮",
           "merchant": "网上消费 美团支付，美团外卖App1点点（新溪路店）",
           "sourceRefs": "S1265, S1133, S1284, F2134",
           "categoryBefore": "待分类消费",
           "purpose": "网上消费 美团支付，美团外卖App1点点（新溪路店）",
           "matchStatus": "原记录待补证据",
-          "basis": "沿用历史分类，未新增商品依据",
+          "basis": "根据已核实的商品或商户类别归类",
           "order": null,
           "refundTransactionIds": "[]"
         },
@@ -191371,13 +191599,13 @@
           "currency": "CNY",
           "cents": 2440,
           "amount": 24.4,
-          "category": "待分类消费",
+          "category": "餐饮",
           "merchant": "网上消费 美团支付，美团外卖App爷爷不泡茶（上海青浦东方商厦店",
           "sourceRefs": "S1681, S1258, F2158",
           "categoryBefore": "待分类消费",
           "purpose": "网上消费 美团支付，美团外卖App爷爷不泡茶（上海青浦东方商厦店",
           "matchStatus": "原记录待补证据",
-          "basis": "沿用历史分类，未新增商品依据",
+          "basis": "根据已核实的商品或商户类别归类",
           "order": null,
           "refundTransactionIds": "[]"
         },
@@ -191677,13 +191905,13 @@
           "currency": "CNY",
           "cents": 25560,
           "amount": 255.6,
-          "category": "待分类消费",
+          "category": "生活服务",
           "merchant": "网上消费 财付通，货拉拉",
           "sourceRefs": "S1681, S1219, F2177",
           "categoryBefore": "待分类消费",
           "purpose": "网上消费 财付通，货拉拉",
           "matchStatus": "原记录待补证据",
-          "basis": "沿用历史分类，未新增商品依据",
+          "basis": "根据已核实的商品或商户类别归类",
           "order": null,
           "refundTransactionIds": "[]"
         },
@@ -191713,13 +191941,13 @@
           "currency": "CNY",
           "cents": 36312,
           "amount": 363.12,
-          "category": "待分类消费",
+          "category": "生活服务",
           "merchant": "网上消费 财付通，货拉拉",
           "sourceRefs": "S1681, S1217, F2178",
           "categoryBefore": "待分类消费",
           "purpose": "网上消费 财付通，货拉拉",
           "matchStatus": "原记录待补证据",
-          "basis": "沿用历史分类，未新增商品依据",
+          "basis": "根据已核实的商品或商户类别归类",
           "order": null,
           "refundTransactionIds": "[]"
         },
@@ -191803,13 +192031,13 @@
           "currency": "CNY",
           "cents": 4000,
           "amount": 40,
-          "category": "待分类消费",
+          "category": "餐饮",
           "merchant": "网上消费 财付通，微信支付-烧鸟小酒馆",
           "sourceRefs": "S1681, S1221, F2175",
           "categoryBefore": "待分类消费",
           "purpose": "网上消费 财付通，微信支付-烧鸟小酒馆",
           "matchStatus": "原记录待补证据",
-          "basis": "沿用历史分类，未新增商品依据",
+          "basis": "根据已核实的商品或商户类别归类",
           "order": null,
           "refundTransactionIds": "[]"
         },
@@ -193063,13 +193291,13 @@
           "currency": "CNY",
           "cents": 6680,
           "amount": 66.8,
-          "category": "待分类消费",
+          "category": "休闲娱乐",
           "merchant": "网上消费 美团支付，大众点评App24/7FITNESS健身(浦东陆悦天地店)",
           "sourceRefs": "S1681, S1096, F2256",
           "categoryBefore": "待分类消费",
           "purpose": "网上消费 美团支付，大众点评App24/7FITNESS健身(浦东陆悦天地店)",
           "matchStatus": "原记录待补证据",
-          "basis": "沿用历史分类，未新增商品依据",
+          "basis": "根据已核实的商品或商户类别归类",
           "order": null,
           "refundTransactionIds": "[]"
         },
@@ -193369,13 +193597,13 @@
           "currency": "CNY",
           "cents": 174860,
           "amount": 1748.6,
-          "category": "待分类消费",
+          "category": "休闲娱乐",
           "merchant": "网上消费 抖音支付，深圳贰肆柒健身服务管理有限公司",
           "sourceRefs": "S1681, S1779, F2276",
           "categoryBefore": "待分类消费",
           "purpose": "网上消费 抖音支付，深圳贰肆柒健身服务管理有限公司",
           "matchStatus": "原记录待补证据",
-          "basis": "沿用历史分类，未新增商品依据",
+          "basis": "根据已核实的商品或商户类别归类",
           "order": null,
           "refundTransactionIds": "[]"
         },
@@ -193549,13 +193777,13 @@
           "currency": "CNY",
           "cents": 500,
           "amount": 5,
-          "category": "待分类消费",
+          "category": "生活服务",
           "merchant": "网上消费 支付宝，丰巢网络技术有限公司",
           "sourceRefs": "S1681",
           "categoryBefore": "待分类消费",
           "purpose": "网上消费 支付宝，丰巢网络技术有限公司",
           "matchStatus": "原记录待补证据",
-          "basis": "沿用历史分类，未新增商品依据",
+          "basis": "根据已核实的商品或商户类别归类",
           "order": null,
           "refundTransactionIds": "[]"
         },
@@ -193675,13 +193903,13 @@
           "currency": "CNY",
           "cents": 4990,
           "amount": 49.9,
-          "category": "待分类消费",
+          "category": "餐饮",
           "merchant": "网上消费 美团支付，美团外卖App麦稻中式健康菜（张江店）",
           "sourceRefs": "S1681",
           "categoryBefore": "待分类消费",
           "purpose": "网上消费 美团支付，美团外卖App麦稻中式健康菜（张江店）",
           "matchStatus": "原记录待补证据",
-          "basis": "沿用历史分类，未新增商品依据",
+          "basis": "根据已核实的商品或商户类别归类",
           "order": null,
           "refundTransactionIds": "[]"
         },
@@ -193765,13 +193993,13 @@
           "currency": "CNY",
           "cents": 2466,
           "amount": 24.66,
-          "category": "待分类消费",
+          "category": "医疗健康",
           "merchant": "网上消费 美团支付，美团外卖App养和堂（孙桥店）",
           "sourceRefs": "S1681, S1762",
           "categoryBefore": "待分类消费",
           "purpose": "网上消费 美团支付，美团外卖App养和堂（孙桥店）",
           "matchStatus": "原记录待补证据",
-          "basis": "沿用历史分类，未新增商品依据",
+          "basis": "根据已核实的商品或商户类别归类",
           "order": null,
           "refundTransactionIds": "[]"
         },
@@ -193783,13 +194011,13 @@
           "currency": "CNY",
           "cents": 2990,
           "amount": 29.9,
-          "category": "待分类消费",
+          "category": "医疗健康",
           "merchant": "网上消费 美团支付，美团外卖App养和堂（孙桥店）",
           "sourceRefs": "S1681, S1760",
           "categoryBefore": "待分类消费",
           "purpose": "网上消费 美团支付，美团外卖App养和堂（孙桥店）",
           "matchStatus": "原记录待补证据",
-          "basis": "沿用历史分类，未新增商品依据",
+          "basis": "根据已核实的商品或商户类别归类",
           "order": null,
           "refundTransactionIds": "[]"
         },
@@ -193945,13 +194173,13 @@
           "currency": "CNY",
           "cents": 5504,
           "amount": 55.04,
-          "category": "购物",
+          "category": "数码电器",
           "merchant": "消费拼多多支付-momax摩米士数码配件官方…",
           "sourceRefs": "S1716",
           "categoryBefore": "购物",
           "purpose": "消费拼多多支付-momax摩米士数码配件官方…",
           "matchStatus": "原记录待补证据",
-          "basis": "沿用历史分类，未新增商品依据",
+          "basis": "根据已核实的商品或商户类别归类",
           "order": null,
           "refundTransactionIds": "[]"
         },
@@ -194251,13 +194479,13 @@
           "currency": "CNY",
           "cents": 2880,
           "amount": 28.8,
-          "category": "待分类消费",
+          "category": "餐饮",
           "merchant": "网上消费 美团支付，美团外卖App胡子大厨湖南小炒(陆悦天地土星",
           "sourceRefs": "S1867, S1670",
           "categoryBefore": "待分类消费",
           "purpose": "网上消费 美团支付，美团外卖App胡子大厨湖南小炒(陆悦天地土星",
           "matchStatus": "原记录待补证据",
-          "basis": "沿用历史分类，未新增商品依据",
+          "basis": "根据已核实的商品或商户类别归类",
           "order": null,
           "refundTransactionIds": "[]"
         },
@@ -194269,13 +194497,13 @@
           "currency": "CNY",
           "cents": 2010,
           "amount": 20.1,
-          "category": "待分类消费",
+          "category": "餐饮",
           "merchant": "网上消费 美团支付，美团外卖App麦稻中式健康菜（张江店）",
           "sourceRefs": "S1867, S1673",
           "categoryBefore": "待分类消费",
           "purpose": "网上消费 美团支付，美团外卖App麦稻中式健康菜（张江店）",
           "matchStatus": "原记录待补证据",
-          "basis": "沿用历史分类，未新增商品依据",
+          "basis": "根据已核实的商品或商户类别归类",
           "order": null,
           "refundTransactionIds": "[]"
         },
@@ -194323,13 +194551,13 @@
           "currency": "CNY",
           "cents": 9900,
           "amount": 99,
-          "category": "待分类消费",
+          "category": "食品日用",
           "merchant": "网上消费 财付通，上海来伊份科技有限公司",
           "sourceRefs": "S1867, S1658",
           "categoryBefore": "待分类消费",
           "purpose": "网上消费 财付通，上海来伊份科技有限公司",
           "matchStatus": "原记录待补证据",
-          "basis": "沿用历史分类，未新增商品依据",
+          "basis": "根据已核实的商品或商户类别归类",
           "order": null,
           "refundTransactionIds": "[]"
         },
@@ -194845,13 +195073,13 @@
           "currency": "CNY",
           "cents": 2377,
           "amount": 23.77,
-          "category": "待分类消费",
+          "category": "交通出行",
           "merchant": "网上消费 财付通，国网智慧车联网技术有限公司",
           "sourceRefs": "S1867, S1540",
           "categoryBefore": "待分类消费",
           "purpose": "网上消费 财付通，国网智慧车联网技术有限公司",
           "matchStatus": "原记录待补证据",
-          "basis": "沿用历史分类，未新增商品依据",
+          "basis": "根据已核实的商品或商户类别归类",
           "order": null,
           "refundTransactionIds": "[]"
         },
@@ -194971,13 +195199,13 @@
           "currency": "CNY",
           "cents": 2607,
           "amount": 26.07,
-          "category": "待分类消费",
+          "category": "交通出行",
           "merchant": "网上消费 财付通，国网智慧车联网技术有限公司",
           "sourceRefs": "S1867, S1512",
           "categoryBefore": "待分类消费",
           "purpose": "网上消费 财付通，国网智慧车联网技术有限公司",
           "matchStatus": "原记录待补证据",
-          "basis": "沿用历史分类，未新增商品依据",
+          "basis": "根据已核实的商品或商户类别归类",
           "order": null,
           "refundTransactionIds": "[]"
         },
@@ -195187,13 +195415,13 @@
           "currency": "CNY",
           "cents": 500,
           "amount": 5,
-          "category": "待分类消费",
+          "category": "生活服务",
           "merchant": "网上消费 支付宝，丰巢网络技术有限公司",
           "sourceRefs": "S1867, S2055",
           "categoryBefore": "待分类消费",
           "purpose": "网上消费 支付宝，丰巢网络技术有限公司",
           "matchStatus": "原记录待补证据",
-          "basis": "沿用历史分类，未新增商品依据",
+          "basis": "根据已核实的商品或商户类别归类",
           "order": null,
           "refundTransactionIds": "[]"
         },
@@ -196015,13 +196243,13 @@
           "currency": "CNY",
           "cents": 2560,
           "amount": 25.6,
-          "category": "待分类消费",
+          "category": "餐饮",
           "merchant": "网上消费 美团支付，美团外卖傣喃咪（官渡古镇店）",
           "sourceRefs": "S1867, S1885",
           "categoryBefore": "待分类消费",
           "purpose": "网上消费 美团支付，美团外卖傣喃咪（官渡古镇店）",
           "matchStatus": "原记录待补证据",
-          "basis": "沿用历史分类，未新增商品依据",
+          "basis": "根据已核实的商品或商户类别归类",
           "order": null,
           "refundTransactionIds": "[]"
         },
@@ -202063,13 +202291,13 @@
           "currency": "CNY",
           "cents": 1780,
           "amount": 17.8,
-          "category": "待分类消费",
+          "category": "食品日用",
           "merchant": "采耳工具专业套装掏耳神器打挖掏耳朵鹅毛棒扣毛毛全套羽毛挖耳勺",
           "sourceRefs": "F0646",
           "categoryBefore": "待分类消费",
           "purpose": "采耳工具专业套装掏耳神器打挖掏耳朵鹅毛棒扣毛毛全套羽毛挖耳勺",
           "matchStatus": "原记录待补证据",
-          "basis": "沿用历史分类，未新增商品依据",
+          "basis": "根据已核实的商品或商户类别归类",
           "order": null,
           "refundTransactionIds": "[]"
         },
@@ -202855,13 +203083,13 @@
           "currency": "CNY",
           "cents": 1410,
           "amount": 14.1,
-          "category": "待分类消费",
+          "category": "食品日用",
           "merchant": "金达日美纳米脱毛器去角质脱毛器纳米玻璃温和不伤肤无痕磨毛器仪",
           "sourceRefs": "F0705",
           "categoryBefore": "待分类消费",
           "purpose": "金达日美纳米脱毛器去角质脱毛器纳米玻璃温和不伤肤无痕磨毛器仪",
           "matchStatus": "原记录待补证据",
-          "basis": "沿用历史分类，未新增商品依据",
+          "basis": "根据已核实的商品或商户类别归类",
           "order": null,
           "refundTransactionIds": "[]"
         },
@@ -203143,13 +203371,13 @@
           "currency": "CNY",
           "cents": 4980,
           "amount": 49.8,
-          "category": "待分类消费",
+          "category": "购物",
           "merchant": "日系复古文艺近视眼镜可配近视度数简约时尚复古防蓝光平光近视镜",
           "sourceRefs": "F0728",
           "categoryBefore": "待分类消费",
           "purpose": "日系复古文艺近视眼镜可配近视度数简约时尚复古防蓝光平光近视镜",
           "matchStatus": "原记录待补证据",
-          "basis": "沿用历史分类，未新增商品依据",
+          "basis": "根据已核实的商品或商户类别归类",
           "order": null,
           "refundTransactionIds": "[]"
         },
@@ -206257,13 +206485,13 @@
           "currency": "CNY",
           "cents": 16038,
           "amount": 160.38,
-          "category": "待分类消费",
+          "category": "医疗健康",
           "merchant": "推荐3瓶】Goodhealth补锌牡蛎精60粒补锌Plus澳洲镁锌钙片",
           "sourceRefs": "F0917",
           "categoryBefore": "待分类消费",
           "purpose": "推荐3瓶】Goodhealth补锌牡蛎精60粒补锌Plus澳洲镁锌钙片",
           "matchStatus": "原记录待补证据",
-          "basis": "沿用历史分类，未新增商品依据",
+          "basis": "根据已核实的商品或商户类别归类",
           "order": null,
           "refundTransactionIds": "[]"
         },
@@ -207895,13 +208123,13 @@
           "currency": "CNY",
           "cents": 690,
           "amount": 6.9,
-          "category": "待分类消费",
+          "category": "订阅软件",
           "merchant": "win11激活码windows10激活密钥专业版家庭企业版win7旗舰版密钥",
           "sourceRefs": "F1033",
           "categoryBefore": "待分类消费",
           "purpose": "win11激活码windows10激活密钥专业版家庭企业版win7旗舰版密钥",
           "matchStatus": "原记录待补证据",
-          "basis": "沿用历史分类，未新增商品依据",
+          "basis": "根据已核实的商品或商户类别归类",
           "order": null,
           "refundTransactionIds": "[]"
         },
@@ -209191,13 +209419,13 @@
           "currency": "CNY",
           "cents": 5279,
           "amount": 52.79,
-          "category": "待分类消费",
+          "category": "购物",
           "merchant": "超轻清新透绿高级感镜架圆脸显瘦近视眼镜配度数学生眼镜简约轻奢",
           "sourceRefs": "F1134",
           "categoryBefore": "待分类消费",
           "purpose": "超轻清新透绿高级感镜架圆脸显瘦近视眼镜配度数学生眼镜简约轻奢",
           "matchStatus": "原记录待补证据",
-          "basis": "沿用历史分类，未新增商品依据",
+          "basis": "根据已核实的商品或商户类别归类",
           "order": null,
           "refundTransactionIds": "[]"
         },
@@ -214213,13 +214441,13 @@
           "currency": "CNY",
           "cents": 2500,
           "amount": 25.0,
-          "category": "购物",
+          "category": "数码电器",
           "merchant": "购物百货 拼多多支付 奔马数码店",
           "sourceRefs": "N9fa0d6413f19e01d",
           "categoryBefore": "购物",
           "purpose": "购物百货 拼多多支付 奔马数码店",
           "matchStatus": "原记录待补证据",
-          "basis": "沿用已审阅账本类别；无新增商品依据",
+          "basis": "根据已核实的商品或商户类别归类",
           "order": null,
           "refundTransactionIds": "[]"
         },
@@ -214303,13 +214531,13 @@
           "currency": "CNY",
           "cents": 3990,
           "amount": 39.9,
-          "category": "购物",
+          "category": "家居家装",
           "merchant": "购物百货 拼多多支付 孜恋智能家居官方旗舰店",
           "sourceRefs": "N9fa0d6413f19e01d",
           "categoryBefore": "购物",
           "purpose": "购物百货 拼多多支付 孜恋智能家居官方旗舰店",
           "matchStatus": "原记录待补证据",
-          "basis": "沿用已审阅账本类别；无新增商品依据",
+          "basis": "根据已核实的商品或商户类别归类",
           "order": null,
           "refundTransactionIds": "[]"
         },
@@ -215235,7 +215463,7 @@
       "source": {
         "label": "统一主账只读投影 · 银行与渠道观察",
         "provider": "reviewed unified ledger",
-        "executedAt": "2026-12-04T23:28:20+08:00",
+        "executedAt": "2026-12-05T06:11:25+08:00",
         "caveats": [
           "只读最新已核查数据库备份，未采集邮箱或平台。",
           "账本最近记录日不是完整账户或邮件覆盖水位；无记录不代表零。",
@@ -218041,7 +218269,7 @@
       "source": {
         "label": "统一主账只读投影 · 银行与渠道观察",
         "provider": "reviewed unified ledger",
-        "executedAt": "2026-12-04T23:28:20+08:00",
+        "executedAt": "2026-12-05T06:11:25+08:00",
         "caveats": [
           "只读最新已核查数据库备份，未采集邮箱或平台。",
           "账本最近记录日不是完整账户或邮件覆盖水位；无记录不代表零。",
@@ -218102,7 +218330,7 @@
       "source": {
         "label": "统一主账只读投影 · 银行与渠道观察",
         "provider": "reviewed unified ledger",
-        "executedAt": "2026-12-04T23:28:20+08:00",
+        "executedAt": "2026-12-05T06:11:25+08:00",
         "caveats": [
           "只读最新已核查数据库备份，未采集邮箱或平台。",
           "账本最近记录日不是完整账户或邮件覆盖水位；无记录不代表零。",
@@ -219305,7 +219533,7 @@
       "source": {
         "label": "统一主账只读投影 · 银行与渠道观察",
         "provider": "reviewed unified ledger",
-        "executedAt": "2026-12-04T23:28:20+08:00",
+        "executedAt": "2026-12-05T06:11:25+08:00",
         "caveats": [
           "只读最新已核查数据库备份，未采集邮箱或平台。",
           "账本最近记录日不是完整账户或邮件覆盖水位；无记录不代表零。",
@@ -234942,7 +235170,7 @@
           }
         ],
         "asOfDate": "2026-10-22",
-        "preservedFromSnapshotSha256": "eb749ba01ec02728d0fe98cf2c4976b40027b12c4177773f90bd065582212f1e"
+        "preservedFromSnapshotSha256": "a17d4e6bc8fa27a7ff371d42004cd74e01b98fff8cb31c46f6b83bccb193856c"
       }
     }
   },
@@ -235034,9 +235262,9 @@
       "candidateTransactions": 283,
       "refundLinks": 3,
       "refundCandidateEdges": 167,
-      "categoryChanges": 180,
+      "categoryChanges": 294,
       "pendingBefore": 1061,
-      "pendingAfter": 1004,
+      "pendingAfter": 895,
       "categoriesBefore": {
         "订阅软件": 41,
         "待分类消费": 1061,
@@ -235061,26 +235289,26 @@
         "服饰鞋包": 19
       },
       "categoriesAfter": {
-        "订阅软件": 41,
-        "待分类消费": 1004,
-        "交通出行": 587,
-        "餐饮": 755,
-        "食品日用": 355,
-        "购物": 326,
+        "订阅软件": 43,
+        "待分类消费": 895,
+        "交通出行": 589,
+        "餐饮": 812,
+        "食品日用": 362,
+        "购物": 323,
+        "家居家装": 35,
         "保险": 9,
         "水电燃气通信": 128,
-        "家居家装": 33,
+        "生活服务": 64,
         "旅行住宿": 70,
-        "医疗健康": 38,
-        "数码电器": 27,
+        "医疗健康": 42,
+        "数码电器": 29,
         "居住物业": 14,
-        "生活服务": 39,
         "宠物": 108,
         "金融利息手续费": 43,
-        "服饰鞋包": 35,
+        "服饰鞋包": 38,
         "教育文化": 6,
         "税费": 2,
-        "休闲娱乐": 32,
+        "休闲娱乐": 40,
         "礼金公益": 45
       },
       "monetaryFieldsUnchanged": true,
@@ -235103,11 +235331,11 @@
         }
       ],
       "unlocatedItemRows": 1198,
-      "projectionGeneratedAt": "2026-12-04T23:28:20+08:00",
+      "projectionGeneratedAt": "2026-12-05T06:11:25+08:00",
       "orderSummaryScope": "current database evidence since 2025; not complete historical collector totals"
     },
     "ledgerExport": {
-      "generatedAt": "2026-12-04T23:28:20+08:00",
+      "generatedAt": "2026-12-05T06:11:25+08:00",
       "periodEndBasis": "latest_observed_ledger_record_not_complete_account_coverage",
       "collectionWatermarkAdvanced": false,
       "primaryBankRecords": 4931,
