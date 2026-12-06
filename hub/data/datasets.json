@@ -38,10 +38,10 @@
       "type": "snapshot",
       "file": "./investment.json",
       "status": "ready",
-      "generatedAt": "2026-12-04T18:04:13.802472+08:00",
-      "records": 5615,
-      "bytes": 1263149,
-      "sha256": "104033efa48769a9ae34b98102e79295ec8954b1004d0e65108d6745b827354a"
+      "generatedAt": "2026-12-06T17:57:52.033712+08:00",
+      "records": 5662,
+      "bytes": 1266233,
+      "sha256": "d6eba3a2359b1192c3b5cb095b2cec5b87e318860a6614c3ce4e3848ef47f1bd"
     },
     {
       "id": "travel",
