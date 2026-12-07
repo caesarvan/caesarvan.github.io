@@ -1,7 +1,7 @@
 {
   "surface": "dashboard",
   "title": "个人财务总览",
-  "generatedAt": "2026-12-07T22:25:33+08:00",
+  "generatedAt": "2026-12-07T23:19:52+08:00",
   "status": "reviewed",
   "buildStatus": "complete",
   "filters": [
@@ -94455,7 +94455,7 @@
           "merge_transactions.py",
           "merge-validation.json"
         ],
-        "executedAt": "2026-12-07T22:25:33+08:00",
+        "executedAt": "2026-12-07T23:19:52+08:00",
         "filters": [
           "交易日：2025-01-01至2026-10-20本次检索时点",
           "Asia/Shanghai；周一至周日；当前月/周未结束",
@@ -94980,7 +94980,7 @@
           "订单、核销、还款、转账、投资与估值不增加消费；候选关系不改变金额。"
         ],
         "asOfDate": "2026-12-01",
-        "executedAt": "2026-12-07T22:25:33+08:00",
+        "executedAt": "2026-12-07T23:19:52+08:00",
         "asOfDateBasis": "latest_observed_ledger_record_not_complete_account_coverage"
       }
     },
@@ -110031,7 +110031,7 @@
           }
         ],
         "asOfDate": "2026-10-22",
-        "preservedFromSnapshotSha256": "799fd43fe04346216b8f448b8a304182c6cb39932f5c4886c037487d5bea2720"
+        "preservedFromSnapshotSha256": "69be8388af66c871ba025747af009f3a0ce08ab008e21f70de87ea95b15ba739"
       }
     },
     "data_quality": {
@@ -110121,7 +110121,7 @@
           }
         ],
         "asOfDate": "2026-10-22",
-        "preservedFromSnapshotSha256": "799fd43fe04346216b8f448b8a304182c6cb39932f5c4886c037487d5bea2720"
+        "preservedFromSnapshotSha256": "69be8388af66c871ba025747af009f3a0ce08ab008e21f70de87ea95b15ba739"
       },
       "methods": [
         {
@@ -139802,7 +139802,7 @@
           }
         ],
         "asOfDate": "2026-10-22",
-        "preservedFromSnapshotSha256": "799fd43fe04346216b8f448b8a304182c6cb39932f5c4886c037487d5bea2720"
+        "preservedFromSnapshotSha256": "69be8388af66c871ba025747af009f3a0ce08ab008e21f70de87ea95b15ba739"
       },
       "methods": [
         {
@@ -140362,7 +140362,7 @@
           }
         ],
         "asOfDate": "2026-10-22",
-        "preservedFromSnapshotSha256": "799fd43fe04346216b8f448b8a304182c6cb39932f5c4886c037487d5bea2720"
+        "preservedFromSnapshotSha256": "69be8388af66c871ba025747af009f3a0ce08ab008e21f70de87ea95b15ba739"
       }
     },
     "loan_snapshots": {
@@ -140779,7 +140779,7 @@
           }
         ],
         "asOfDate": "2026-10-22",
-        "preservedFromSnapshotSha256": "799fd43fe04346216b8f448b8a304182c6cb39932f5c4886c037487d5bea2720"
+        "preservedFromSnapshotSha256": "69be8388af66c871ba025747af009f3a0ce08ab008e21f70de87ea95b15ba739"
       }
     },
     "income_evidence": {
@@ -141448,7 +141448,7 @@
           }
         ],
         "asOfDate": "2026-10-22",
-        "preservedFromSnapshotSha256": "799fd43fe04346216b8f448b8a304182c6cb39932f5c4886c037487d5bea2720"
+        "preservedFromSnapshotSha256": "69be8388af66c871ba025747af009f3a0ce08ab008e21f70de87ea95b15ba739"
       }
     },
     "equity_evidence": {
@@ -141721,7 +141721,7 @@
           }
         ],
         "asOfDate": "2026-10-22",
-        "preservedFromSnapshotSha256": "799fd43fe04346216b8f448b8a304182c6cb39932f5c4886c037487d5bea2720"
+        "preservedFromSnapshotSha256": "69be8388af66c871ba025747af009f3a0ce08ab008e21f70de87ea95b15ba739"
       }
     },
     "property_evidence": {
@@ -141808,7 +141808,7 @@
           }
         ],
         "asOfDate": "2026-10-22",
-        "preservedFromSnapshotSha256": "799fd43fe04346216b8f448b8a304182c6cb39932f5c4886c037487d5bea2720"
+        "preservedFromSnapshotSha256": "69be8388af66c871ba025747af009f3a0ce08ab008e21f70de87ea95b15ba739"
       }
     },
     "insurance_evidence": {
@@ -142081,7 +142081,7 @@
           }
         ],
         "asOfDate": "2026-10-22",
-        "preservedFromSnapshotSha256": "799fd43fe04346216b8f448b8a304182c6cb39932f5c4886c037487d5bea2720"
+        "preservedFromSnapshotSha256": "69be8388af66c871ba025747af009f3a0ce08ab008e21f70de87ea95b15ba739"
       }
     },
     "supplement_issues": {
@@ -142461,7 +142461,7 @@
           }
         ],
         "asOfDate": "2026-10-22",
-        "preservedFromSnapshotSha256": "799fd43fe04346216b8f448b8a304182c6cb39932f5c4886c037487d5bea2720"
+        "preservedFromSnapshotSha256": "69be8388af66c871ba025747af009f3a0ce08ab008e21f70de87ea95b15ba739"
       }
     },
     "compensation_policies": {
@@ -143705,7 +143705,7 @@
           }
         ],
         "asOfDate": "2026-10-22",
-        "preservedFromSnapshotSha256": "799fd43fe04346216b8f448b8a304182c6cb39932f5c4886c037487d5bea2720"
+        "preservedFromSnapshotSha256": "69be8388af66c871ba025747af009f3a0ce08ab008e21f70de87ea95b15ba739"
       }
     },
     "supplement_sources": {
@@ -143905,7 +143905,7 @@
           }
         ],
         "asOfDate": "2026-10-22",
-        "preservedFromSnapshotSha256": "799fd43fe04346216b8f448b8a304182c6cb39932f5c4886c037487d5bea2720"
+        "preservedFromSnapshotSha256": "69be8388af66c871ba025747af009f3a0ce08ab008e21f70de87ea95b15ba739"
       }
     },
     "refresh_review": {
@@ -147663,7 +147663,7 @@
           "本表为已发布历史辅助资料，本次账库导出未重检；原统计截止保留，不能代表本轮邮箱/账户全覆盖。"
         ],
         "asOfDate": "2026-10-22",
-        "preservedFromSnapshotSha256": "799fd43fe04346216b8f448b8a304182c6cb39932f5c4886c037487d5bea2720"
+        "preservedFromSnapshotSha256": "69be8388af66c871ba025747af009f3a0ce08ab008e21f70de87ea95b15ba739"
       }
     },
     "bank_weekly_analysis": {
@@ -148912,7 +148912,7 @@
           "账本最近记录日不是完整账户或邮件覆盖水位；无记录不代表零。",
           "订单、核销、还款、转账、投资与估值不增加消费；候选关系不改变金额。"
         ],
-        "executedAt": "2026-12-07T22:25:33+08:00",
+        "executedAt": "2026-12-07T23:19:52+08:00",
         "asOfDate": "2026-12-01",
         "asOfDateBasis": "latest_observed_ledger_record_not_complete_account_coverage"
       }
@@ -149008,7 +149008,7 @@
           "本表为已发布历史辅助资料，本次账库导出未重检；原统计截止保留，不能代表本轮邮箱/账户全覆盖。"
         ],
         "asOfDate": "2026-10-22",
-        "preservedFromSnapshotSha256": "799fd43fe04346216b8f448b8a304182c6cb39932f5c4886c037487d5bea2720"
+        "preservedFromSnapshotSha256": "69be8388af66c871ba025747af009f3a0ce08ab008e21f70de87ea95b15ba739"
       }
     },
     "order_evidence": {
@@ -215563,7 +215563,7 @@
       "source": {
         "label": "统一主账只读投影 · 银行与渠道观察",
         "provider": "reviewed unified ledger",
-        "executedAt": "2026-12-07T22:25:33+08:00",
+        "executedAt": "2026-12-07T23:19:52+08:00",
         "caveats": [
           "只读最新已核查数据库备份，未采集邮箱或平台。",
           "账本最近记录日不是完整账户或邮件覆盖水位；无记录不代表零。",
@@ -218369,7 +218369,7 @@
       "source": {
         "label": "统一主账只读投影 · 银行与渠道观察",
         "provider": "reviewed unified ledger",
-        "executedAt": "2026-12-07T22:25:33+08:00",
+        "executedAt": "2026-12-07T23:19:52+08:00",
         "caveats": [
           "只读最新已核查数据库备份，未采集邮箱或平台。",
           "账本最近记录日不是完整账户或邮件覆盖水位；无记录不代表零。",
@@ -218430,7 +218430,7 @@
       "source": {
         "label": "统一主账只读投影 · 银行与渠道观察",
         "provider": "reviewed unified ledger",
-        "executedAt": "2026-12-07T22:25:33+08:00",
+        "executedAt": "2026-12-07T23:19:52+08:00",
         "caveats": [
           "只读最新已核查数据库备份，未采集邮箱或平台。",
           "账本最近记录日不是完整账户或邮件覆盖水位；无记录不代表零。",
@@ -219633,7 +219633,7 @@
       "source": {
         "label": "统一主账只读投影 · 银行与渠道观察",
         "provider": "reviewed unified ledger",
-        "executedAt": "2026-12-07T22:25:33+08:00",
+        "executedAt": "2026-12-07T23:19:52+08:00",
         "caveats": [
           "只读最新已核查数据库备份，未采集邮箱或平台。",
           "账本最近记录日不是完整账户或邮件覆盖水位；无记录不代表零。",
@@ -235270,7 +235270,7 @@
           }
         ],
         "asOfDate": "2026-10-22",
-        "preservedFromSnapshotSha256": "799fd43fe04346216b8f448b8a304182c6cb39932f5c4886c037487d5bea2720"
+        "preservedFromSnapshotSha256": "69be8388af66c871ba025747af009f3a0ce08ab008e21f70de87ea95b15ba739"
       }
     }
   },
@@ -235431,11 +235431,11 @@
         }
       ],
       "unlocatedItemRows": 1198,
-      "projectionGeneratedAt": "2026-12-07T22:25:33+08:00",
+      "projectionGeneratedAt": "2026-12-07T23:19:52+08:00",
       "orderSummaryScope": "current database evidence since 2025; not complete historical collector totals"
     },
     "ledgerExport": {
-      "generatedAt": "2026-12-07T22:25:33+08:00",
+      "generatedAt": "2026-12-07T23:19:52+08:00",
       "periodEndBasis": "latest_observed_ledger_record_not_complete_account_coverage",
       "collectionWatermarkAdvanced": false,
       "primaryBankRecords": 4931,
