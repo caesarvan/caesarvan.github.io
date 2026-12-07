@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>我的消费 · 统一账库</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="my-spending.css">
+  <link rel="stylesheet" href="../../embed.css">
+  <script src="../../embed.js" defer></script>
+  <script src="my-spending.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#spending-results">跳到消费数据</a>
+  <header class="topbar" data-life-hub-global>
+    <div class="topbar-inner"><a href="../../" class="brand"><span class="brand-mark" aria-hidden="true">¥</span>个人财务</a></div>
+  </header>
+  <main class="spending">
+    <nav class="spending-nav" aria-label="所在位置"><a href="index.html">← 返回统一账库</a></nav>
+    <h1>我的消费</h1>
+    <p class="spending-copy">来自统一账库的公开快照。币种独立统计，覆盖受已发布资料限制。</p>
+    <p id="coverage" class="spending-coverage"></p>
+    <fieldset id="period" class="spending-filters" disabled>
+      <legend>统计期间</legend>
+      <label>开始日期 <input id="spending-start" type="date"></label>
+      <label>结束日期 <input id="spending-end" type="date"></label>
+      <button id="spending-reset" type="button" class="button secondary">全部期间</button>
+    </fieldset>
+    <p id="spending-status" role="status">正在读取已发布的财务快照…</p>
+    <button id="spending-retry" type="button" class="button secondary" hidden>重新读取</button>
+    <div id="spending-results" tabindex="-1" hidden>
+      <section aria-label="期间合计" id="spending-totals" class="spending-totals"></section>
+      <p class="spending-copy">净额按期间内消费减已确认到账退款计算。银行及支付渠道沿用账库入计结果，每笔只计一次。订单及候选关联仅供核对。商户通知等缺少到账依据的退款仅显示为待确认。</p>
+      <section class="spending-panel" aria-labelledby="category-heading">
+        <h2 id="category-heading">按类别</h2>
+        <div id="spending-categories"></div>
+      </section>
+      <section class="spending-panel" aria-labelledby="date-heading">
+        <h2 id="date-heading">按日期与类别</h2>
+        <div id="spending-dates"></div>
+        <div class="spending-pagination">
+          <button id="spending-prev" type="button" class="button secondary">上一页</button>
+          <span id="spending-page" aria-live="polite"></span>
+          <button id="spending-next" type="button" class="button secondary">下一页</button>
+        </div>
+      </section>
+    </div>
+  </main>
+</body>
+</html>
