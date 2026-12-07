@@ -1,7 +1,7 @@
 {
   "surface": "dashboard",
   "title": "个人财务总览",
-  "generatedAt": "2026-12-07T19:15:15+08:00",
+  "generatedAt": "2026-12-07T19:36:50+08:00",
   "status": "reviewed",
   "buildStatus": "complete",
   "filters": [
@@ -2687,7 +2687,7 @@
           "account": "账户1",
           "amount": 15,
           "bank": "农业银行",
-          "category": "待分类消费",
+          "category": "生活服务",
           "cents": 1500,
           "currency": "CNY",
           "date": "2025-02-07",
@@ -2699,7 +2699,9 @@
           "natureLabel": "消费",
           "postingDate": "2025-02-07",
           "sourceCount": 1,
-          "sourceRefs": "S0039"
+          "sourceRefs": "S0039",
+          "categoryBeforeOrderReview": "待分类消费",
+          "categoryEvidence": "{\"basis\": \"根据已核实的商品或商户类别归类\", \"matchedTerm\": \"\", \"rule\": \"reviewed-category-decision\", \"reviewedAt\": \"2026-12-07T19:35:50.724432+08:00\"}"
         },
         {
           "account": "账户1",
@@ -17166,7 +17168,7 @@
           "account": "账户1",
           "amount": 100,
           "bank": "农业银行",
-          "category": "待分类消费",
+          "category": "餐饮",
           "cents": 10000,
           "currency": "CNY",
           "date": "2025-06-21",
@@ -17178,7 +17180,9 @@
           "natureLabel": "消费",
           "postingDate": "2025-06-21",
           "sourceCount": 1,
-          "sourceRefs": "S0240"
+          "sourceRefs": "S0240",
+          "categoryBeforeOrderReview": "待分类消费",
+          "categoryEvidence": "{\"basis\": \"根据已核实的商品或商户类别归类\", \"matchedTerm\": \"\", \"rule\": \"reviewed-category-decision\", \"reviewedAt\": \"2026-12-07T19:35:50.724432+08:00\"}"
         },
         {
           "account": "账户1",
@@ -22439,7 +22443,7 @@
           "account": "账户1",
           "amount": 4.9,
           "bank": "农业银行",
-          "category": "待分类消费",
+          "category": "餐饮",
           "cents": 490,
           "currency": "CNY",
           "date": "2025-08-10",
@@ -22451,13 +22455,15 @@
           "natureLabel": "消费",
           "postingDate": "2025-08-10",
           "sourceCount": 1,
-          "sourceRefs": "S0266"
+          "sourceRefs": "S0266",
+          "categoryBeforeOrderReview": "待分类消费",
+          "categoryEvidence": "{\"basis\": \"根据已核实的商品或商户类别归类\", \"matchedTerm\": \"\", \"rule\": \"reviewed-category-decision\", \"reviewedAt\": \"2026-12-07T19:35:50.724432+08:00\"}"
         },
         {
           "account": "账户1",
           "amount": 4.9,
           "bank": "农业银行",
-          "category": "待分类消费",
+          "category": "餐饮",
           "cents": 490,
           "currency": "CNY",
           "date": "2025-08-10",
@@ -22469,7 +22475,9 @@
           "natureLabel": "消费",
           "postingDate": "2025-08-10",
           "sourceCount": 1,
-          "sourceRefs": "S0266"
+          "sourceRefs": "S0266",
+          "categoryBeforeOrderReview": "待分类消费",
+          "categoryEvidence": "{\"basis\": \"根据已核实的商品或商户类别归类\", \"matchedTerm\": \"\", \"rule\": \"reviewed-category-decision\", \"reviewedAt\": \"2026-12-07T19:35:50.724432+08:00\"}"
         },
         {
           "account": "账户1",
@@ -23778,7 +23786,7 @@
           "account": "账户1",
           "amount": 7.9,
           "bank": "农业银行",
-          "category": "待分类消费",
+          "category": "餐饮",
           "cents": 790,
           "currency": "CNY",
           "date": "2025-08-23",
@@ -23790,7 +23798,9 @@
           "natureLabel": "消费",
           "postingDate": "2025-08-23",
           "sourceCount": 1,
-          "sourceRefs": "S0293"
+          "sourceRefs": "S0293",
+          "categoryBeforeOrderReview": "待分类消费",
+          "categoryEvidence": "{\"basis\": \"根据已核实的商品或商户类别归类\", \"matchedTerm\": \"\", \"rule\": \"reviewed-category-decision\", \"reviewedAt\": \"2026-12-07T19:35:50.724432+08:00\"}"
         },
         {
           "account": "账户1",
@@ -57015,7 +57025,7 @@
           "account": "账户1",
           "amount": 20,
           "bank": "农业银行",
-          "category": "待分类消费",
+          "category": "餐饮",
           "categoryOriginal": null,
           "cents": 2000,
           "currency": "CNY",
@@ -57029,7 +57039,9 @@
           "postingDate": "2026-08-08",
           "sourceCount": 4,
           "sourceRefs": "S1265, S1133, S1356, F2094",
-          "supplementNote": "已与 family-finance 唯一匹配，补充来源；金额与日期保留"
+          "supplementNote": "已与 family-finance 唯一匹配，补充来源；金额与日期保留",
+          "categoryBeforeOrderReview": "待分类消费",
+          "categoryEvidence": "{\"basis\": \"根据已核实的商品或商户类别归类\", \"matchedTerm\": \"\", \"rule\": \"reviewed-category-decision\", \"reviewedAt\": \"2026-12-07T19:35:50.724432+08:00\"}"
         },
         {
           "account": "账户1",
@@ -66607,7 +66619,7 @@
           "account": "账户1",
           "amount": 102.98,
           "bank": "农业银行",
-          "category": "待分类消费",
+          "category": "食品日用",
           "cents": 10298,
           "currency": "CNY",
           "date": "2026-09-20",
@@ -66619,7 +66631,9 @@
           "natureLabel": "消费",
           "postingDate": "2026-09-20",
           "sourceCount": 3,
-          "sourceRefs": "S1867, S1653, S1655"
+          "sourceRefs": "S1867, S1653, S1655",
+          "categoryBeforeOrderReview": "待分类消费",
+          "categoryEvidence": "{\"basis\": \"根据已核实的商品或商户类别归类\", \"matchedTerm\": \"\", \"rule\": \"reviewed-category-decision\", \"reviewedAt\": \"2026-12-07T19:35:50.724432+08:00\"}"
         },
         {
           "account": "账户1",
@@ -94371,7 +94385,7 @@
           "merge_transactions.py",
           "merge-validation.json"
         ],
-        "executedAt": "2026-12-07T19:15:15+08:00",
+        "executedAt": "2026-12-07T19:36:50+08:00",
         "filters": [
           "交易日：2025-01-01至2026-10-20本次检索时点",
           "Asia/Shanghai；周一至周日；当前月/周未结束",
@@ -94896,7 +94910,7 @@
           "订单、核销、还款、转账、投资与估值不增加消费；候选关系不改变金额。"
         ],
         "asOfDate": "2026-12-01",
-        "executedAt": "2026-12-07T19:15:15+08:00",
+        "executedAt": "2026-12-07T19:36:50+08:00",
         "asOfDateBasis": "latest_observed_ledger_record_not_complete_account_coverage"
       }
     },
@@ -109947,7 +109961,7 @@
           }
         ],
         "asOfDate": "2026-10-22",
-        "preservedFromSnapshotSha256": "3495f72fa49cb4dc49e45ea05d9596b39130da604d8598220d9e23c08aa729fe"
+        "preservedFromSnapshotSha256": "70346577b16eebd5e670e7a44bd658284ed72035573747963d4cd1e4b5b7c3e8"
       }
     },
     "data_quality": {
@@ -110037,7 +110051,7 @@
           }
         ],
         "asOfDate": "2026-10-22",
-        "preservedFromSnapshotSha256": "3495f72fa49cb4dc49e45ea05d9596b39130da604d8598220d9e23c08aa729fe"
+        "preservedFromSnapshotSha256": "70346577b16eebd5e670e7a44bd658284ed72035573747963d4cd1e4b5b7c3e8"
       },
       "methods": [
         {
@@ -139718,7 +139732,7 @@
           }
         ],
         "asOfDate": "2026-10-22",
-        "preservedFromSnapshotSha256": "3495f72fa49cb4dc49e45ea05d9596b39130da604d8598220d9e23c08aa729fe"
+        "preservedFromSnapshotSha256": "70346577b16eebd5e670e7a44bd658284ed72035573747963d4cd1e4b5b7c3e8"
       },
       "methods": [
         {
@@ -140278,7 +140292,7 @@
           }
         ],
         "asOfDate": "2026-10-22",
-        "preservedFromSnapshotSha256": "3495f72fa49cb4dc49e45ea05d9596b39130da604d8598220d9e23c08aa729fe"
+        "preservedFromSnapshotSha256": "70346577b16eebd5e670e7a44bd658284ed72035573747963d4cd1e4b5b7c3e8"
       }
     },
     "loan_snapshots": {
@@ -140695,7 +140709,7 @@
           }
         ],
         "asOfDate": "2026-10-22",
-        "preservedFromSnapshotSha256": "3495f72fa49cb4dc49e45ea05d9596b39130da604d8598220d9e23c08aa729fe"
+        "preservedFromSnapshotSha256": "70346577b16eebd5e670e7a44bd658284ed72035573747963d4cd1e4b5b7c3e8"
       }
     },
     "income_evidence": {
@@ -141364,7 +141378,7 @@
           }
         ],
         "asOfDate": "2026-10-22",
-        "preservedFromSnapshotSha256": "3495f72fa49cb4dc49e45ea05d9596b39130da604d8598220d9e23c08aa729fe"
+        "preservedFromSnapshotSha256": "70346577b16eebd5e670e7a44bd658284ed72035573747963d4cd1e4b5b7c3e8"
       }
     },
     "equity_evidence": {
@@ -141637,7 +141651,7 @@
           }
         ],
         "asOfDate": "2026-10-22",
-        "preservedFromSnapshotSha256": "3495f72fa49cb4dc49e45ea05d9596b39130da604d8598220d9e23c08aa729fe"
+        "preservedFromSnapshotSha256": "70346577b16eebd5e670e7a44bd658284ed72035573747963d4cd1e4b5b7c3e8"
       }
     },
     "property_evidence": {
@@ -141724,7 +141738,7 @@
           }
         ],
         "asOfDate": "2026-10-22",
-        "preservedFromSnapshotSha256": "3495f72fa49cb4dc49e45ea05d9596b39130da604d8598220d9e23c08aa729fe"
+        "preservedFromSnapshotSha256": "70346577b16eebd5e670e7a44bd658284ed72035573747963d4cd1e4b5b7c3e8"
       }
     },
     "insurance_evidence": {
@@ -141997,7 +142011,7 @@
           }
         ],
         "asOfDate": "2026-10-22",
-        "preservedFromSnapshotSha256": "3495f72fa49cb4dc49e45ea05d9596b39130da604d8598220d9e23c08aa729fe"
+        "preservedFromSnapshotSha256": "70346577b16eebd5e670e7a44bd658284ed72035573747963d4cd1e4b5b7c3e8"
       }
     },
     "supplement_issues": {
@@ -142377,7 +142391,7 @@
           }
         ],
         "asOfDate": "2026-10-22",
-        "preservedFromSnapshotSha256": "3495f72fa49cb4dc49e45ea05d9596b39130da604d8598220d9e23c08aa729fe"
+        "preservedFromSnapshotSha256": "70346577b16eebd5e670e7a44bd658284ed72035573747963d4cd1e4b5b7c3e8"
       }
     },
     "compensation_policies": {
@@ -143621,7 +143635,7 @@
           }
         ],
         "asOfDate": "2026-10-22",
-        "preservedFromSnapshotSha256": "3495f72fa49cb4dc49e45ea05d9596b39130da604d8598220d9e23c08aa729fe"
+        "preservedFromSnapshotSha256": "70346577b16eebd5e670e7a44bd658284ed72035573747963d4cd1e4b5b7c3e8"
       }
     },
     "supplement_sources": {
@@ -143821,7 +143835,7 @@
           }
         ],
         "asOfDate": "2026-10-22",
-        "preservedFromSnapshotSha256": "3495f72fa49cb4dc49e45ea05d9596b39130da604d8598220d9e23c08aa729fe"
+        "preservedFromSnapshotSha256": "70346577b16eebd5e670e7a44bd658284ed72035573747963d4cd1e4b5b7c3e8"
       }
     },
     "refresh_review": {
@@ -147579,7 +147593,7 @@
           "本表为已发布历史辅助资料，本次账库导出未重检；原统计截止保留，不能代表本轮邮箱/账户全覆盖。"
         ],
         "asOfDate": "2026-10-22",
-        "preservedFromSnapshotSha256": "3495f72fa49cb4dc49e45ea05d9596b39130da604d8598220d9e23c08aa729fe"
+        "preservedFromSnapshotSha256": "70346577b16eebd5e670e7a44bd658284ed72035573747963d4cd1e4b5b7c3e8"
       }
     },
     "bank_weekly_analysis": {
@@ -148828,7 +148842,7 @@
           "账本最近记录日不是完整账户或邮件覆盖水位；无记录不代表零。",
           "订单、核销、还款、转账、投资与估值不增加消费；候选关系不改变金额。"
         ],
-        "executedAt": "2026-12-07T19:15:15+08:00",
+        "executedAt": "2026-12-07T19:36:50+08:00",
         "asOfDate": "2026-12-01",
         "asOfDateBasis": "latest_observed_ledger_record_not_complete_account_coverage"
       }
@@ -148924,7 +148938,7 @@
           "本表为已发布历史辅助资料，本次账库导出未重检；原统计截止保留，不能代表本轮邮箱/账户全覆盖。"
         ],
         "asOfDate": "2026-10-22",
-        "preservedFromSnapshotSha256": "3495f72fa49cb4dc49e45ea05d9596b39130da604d8598220d9e23c08aa729fe"
+        "preservedFromSnapshotSha256": "70346577b16eebd5e670e7a44bd658284ed72035573747963d4cd1e4b5b7c3e8"
       }
     },
     "order_evidence": {
@@ -150917,13 +150931,13 @@
           "currency": "CNY",
           "cents": 1500,
           "amount": 15,
-          "category": "待分类消费",
+          "category": "生活服务",
           "merchant": "网上消费 财付通，中国邮政速递物流股份有限公司",
           "sourceRefs": "S0039",
           "categoryBefore": "待分类消费",
           "purpose": "网上消费 财付通，中国邮政速递物流股份有限公司",
           "matchStatus": "原记录待补证据",
-          "basis": "沿用历史分类，未新增商品依据",
+          "basis": "根据已核实的商品或商户类别归类",
           "order": null,
           "refundTransactionIds": "[]"
         },
@@ -162329,13 +162343,13 @@
           "currency": "CNY",
           "cents": 10000,
           "amount": 100,
-          "category": "待分类消费",
+          "category": "餐饮",
           "merchant": "网上消费 财付通，沪上阿姨",
           "sourceRefs": "S0240",
           "categoryBefore": "待分类消费",
           "purpose": "网上消费 财付通，沪上阿姨",
           "matchStatus": "原记录待补证据",
-          "basis": "沿用历史分类，未新增商品依据",
+          "basis": "根据已核实的商品或商户类别归类",
           "order": null,
           "refundTransactionIds": "[]"
         },
@@ -166631,13 +166645,13 @@
           "currency": "CNY",
           "cents": 490,
           "amount": 4.9,
-          "category": "待分类消费",
+          "category": "餐饮",
           "merchant": "网上消费 财付通，微信支付-沪上阿姨",
           "sourceRefs": "S0266",
           "categoryBefore": "待分类消费",
           "purpose": "网上消费 财付通，微信支付-沪上阿姨",
           "matchStatus": "原记录待补证据",
-          "basis": "沿用历史分类，未新增商品依据",
+          "basis": "根据已核实的商品或商户类别归类",
           "order": null,
           "refundTransactionIds": "[]"
         },
@@ -166649,13 +166663,13 @@
           "currency": "CNY",
           "cents": 490,
           "amount": 4.9,
-          "category": "待分类消费",
+          "category": "餐饮",
           "merchant": "网上消费 财付通，微信支付-沪上阿姨",
           "sourceRefs": "S0266",
           "categoryBefore": "待分类消费",
           "purpose": "网上消费 财付通，微信支付-沪上阿姨",
           "matchStatus": "原记录待补证据",
-          "basis": "沿用历史分类，未新增商品依据",
+          "basis": "根据已核实的商品或商户类别归类",
           "order": null,
           "refundTransactionIds": "[]"
         },
@@ -167711,13 +167725,13 @@
           "currency": "CNY",
           "cents": 790,
           "amount": 7.9,
-          "category": "待分类消费",
+          "category": "餐饮",
           "merchant": "网上消费 财付通，沪上阿姨",
           "sourceRefs": "S0293",
           "categoryBefore": "待分类消费",
           "purpose": "网上消费 财付通，沪上阿姨",
           "matchStatus": "原记录待补证据",
-          "basis": "沿用历史分类，未新增商品依据",
+          "basis": "根据已核实的商品或商户类别归类",
           "order": null,
           "refundTransactionIds": "[]"
         },
@@ -190607,13 +190621,13 @@
           "currency": "CNY",
           "cents": 2000,
           "amount": 20,
-          "category": "待分类消费",
+          "category": "餐饮",
           "merchant": "网上消费 财付通，快乐柠檬",
           "sourceRefs": "S1265, S1133, S1356, F2094",
           "categoryBefore": "待分类消费",
           "purpose": "网上消费 财付通，快乐柠檬",
           "matchStatus": "原记录待补证据",
-          "basis": "沿用历史分类，未新增商品依据",
+          "basis": "根据已核实的商品或商户类别归类",
           "order": null,
           "refundTransactionIds": "[]"
         },
@@ -194603,13 +194617,13 @@
           "currency": "CNY",
           "cents": 10298,
           "amount": 102.98,
-          "category": "待分类消费",
+          "category": "食品日用",
           "merchant": "网上消费 财付通，微信支付-来伊份",
           "sourceRefs": "S1867, S1653, S1655",
           "categoryBefore": "待分类消费",
           "purpose": "网上消费 财付通，微信支付-来伊份",
           "matchStatus": "原记录待补证据",
-          "basis": "沿用历史分类，未新增商品依据",
+          "basis": "根据已核实的商品或商户类别归类",
           "order": null,
           "refundTransactionIds": "[]"
         },
@@ -215479,7 +215493,7 @@
       "source": {
         "label": "统一主账只读投影 · 银行与渠道观察",
         "provider": "reviewed unified ledger",
-        "executedAt": "2026-12-07T19:15:15+08:00",
+        "executedAt": "2026-12-07T19:36:50+08:00",
         "caveats": [
           "只读最新已核查数据库备份，未采集邮箱或平台。",
           "账本最近记录日不是完整账户或邮件覆盖水位；无记录不代表零。",
@@ -218285,7 +218299,7 @@
       "source": {
         "label": "统一主账只读投影 · 银行与渠道观察",
         "provider": "reviewed unified ledger",
-        "executedAt": "2026-12-07T19:15:15+08:00",
+        "executedAt": "2026-12-07T19:36:50+08:00",
         "caveats": [
           "只读最新已核查数据库备份，未采集邮箱或平台。",
           "账本最近记录日不是完整账户或邮件覆盖水位；无记录不代表零。",
@@ -218346,7 +218360,7 @@
       "source": {
         "label": "统一主账只读投影 · 银行与渠道观察",
         "provider": "reviewed unified ledger",
-        "executedAt": "2026-12-07T19:15:15+08:00",
+        "executedAt": "2026-12-07T19:36:50+08:00",
         "caveats": [
           "只读最新已核查数据库备份，未采集邮箱或平台。",
           "账本最近记录日不是完整账户或邮件覆盖水位；无记录不代表零。",
@@ -219549,7 +219563,7 @@
       "source": {
         "label": "统一主账只读投影 · 银行与渠道观察",
         "provider": "reviewed unified ledger",
-        "executedAt": "2026-12-07T19:15:15+08:00",
+        "executedAt": "2026-12-07T19:36:50+08:00",
         "caveats": [
           "只读最新已核查数据库备份，未采集邮箱或平台。",
           "账本最近记录日不是完整账户或邮件覆盖水位；无记录不代表零。",
@@ -235186,7 +235200,7 @@
           }
         ],
         "asOfDate": "2026-10-22",
-        "preservedFromSnapshotSha256": "3495f72fa49cb4dc49e45ea05d9596b39130da604d8598220d9e23c08aa729fe"
+        "preservedFromSnapshotSha256": "70346577b16eebd5e670e7a44bd658284ed72035573747963d4cd1e4b5b7c3e8"
       }
     }
   },
@@ -235278,9 +235292,9 @@
       "candidateTransactions": 283,
       "refundLinks": 3,
       "refundCandidateEdges": 167,
-      "categoryChanges": 302,
+      "categoryChanges": 309,
       "pendingBefore": 1061,
-      "pendingAfter": 887,
+      "pendingAfter": 880,
       "categoriesBefore": {
         "订阅软件": 41,
         "待分类消费": 1061,
@@ -235306,15 +235320,15 @@
       },
       "categoriesAfter": {
         "订阅软件": 43,
-        "待分类消费": 887,
+        "待分类消费": 880,
         "交通出行": 590,
-        "餐饮": 814,
-        "食品日用": 363,
+        "餐饮": 819,
+        "食品日用": 364,
         "购物": 323,
         "家居家装": 35,
         "保险": 9,
         "水电燃气通信": 128,
-        "生活服务": 68,
+        "生活服务": 69,
         "旅行住宿": 70,
         "医疗健康": 42,
         "数码电器": 29,
@@ -235347,11 +235361,11 @@
         }
       ],
       "unlocatedItemRows": 1198,
-      "projectionGeneratedAt": "2026-12-07T19:15:15+08:00",
+      "projectionGeneratedAt": "2026-12-07T19:36:50+08:00",
       "orderSummaryScope": "current database evidence since 2025; not complete historical collector totals"
     },
     "ledgerExport": {
-      "generatedAt": "2026-12-07T19:15:15+08:00",
+      "generatedAt": "2026-12-07T19:36:50+08:00",
       "periodEndBasis": "latest_observed_ledger_record_not_complete_account_coverage",
       "collectionWatermarkAdvanced": false,
       "primaryBankRecords": 4931,
