@@ -1,7 +1,7 @@
 {
   "version": 1,
   "publicationMode": "authorized-public-snapshots",
-  "preparedAt": "2026-12-07T23:13:49+08:00",
+  "preparedAt": "2026-12-08T23:16:12+08:00",
   "datasets": [
     {
       "id": "finance",
@@ -123,11 +123,11 @@
       "file": "./health.json",
       "status": "ready",
       "coverage": "partial",
-      "generatedAt": "2026-12-07T23:13:17.645241+08:00",
-      "sourceAsOf": "2026-12-07T09:28:00+08:00",
+      "generatedAt": "2026-12-08T23:14:16.239370+08:00",
+      "sourceAsOf": "2026-12-08T09:26:00+08:00",
       "records": 6,
-      "bytes": 5437,
-      "sha256": "adba870dad4bb2e5e786444b31754a6f50616df07e2799bcd49c41768e1295b9"
+      "bytes": 5478,
+      "sha256": "b33917e9110e394bd7a6413067bed44bb76fe9765fabf00838b43ae295c51955"
     },
     {
       "id": "knowledge",
@@ -147,11 +147,11 @@
       "file": "./system.json",
       "status": "ready",
       "coverage": "partial",
-      "generatedAt": "2026-12-07T23:13:17.645241+08:00",
-      "sourceAsOf": "2026-12-07T22:47:42.822414+08:00",
-      "records": 21,
-      "bytes": 15142,
-      "sha256": "3bb121958389097c64f2f70e20f488a5fdc99d07faa115bdeb99128bf2f486c0"
+      "generatedAt": "2026-12-08T23:14:16.239370+08:00",
+      "sourceAsOf": "2026-12-08T22:45:23.056749+08:00",
+      "records": 22,
+      "bytes": 15503,
+      "sha256": "1d65785c1427b2046150d71f1a6ec3b9fb253405f31000bf13d885bcf27a533e"
     },
     {
       "id": "household-budget",
