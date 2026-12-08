@@ -8,20 +8,20 @@
       "type": "snapshot",
       "file": "./finance.json",
       "status": "ready",
-      "generatedAt": "2026-12-09T02:47:18+08:00",
+      "generatedAt": "2026-12-09T03:03:52+08:00",
       "records": 15252,
-      "bytes": 6629637,
-      "sha256": "c361886eea59c16ae7a4e873491f987828c93544305ef6086bc9cebb533d70d9"
+      "bytes": 6631191,
+      "sha256": "38863f85dce1a420c059024ca2df69f30524277d7bc26a45bf3cfa3370cb39df"
     },
     {
       "id": "finance-unified",
       "type": "ledger",
       "file": "./finance-unified.json",
       "status": "ready",
-      "generatedAt": "2026-12-09T02:47:18+08:00",
+      "generatedAt": "2026-12-09T03:03:52+08:00",
       "records": 36268,
       "bytes": 4445,
-      "sha256": "e7580c65220b062d2fd58bf22c94921b21fe68d9137f6dc330d9f63df12db904"
+      "sha256": "a96be397c05b6fbd2628adc5463e8ac4547077f8ee98f1d4760b089045d85e88"
     },
     {
       "id": "webank",
