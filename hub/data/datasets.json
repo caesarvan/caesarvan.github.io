@@ -18,10 +18,10 @@
       "type": "ledger",
       "file": "./finance-unified.json",
       "status": "ready",
-      "generatedAt": "2026-12-08T21:48:15+08:00",
-      "records": 35575,
-      "bytes": 3617,
-      "sha256": "a5f9570a4d30c2b0a61175f6b902e42050a1b7fb46cfc89c9f9a61583a7b0ea3"
+      "generatedAt": "2026-12-08T23:35:40+08:00",
+      "records": 36264,
+      "bytes": 4423,
+      "sha256": "49d40a64032f89ccd66f132e9b8a599bbd40f5027c40c5f353cf27fad07f976c"
     },
     {
       "id": "webank",

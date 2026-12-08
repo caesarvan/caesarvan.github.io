@@ -81,6 +81,18 @@
     if (t === 'cash_event') return '真实动账证据 · 与原账本待去重';
     return d.natureLabel || ROLE_LABELS[record.ledger_role] || '原账本金额';
   }
+  function investmentQualityText(review) {
+    if (!review || review.source_system !== 'vergex') return '';
+    const amount = review.source_reported_equity_decimal;
+    const shown = amount == null || amount === '' ? '未提供' : decimal(amount) + ' ' + review.currency;
+    const status = review.calculation_quality === 'degraded'
+      ? '权益待核（源端计算质量 degraded）。' : '源端报告。';
+    const warning = review.calculation_quality === 'degraded'
+      ? '源端数值不可用来判断资金转出或全部损失。' : '';
+    return 'Vergex 合计权益：' + shown + '。' + status + warning
+      + ' 账户摘要观察上界：' + review.account_observation_upper_bound + '（原件持久化记录，确切响应时刻未知）。'
+      + ' 仓位采集结束：' + review.position_collection_completed_at + '。';
+  }
   function badge(value, tone = '') { return node('span','badge' + (tone ? ' '+tone : ''),value); }
   function count(value) { return new Intl.NumberFormat('zh-CN').format(value); }
   function summaryValue(keys, fallback) {
@@ -205,6 +217,20 @@
       fact(grid,'证券未实现损益',monetary(d.unrealized_pnl));
     }
     fact(grid,'来源覆盖',d.source_coverage || d.coverage);
+    if (record.source_system === 'vergex') {
+      if (record.source?.observed_at) {
+        const label = record.source.observation_basis === 'original_record_persistence_upper_bound'
+          ? '账户摘要观察上界' : '源文件采集记录';
+        fact(grid,label,record.source.observed_at);
+      }
+      const revision = d.source_revision;
+      if (revision) {
+        fact(grid,'历史权益修订（同一采样）',
+             decimal(revision.prior_accepted_equity_decimal) + ' → '
+             + decimal(revision.revised_source_equity_decimal) + ' ' + revision.currency);
+        fact(grid,'修订采样日期',revision.sample_at);
+      }
+    }
     fact(grid,'记录 ID',record.record_id,true);info.append(grid);
     let items = Array.isArray(d.items)?d.items:[];
     const orderEvidence = json(d.orderEvidence || d.order_evidence,[]);
@@ -310,6 +336,12 @@
       els.start.value=state.scopeStart;els.start.min=state.scopeStart;els.end.min=state.scopeStart;
       const generated=payload.generated_at || payload.as_of;document.getElementById('update-text').textContent=generated?'更新于 '+String(generated).replace('T',' ').replace(/\.\d+/,'').replace(/\+08:00$/,'')+' · 北京时间':'已读取统一账库';
       document.getElementById('coverage-note').textContent=`范围：${state.scopeStart} 起及此后已导入记录。${payload.bank_as_of?'账本最近记录日 '+payload.bank_as_of+'。':''}来源未完整覆盖所有账户；日期未知的记录独立待核。`;
+      const qualityMessage = investmentQualityText(payload.investment_source_review);
+      if (qualityMessage) {
+        const notice = node('p','notice',qualityMessage);
+        notice.setAttribute('role','status');
+        document.getElementById('coverage-note').insertAdjacentElement('afterend',notice);
+      }
       updateFilters();apply();
     } catch(error) {
       document.getElementById('update-text').textContent='数据暂未载入';els['result-count'].textContent='未能读取账库快照';els.records.replaceChildren();const empty=node('div','empty-state');empty.append(node('strong','','账库快照暂时无法读取'),node('p','','请稍后刷新。当前没有数据显示不代表没有消费记录。'),node('p','',String(error.message)));els.records.append(empty);
