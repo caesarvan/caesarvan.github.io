@@ -38,7 +38,7 @@ export function investmentModel(data) {
   if (new Set(accounts.map(r=>r.account)).size !== accounts.length) throw Error('账户名称重复，暂不汇总。');
   const history = query(data,'total_history').filter(r=>finite(r.equity) && r.day && finite(r.timestamp)).slice().sort((a,b)=>a.timestamp-b.timestamp);
   const daily = new Map(); for (const row of history) daily.set(row.day,row);
-  return { accounts, equity: accounts.reduce((s,r)=>s+r.equity,0), pnl: accounts.reduce((s,r)=>s+r.total_pnl,0), daily: [...daily.values()], generatedAt: data.generatedAt };
+  return { accounts, equity: accounts.reduce((s,r)=>s+r.equity,0), pnl: accounts.reduce((s,r)=>s+r.total_pnl,0), daily: [...daily.values()], generatedAt: data.generatedAt, calculationQuality: data?.queries?.accounts?.source?.calculationQuality ?? null };
 }
 export function webankModel(data) {
   const report = query(data,'reports').slice().sort((a,b)=>(b.as_of || '').localeCompare(a.as_of || ''))[0];
@@ -159,7 +159,9 @@ function renderFinance(data, card) {
 }
 function renderInvestment(data,card) {
   const m=investmentModel(data),show=m.daily;
-  card.querySelector('.ov-body').innerHTML=`<p class="ov-date">读取 ${esc(time(m.generatedAt))} · 仅 Vergex 连接账户</p><div class="ov-metrics">${metric('账户权益',fmt(m.equity),'USD',`${m.accounts.length} 个唯一账户`)}${metric('平台累计盈亏',signed(m.pnl),'USD','部分账户历史不完整')}</div>
+  const degraded=m.calculationQuality==='degraded';
+  const qualityNote=degraded?'<p class="ov-note" role="status"><strong>平台汇总质量降级，权益待核。</strong> 权益及盈亏保留平台报告原值，不是实时余额；不能据此认定资金转出或全部损失。</p>':'';
+  card.querySelector('.ov-body').innerHTML=`<p class="ov-date">来源记录 ${esc(time(m.generatedAt))} · 仅 Vergex 连接账户</p>${qualityNote}<div class="ov-metrics">${metric(degraded?'平台报告权益（待核）':'账户权益',fmt(m.equity),'USD',`${m.accounts.length} 个唯一账户${degraded?' · 汇总质量降级':''}`)}${metric('平台累计盈亏',signed(m.pnl),'USD','部分账户历史不完整')}</div>
     <div class="ov-chart-heading"><h3>日末权益轨迹</h3><span class="ov-subtle">USD</span></div><div class="ov-chart-area">${lineChart(show,'day',[{key:'equity',label:'账户权益',color:'#7944dd'}],'Vergex日末权益轨迹，USD',{area:true,unit:'USD',compact:true})}<div class="ov-tooltip" role="tooltip" hidden></div></div>
     <div class="ov-chart-heading ov-tight"><h3>账户累计盈亏</h3><span class="ov-subtle">含已实现与未实现</span></div><div class="ov-chart-area">${pnlChart(m.accounts)}<div class="ov-tooltip" role="tooltip" hidden></div></div>
     <p class="ov-note">历史权益受出入金和采样覆盖影响，轨迹不代表投资收益率。源接口未提供统一币种，不能折算或并入人民币资产。</p>
