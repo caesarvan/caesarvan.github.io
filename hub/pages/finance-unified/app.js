@@ -97,7 +97,7 @@
   function updateFilters() {
     const base = state.records.filter(r => matchesTab(r,state.tab));
     options(els.type,[...new Set(base.map(typeOf))].sort(),'全部类型',TYPE_LABELS);
-    options(els.platform,[...new Set(base.map(r => r.source_system).filter(Boolean))].sort(),'全部来源',{vergex:'Vergex',webank:'微众银行'});
+    options(els.platform,[...new Set(base.map(r => r.source_system).filter(Boolean))].sort(),'全部来源',{vergex:'Vergex',webank:'微众银行',schwab:'嘉信理财'});
   }
   function apply() {
     const query = els.search.value.trim().toLocaleLowerCase('zh-CN');
@@ -149,7 +149,7 @@
       if (record.external_id) sub.append(node('span','',' · '+record.external_id));
       if (links(record).length) sub.append(badge(`${links(record).length} 条关联`,'blue'));
       content.append(sub);
-      const platform = node('td','source-col',record.source_system === 'webank' ? '微众银行' : record.source_system === 'vergex' ? 'Vergex' : record.source_system || '来源待补');
+      const platform = node('td','source-col',record.source_system === 'webank' ? '微众银行' : record.source_system === 'vergex' ? 'Vergex' : record.source_system === 'schwab' ? '嘉信理财' : record.source_system || '来源待补');
       const categoryCell = node('td','category-col');
       categoryCell.append(node('span','',category(record) || ROLE_LABELS[record.ledger_role] || '未分类'));
       const issues = reasons(record); if (issues.length) categoryCell.append(node('div','',null),badge(issues[0],'amber'));
@@ -197,6 +197,13 @@
     fact(grid,'持仓数量',record.quantity_decimal ?? d.current_quantity ?? d.quantity);
     fact(grid,'入场价格',record.price_decimal ?? d.entry_price);
     fact(grid,'费用观察',record.fee_decimal ?? d.total_fee);
+    if (record.source_system === 'schwab' && d.snapshot_kind === 'schwab_official_holdings_summary') {
+      const monetary = value => value == null ? null : decimal(value) + ' · ' + unit(record);
+      fact(grid,'现金及现金投资',monetary(d.balance));
+      fact(grid,'证券市值',monetary(d.market_value));
+      fact(grid,'证券成本',monetary(d.cost_basis));
+      fact(grid,'证券未实现损益',monetary(d.unrealized_pnl));
+    }
     fact(grid,'来源覆盖',d.source_coverage || d.coverage);
     fact(grid,'记录 ID',record.record_id,true);info.append(grid);
     let items = Array.isArray(d.items)?d.items:[];
