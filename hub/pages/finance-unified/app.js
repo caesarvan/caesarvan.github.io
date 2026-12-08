@@ -1,7 +1,7 @@
 'use strict';
 
 (() => {
-  const TYPE_LABELS = {bank_transaction:'银行／渠道流水',order:'平台订单',unlocated_order_item:'缺日期商品参考',cash_event:'投资账户动账',account_snapshot:'账户资产快照',portfolio_snapshot:'平台合计采样',position_record:'仓位记录',valuation:'产品估值',investment_trade:'投资成交',asset_snapshot:'资产快照',liability_snapshot:'负债快照',equity_evidence:'股权授予证据'};
+  const TYPE_LABELS = {bank_transaction:'银行／渠道流水',order:'平台订单',unlocated_order_item:'缺日期商品参考',cash_event:'投资账户动账',account_snapshot:'账户资产快照',portfolio_snapshot:'平台合计采样',position_record:'仓位记录',valuation:'产品估值',investment_trade:'投资成交',asset_snapshot:'资产快照',liability_snapshot:'负债快照',equity_evidence:'股权授予证据',compensation_plan:'薪酬与股权计划'};
   const TAB_NOTES = {expenses:'仅展示已计入账本的消费；退款关系可在依据中查看',orders:'订单只作消费用途证据；缺日期订单在“待核”中查看',bank:'原账本与投资账户动账分角色保留，待去重流水不重复计消费',investment:'仓位、估值、账户与组合快照分别保存，不作为现金流合计',review:'包含用途待分类、候选关联、缺日期与待去重记录'};
   const ROLE_LABELS = {primary:'原账本',evidence:'用途证据',valuation:'估值观察',position:'仓位观察',pending_dedup:'待去重流水'};
   const STATUS_LABELS = {included:'已计入',excluded:'未计入',observed:'来源观察',open:'未平仓',closed:'已平仓',unknown:'待核实',date_and_order_id_unknown:'缺日期及订单号',source_evidence_only_not_additive_to_existing_ledger:'待与原账本去重',confirmed:'已确认',supported:'证据支持的综合关联',candidate:'候选关系',high_confidence:'高置信综合关联',high_confidence_composite:'高置信综合关联',source_observation:'来源观察',existing_reviewed_ledger:'原账本已核对'};
@@ -54,7 +54,7 @@
     if (tab === 'expenses') return isExpense(record);
     if (tab === 'orders') return t === 'order';
     if (tab === 'bank') return t === 'bank_transaction' || t === 'cash_event';
-    if (tab === 'investment') return ['cash_event','account_snapshot','portfolio_snapshot','position_record','valuation','investment_trade','asset_snapshot','liability_snapshot','equity_evidence'].includes(t);
+    if (tab === 'investment') return ['cash_event','account_snapshot','portfolio_snapshot','position_record','valuation','investment_trade','asset_snapshot','liability_snapshot','equity_evidence','compensation_plan'].includes(t);
     return reasons(record).length > 0;
   }
   function label(value) { return STATUS_LABELS[value] || value || '未提供'; }
@@ -76,6 +76,7 @@
     if (t === 'order') return d.amount_basis || d.observed_amount_label || '订单金额观察 · 不等同银行实付';
     if (t === 'unlocated_order_item') return '商品行参考，不记为消费';
     if (t === 'position_record') return '仓位观察 · 不是逐笔成交';
+    if (t === 'compensation_plan') return '薪酬与股权计划证据 · 实际到账及归属待核';
     if (t === 'equity_evidence') return '股权授予或计划证据 · 不是券商成交或已到账收入';
     if (['valuation','account_snapshot','portfolio_snapshot','asset_snapshot','liability_snapshot'].includes(t)) return '资产／负债／估值快照 · 不是支出或新增资金流';
     if (t === 'cash_event') return '真实动账证据 · 与原账本待去重';
@@ -109,7 +110,7 @@
   function updateFilters() {
     const base = state.records.filter(r => matchesTab(r,state.tab));
     options(els.type,[...new Set(base.map(typeOf))].sort(),'全部类型',TYPE_LABELS);
-    options(els.platform,[...new Set(base.map(r => r.source_system).filter(Boolean))].sort(),'全部来源',{vergex:'Vergex',webank:'微众银行',schwab:'嘉信理财'});
+    options(els.platform,[...new Set(base.map(r => r.source_system).filter(Boolean))].sort(),'全部来源',{vergex:'Vergex',webank:'微众银行',schwab:'嘉信理财',compensation_summary:'薪酬与股权'});
   }
   function apply() {
     const query = els.search.value.trim().toLocaleLowerCase('zh-CN');
@@ -161,7 +162,7 @@
       if (record.external_id) sub.append(node('span','',' · '+record.external_id));
       if (links(record).length) sub.append(badge(`${links(record).length} 条关联`,'blue'));
       content.append(sub);
-      const platform = node('td','source-col',record.source_system === 'webank' ? '微众银行' : record.source_system === 'vergex' ? 'Vergex' : record.source_system === 'schwab' ? '嘉信理财' : record.source_system || '来源待补');
+      const platform = node('td','source-col',record.source_system === 'webank' ? '微众银行' : record.source_system === 'vergex' ? 'Vergex' : record.source_system === 'schwab' ? '嘉信理财' : record.source_system === 'compensation_summary' ? '薪酬与股权' : record.source_system || '来源待补');
       const categoryCell = node('td','category-col');
       categoryCell.append(node('span','',category(record) || ROLE_LABELS[record.ledger_role] || '未分类'));
       const issues = reasons(record); if (issues.length) categoryCell.append(node('div','',null),badge(issues[0],'amber'));
@@ -232,6 +233,16 @@
       }
     }
     fact(grid,'记录 ID',record.record_id,true);info.append(grid);
+    if (typeOf(record) === 'compensation_plan' && d.financial_summary_version === 1 && Array.isArray(d.financial_facts)) {
+      const scope = section(parent,'财务业务汇总');
+      const list = node('dl','detail-grid');
+      for (const row of d.financial_facts) {
+        const v = row.value == null ? '待核（暂无实绩）' : decimal(row.value) + (row.unit ? ' ' + row.unit : '');
+        const label = row.date ? row.label + ' · ' + row.date : row.label;
+        fact(list,label,v + ' · ' + row.status + (row.source ? ' · ' + row.source : ''));
+      }
+      scope.append(list);
+    }
     let items = Array.isArray(d.items)?d.items:[];
     const orderEvidence = json(d.orderEvidence || d.order_evidence,[]);
     if (!items.length && Array.isArray(orderEvidence)) items=orderEvidence.flatMap(e=>Array.isArray(e.items)?e.items:e.title?[e]:[]);
