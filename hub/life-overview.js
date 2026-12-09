@@ -103,25 +103,36 @@ function renderCard(data) {
   const esc = lifeEscape, freshness = lifeFreshness(data.sourceAsOf);
   const metrics = data.metrics.slice(0, 2);
   const sourceLabels = [...new Set(data.sources.map(s => s.label))];
-  return `<div class="lo-card-content"><div class="lo-state-row"><span class="lo-badge ${data.status === 'partial' ? 'lo-partial' : ''}">${data.status === 'partial' ? '摘要有缺口' : '已有公开摘要'}</span><span class="lo-freshness lo-${freshness.state}">${esc(freshness.label)}</span></div>
+  return `<div class="lo-card-content">
+    <div class="lo-state-row">
+      <span class="lo-badge ${data.status === 'partial' ? 'lo-partial' : ''}">${data.status === 'partial' ? '摘要有缺口' : '已有公开摘要'}</span>
+      <span class="lo-freshness lo-${freshness.state}">${esc(freshness.label)}</span>
+    </div>
     <p class="lo-summary">${esc(data.summary || '摘要说明待补。')}</p>
+    <ul class="lo-items">${data.items.length ? data.items.slice(0, 2).map(item => `<li><span class="lo-item-label lo-status-${item.status}">${esc(LIFE_STATUS[item.status])}</span><span>${esc(item.title)}</span></li>`).join('') : '<li class="lo-muted">尚未收录可公开事项。</li>'}</ul>
+    <div class="lo-dates"><span>${data.type==='collection'?'摘要锚点':'来源截至'} <time>${esc(lifeDate(data.sourceAsOf))}</time></span></div>
+    <details class="lo-coverage">
+      <summary>来源与缺口</summary>
+      <p>${esc(data.coverage.summary)}</p>
+      ${data.coverage.gaps.length ? `<ul>${data.coverage.gaps.map(g => `<li>${esc(g)}</li>`).join('')}</ul>` : ''}
+      <ul class="lo-sources">${data.sources.map(s => `<li>${esc(s.label)} · ${esc(lifeDate(s.asOf))}</li>`).join('')}</ul>
+      <p>摘要整理 <time>${esc(lifeDate(data.generatedAt))}</time></p>
+    <div class="lo-freshness-counts" aria-label="逐来源时间新鲜度">${[['recent','48小时内'],['stale','待更新'],['unknown','日期待补']].map(([key,label])=>`<span class="lo-${key}"><i></i>${label} <b>${data.sources.filter(s=>lifeFreshness(s.asOf).state===key).length}</b></span>`).join('')}</div>
+    <p class="lo-card-note">${esc(sourceLabels.length ? `${sourceLabels.length} 项来源 · ${data.cadence}` : `来源待补 · ${data.cadence}`)}${freshness.state === 'stale' ? ' · 超过 48 小时仅提示待更新，不代表采集失败。' : ''}</p>
     ${lifeStatusVisual(data.items,{compact:true,id:`lo-${data.id}`})}
     ${metrics.length ? `<dl class="lo-metrics">${metrics.map(m => `<div><dt>${esc(m.label)}</dt><dd>${esc(m.value)}${m.unit ? `<small>${esc(m.unit)}</small>` : ''}</dd>${m.note ? `<p>${esc(m.note)}</p>` : ''}</div>`).join('')}</dl>` : ''}
-    <ul class="lo-items">${data.items.length ? data.items.slice(0, 2).map(item => `<li><span class="lo-item-state lo-status-${item.status}">${esc(LIFE_STATUS[item.status])}</span><span>${esc(item.title)}</span></li>`).join('') : '<li class="lo-muted">尚未收录可公开事项。</li>'}</ul>
-    <details class="lo-coverage"><summary>来源与缺口</summary><p>${esc(data.coverage.summary)}</p>${data.coverage.gaps.length ? `<ul>${data.coverage.gaps.map(g => `<li>${esc(g)}</li>`).join('')}</ul>` : ''}<ul class="lo-sources">${data.sources.map(s => `<li>${esc(s.label)} · ${esc(lifeDate(s.asOf))}</li>`).join('')}</ul></details>
-    <div class="lo-dates"><span>${data.type==='collection'?'摘要锚点':'来源截至'} <time>${esc(lifeDate(data.sourceAsOf))}</time></span><span>摘要整理 <time>${esc(lifeDate(data.generatedAt))}</time></span></div>
-    <div class="lo-freshness-counts" aria-label="逐来源时间新鲜度">${[['recent','48小时内'],['stale','待更新'],['unknown','日期待补']].map(([key,label])=>`<span class="lo-${key}"><i></i>${label} <b>${data.sources.filter(s=>lifeFreshness(s.asOf).state===key).length}</b></span>`).join('')}</div>
-    <p class="lo-card-note">${esc(sourceLabels.length ? `${sourceLabels.length} 项来源 · ${data.cadence}` : `来源待补 · ${data.cadence}`)}${freshness.state === 'stale' ? ' · 超过 48 小时仅提示待更新，不代表采集失败。' : ''}</p></div>`;
+    </details>
+  </div>`;
 }
 
 /** Mounts registered summaries and explicitly supported collections; every card retries independently. */
-export function mountLifeOverview(container, { modules = [] } = {}) {
+export function mountLifeOverview(container, { modules = [], heading = '协作与成长' } = {}) {
   if (!container) throw Error('缺少生活摘要容器。');
   const ids = Object.keys(LIFE_KINDS).filter(id => !modules.length || modules.some(m => m.id === id && m.enabled !== false));
   const controller = new AbortController();
   const versions = new Map();
   let destroyed = false;
-  container.innerHTML = `<section class="lo-overview" aria-labelledby="lo-heading"><div class="lo-section-heading"><div><p class="lo-eyebrow">LIFE IN PROGRESS</p><h2 id="lo-heading">生活也在持续生长</h2><p>从家庭与成长，到设备、项目与灵感，按各自来源继续。</p></div><span class="lo-section-tag">来源各自更新 · 保留缺口</span></div><div class="lo-grid">${ids.map(id => { const config = LIFE_KINDS[id]; return `<article class="lo-card lo-${id}" data-lo-id="${id}"><div class="lo-card-heading"><span class="lo-icon">${lifeIcon(config.icon)}</span><div><h3>${lifeEscape(config.title)}</h3><p>${lifeEscape(config.description)}</p></div><a class="lo-enter" href="#/${id}" aria-label="查看${lifeEscape(config.title)}详情"><span>查看详情</span><b aria-hidden="true">↗</b></a></div><div class="lo-body" aria-live="polite" aria-busy="true"><p class="lo-loading">正在读取公开摘要…</p></div></article>`; }).join('')}</div><p class="lo-global-note">需求、讨论与计划按各自状态保留；完成以来源中的完成记录为准。摘要整理时间不等于来源更新或自动化运行时间。</p></section>`;
+  container.innerHTML = `<section class="lo-overview" aria-label="${lifeEscape(heading)}"><div class="lo-section-heading"><h2>${lifeEscape(heading)}</h2></div><div class="lo-grid">${ids.map(id => { const config = LIFE_KINDS[id]; return `<article class="lo-card lo-${id}" data-lo-id="${id}"><div class="lo-card-heading"><span class="lo-icon">${lifeIcon(config.icon)}</span><div><h3>${lifeEscape(config.title)}</h3><p>${lifeEscape(config.description)}</p></div><a class="lo-enter" href="#/${id}" aria-label="查看${lifeEscape(config.title)}详情"><span>查看详情</span><b aria-hidden="true">↗</b></a></div><div class="lo-body" aria-live="polite" aria-busy="true"><p class="lo-loading">正在读取公开摘要…</p></div></article>`; }).join('')}</div><p class="lo-global-note">需求、讨论与计划按各自状态保留；完成以来源中的完成记录为准。摘要整理时间不等于来源更新或自动化运行时间。</p></section>`;
   async function load(id) {
     const version = (versions.get(id) || 0) + 1;
     versions.set(id, version);

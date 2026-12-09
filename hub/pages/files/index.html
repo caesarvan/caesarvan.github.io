@@ -6,8 +6,8 @@
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'none'; font-src 'none'; connect-src 'self'; object-src 'none'; frame-src 'none'; base-uri 'none'; form-action 'none'">
   <meta name="referrer" content="no-referrer">
   <title>资料导航 · Life OS</title>
-  <link rel="stylesheet" href="./files.css">
-  <script type="module" src="./files.js?v=20261209-labels"></script>
+  <link rel="stylesheet" href="./files.css?v=20261209-navigation">
+  <script type="module" src="./files.js?v=20261209-navigation"></script>
   <link rel="stylesheet" href="../../embed.css?v=20261023-unified">
   <script defer src="../../embed.js"></script>
 </head>
@@ -15,12 +15,11 @@
   <main class="app">
     <header class="hero">
       <div><a class="home-link" href="../../#/home">← Life OS</a><p class="eyebrow">YOUR PERSONAL LIBRARY</p><h1 id="page-title">资料导航</h1><p id="page-description" class="description">资料入口放在一起，打开即可搜索和浏览。</p></div>
-      <div class="privacy-pill"><span class="live-dot"></span>已发布索引</div>
+      <div class="privacy-pill"><span class="live-dot"></span><span id="publication-label">已发布索引</span></div>
     </header>
     <section id="source-panel" class="import-panel" aria-labelledby="source-title" aria-busy="true">
-      <div class="import-intro"><div class="panel-icon" aria-hidden="true">↗</div><div><h2 id="source-title">资料索引，打开即见</h2><p>页面自动读取已发布的索引，无需选择文件。</p></div></div>
-      <div class="actions"><button id="reload-button" class="button primary" type="button" disabled>正在载入…</button></div>
-      <p class="privacy-note">本页包含资料标题、分类与安全链接。附件原文件未发布；HTTPS 书签和来源邮件可在新窗口打开。</p>
+      <div class="import-intro"><div class="panel-icon" aria-hidden="true">↗</div><div><h2 id="source-title">资料索引</h2><p id="source-date" hidden></p></div></div>
+      <div class="actions"><button id="reload-button" class="button primary" type="button" disabled>正在载入…</button><a id="sync-link" class="button secondary" href="../../#/data-status" hidden>查看数据状态 ↗</a></div>
       <div id="load-status" class="status" role="status" aria-live="polite">正在读取资料索引…</div>
     </section>
     <section class="stats" aria-label="资料统计">
