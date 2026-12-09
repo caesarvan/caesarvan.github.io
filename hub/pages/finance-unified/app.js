@@ -2,7 +2,7 @@
 
 (() => {
   const TYPE_LABELS = {bank_transaction:'银行／渠道流水',order:'平台订单',unlocated_order_item:'缺日期商品参考',cash_event:'投资账户动账',account_snapshot:'账户资产快照',portfolio_snapshot:'平台合计采样',position_record:'仓位记录',valuation:'产品估值',investment_trade:'投资成交',asset_snapshot:'资产快照',liability_snapshot:'负债快照',equity_evidence:'股权授予证据',compensation_plan:'薪酬与股权计划'};
-  const TAB_NOTES = {expenses:'仅展示已计入账本的消费；退款关系可在依据中查看',orders:'订单只作消费用途证据；缺日期订单在“待核”中查看',bank:'原账本与投资账户动账分角色保留，待去重流水不重复计消费',investment:'仓位、估值、账户与组合快照分别保存，不作为现金流合计',review:'包含用途待分类、候选关联、缺日期与待去重记录'};
+  const TAB_NOTES = {expenses:'已全额到账的消费从本页消费口径移出；原消费、退款及依据可在银行记录中查看',orders:'订单只作消费用途证据；缺日期订单在“待核”中查看',bank:'原账本与投资账户动账分角色保留，待去重流水不重复计消费',investment:'仓位、估值、账户与组合快照分别保存，不作为现金流合计',review:'包含用途待分类、候选关联、缺日期与待去重记录'};
   const ROLE_LABELS = {primary:'原账本',evidence:'用途证据',valuation:'估值观察',position:'仓位观察',pending_dedup:'待去重流水'};
   const STATUS_LABELS = {included:'已计入',excluded:'未计入',observed:'来源观察',open:'未平仓',closed:'已平仓',unknown:'待核实',date_and_order_id_unknown:'缺日期及订单号',source_evidence_only_not_additive_to_existing_ledger:'待与原账本去重',confirmed:'已确认',supported:'证据支持的综合关联',candidate:'候选关系',high_confidence:'高置信综合关联',high_confidence_composite:'高置信综合关联',source_observation:'来源观察',existing_reviewed_ledger:'原账本已核对'};
   const els = Object.fromEntries(['records','search','type','platform','start','end','pending','reset','export','page-info','page-size','prev','next','result-count','view-note','detail-dialog','detail-body','close-dialog'].map(id => [id, document.getElementById(id)]));
@@ -34,11 +34,13 @@
   }
   function knownDate(record) { return record.scope_status !== 'date_unknown' && /^\d{4}-\d{2}-\d{2}$/.test(record.event_date || ''); }
   function isExpense(record) {
+    if (record.consumptionExcluded === true) return false;
     const d = details(record);
     return (record.ledger_role === 'primary') && (record.included === true || record.included === 1 || record.included === '1') && (d.nature === 'expense' || record.nature === 'expense' || typeOf(record) === 'expense' || typeOf(record) === 'consumption');
   }
   function links(record) { return Array.isArray(record.links) ? record.links : []; }
   function reasons(record) {
+    if (record.consumptionExcluded === true) return [];
     const result = [];
     const d = details(record);
     if (!knownDate(record)) result.push(typeOf(record)==='unlocated_order_item'?'日期及订单号待补':'记录日期待补');
@@ -202,6 +204,7 @@
     fact(grid,'平台付款日期观察',d.payment_date);
     fact(grid,'平台状态',d.status);
     fact(grid,'平台展示金额（非付款确认）',d.displayed_amount_decimal == null?null:decimal(d.displayed_amount_decimal)+' · '+unit(record));
+    if (record.consumptionExcluded === true) fact(grid,'消费统计','全额到账退款，扣款与退款已成对排除');
     fact(grid,'平台退款状态',d.refund_status);
     fact(grid,'平台退款日期（非银行到账确认）',d.refund_date);
     fact(grid,'账户',d.account_label || d.account || d.account_name || d.display_account);
