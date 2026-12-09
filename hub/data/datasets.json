@@ -135,11 +135,11 @@
       "file": "./knowledge.json",
       "status": "ready",
       "coverage": "partial",
-      "generatedAt": "2026-12-07T23:13:17.645241+08:00",
+      "generatedAt": "2026-12-09T12:33:40+08:00",
       "sourceAsOf": "2026-12-07T09:40:54+08:00",
-      "records": 8,
-      "bytes": 6885,
-      "sha256": "a69789cb1066ab81019720b582888daadbde17f4e8f4fbbdfae1d0adb7384222"
+      "records": 9,
+      "bytes": 8211,
+      "sha256": "fab6cdde9a7ec5343dcaf6de6fa21483a450474bf8659803999bcace35e87177"
     },
     {
       "id": "system",
@@ -147,11 +147,11 @@
       "file": "./system.json",
       "status": "ready",
       "coverage": "partial",
-      "generatedAt": "2026-12-08T23:14:16.239370+08:00",
-      "sourceAsOf": "2026-12-08T22:45:23.056749+08:00",
-      "records": 22,
-      "bytes": 15503,
-      "sha256": "1d65785c1427b2046150d71f1a6ec3b9fb253405f31000bf13d885bcf27a533e"
+      "generatedAt": "2026-12-09T12:33:40+08:00",
+      "sourceAsOf": "2026-12-09T08:21:48.109359+08:00",
+      "records": 23,
+      "bytes": 16243,
+      "sha256": "834cf2acba01ef85794a7b1d0b82bf816ae3c8a3cef4a5e6081685d401bc139a"
     },
     {
       "id": "household-budget",
