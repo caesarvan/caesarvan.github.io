@@ -146,7 +146,7 @@
     const unknown = inPeriod.filter(row => row.kind !== 'pending' && (row.cents === null || row.currency === null)).length;
     const confirmed = inPeriod.filter(row => row.kind !== 'pending' && row.cents !== null && row.currency !== null);
     const notes = [
-      '已核实全额到账的消费和对应退款成对移出本页统计。原流水可在统一账库的银行记录中查看。',
+      '已核实到账的全额或部分退款，其关联消费及已到账退款成对移出统计。跨年分别按扣款和退款的入账日期处理。原流水可在统一账库的银行记录中查看。',
       confirmed.length ? `${count.format(confirmed.length)} 笔已确认消费与到账退款。` : '该期间没有已确认记录，实际消费情况未知。',
       pending ? `${count.format(pending)} 笔退款到账待确认，未计入净额。` : '',
       unknown ? `${count.format(unknown)} 笔金额或币种待确认，未计入净额。` : '',

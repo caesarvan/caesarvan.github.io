@@ -204,7 +204,7 @@
     fact(grid,'平台付款日期观察',d.payment_date);
     fact(grid,'平台状态',d.status);
     fact(grid,'平台展示金额（非付款确认）',d.displayed_amount_decimal == null?null:decimal(d.displayed_amount_decimal)+' · '+unit(record));
-    if (record.consumptionExcluded === true) fact(grid,'消费统计','全额到账退款，扣款与退款已成对排除');
+    if (record.consumptionExcluded === true) fact(grid,'消费统计','已核实退款，原扣款与到账退款已成对排除');
     fact(grid,'平台退款状态',d.refund_status);
     fact(grid,'平台退款日期（非银行到账确认）',d.refund_date);
     fact(grid,'账户',d.account_label || d.account || d.account_name || d.display_account);
