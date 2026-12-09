@@ -10,8 +10,8 @@
       "status": "ready",
       "generatedAt": "2026-12-09T10:54:11+08:00",
       "records": 15249,
-      "bytes": 6632245,
-      "sha256": "4eb0a703d4f7d6bfb7d4eace2db74134bd2e794efff658188011dfdde0012882"
+      "bytes": 6632064,
+      "sha256": "bedf619672af6232748b8ee02e02c765737c456d52e6b28b8bff3be708d13605"
     },
     {
       "id": "finance-unified",
@@ -21,7 +21,7 @@
       "generatedAt": "2026-12-09T10:54:11+08:00",
       "records": 36268,
       "bytes": 4445,
-      "sha256": "5cd8c343a4179aea909d1ce6063106b1f43866daa950cf7282b25a34e2e93f28"
+      "sha256": "d68da55ad25c1308a1a27503cddb4bf135ddaf92d1d440b654e562f6d263d3ba"
     },
     {
       "id": "webank",
