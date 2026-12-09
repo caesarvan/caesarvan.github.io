@@ -68,7 +68,7 @@ function renderChrome() {
       ["about.html", "about", "nav.about"],
       ["contact.html", "contact", "nav.contact"],
     ].map(([href, id, key]) => `<a href="${href}?embed=1${lang === "en" ? "&lang=en" : ""}" data-i18n="${key}"${page === id ? ' class="active" aria-current="page"' : ""}></a>`).join("");
-    header.innerHTML = `<div class="profile-tools"><nav class="profile-tabs" aria-label="个人主页 / Profile">${tabs}</nav><button type="button" class="lang-toggle" id="${langToggleId}" aria-pressed="false" aria-label="Language">EN</button></div>`;
+    header.innerHTML = `<div class="profile-tools"><nav class="profile-tabs" aria-label="个人主页 / Personal Profile">${tabs}</nav><button type="button" class="lang-toggle" id="${langToggleId}" aria-pressed="false" aria-label="Language">EN</button></div>`;
     footer.replaceChildren();
     return;
   }
@@ -90,9 +90,9 @@ function renderChrome() {
   header.innerHTML = `
     <header class="site-header">
       <a class="brand" href="index.html${localeSuffix}">
-        <span class="brand-monogram" aria-hidden="true">CF</span>
+        <span class="brand-monogram" aria-hidden="true">⌘</span>
         <span class="brand-text">
-          <span class="brand-name">Caesar Fan</span>
+          <span class="brand-name" data-i18n="profile.name">个人主页</span>
           <span class="brand-tag">GPU Power Verification</span>
         </span>
       </a>
@@ -111,7 +111,7 @@ function renderChrome() {
 
   footer.innerHTML = `
     <footer class="site-footer">
-      <span data-i18n="footer.copy">Caesar Fan</span>
+      <span data-i18n="profile.name">个人主页</span>
       <a href="#main" data-i18n="footer.top">Top</a>
     </footer>
   `;
@@ -119,6 +119,10 @@ function renderChrome() {
 
 function applyI18n() {
   document.documentElement.lang = lang === "zh" ? "zh-CN" : "en";
+  const copy = I18N[lang];
+  const page = pageName();
+  document.title = page === "home" ? copy["profile.name"] : `${copy[page + ".title"]} · ${copy["profile.name"]}`;
+  document.querySelector('meta[name="description"]').content = copy[page + ".description"];
   document.querySelectorAll("[data-i18n]").forEach((node) => {
     const key = node.getAttribute("data-i18n");
     if (key && I18N[lang][key]) {

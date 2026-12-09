@@ -1,3 +1,5 @@
+import { publicText } from "../../display-text.js";
+
 (() => {
   'use strict';
   const profiles = {
@@ -40,14 +42,16 @@
     }
     return data;
   }
+  // The index can display filenames containing the site account handle.
+  const indexText = value => publicText(value).replace(/caesarvan/gi, "本人");
   function element(tag, className, text) {
     const node = document.createElement(tag);
     if (className) node.className = className;
-    if (text !== undefined) node.textContent = text;
+    if (text !== undefined) node.textContent = indexText(text);
     return node;
   }
   function notify(message, error = false) {
-    $('load-status').textContent = message;
+    $('load-status').textContent = publicText(message);
     $('load-status').classList.toggle('error', error);
   }
   function externalLink(href, title) {
@@ -67,7 +71,11 @@
     const generated = Date.parse(state.generatedAt);
     $('index-name').textContent = Number.isFinite(generated) ? `${state.status === 'unavailable' ? '索引未同步 · 状态记录于' : state.status === 'error' ? '上次成功载入于' : '更新于'} ${new Intl.DateTimeFormat('zh-CN', { dateStyle: 'short', timeStyle: 'short', timeZone: 'Asia/Shanghai' }).format(generated)}` : loading ? '正在载入索引' : '尚无可用索引';
     const query = fold($('search-input').value.trim());
-    const results = state.entries.filter(entry => (state.filter === 'all' || (state.filter === 'local' ? entry.type === 'local' : entry.type === 'external' || entry.sourceHref)) && (!query || fold(`${entry.label} ${entry.path} ${entry.group} ${entry.description || ''}`).includes(query)));
+    const matches = entry => {
+      const text = [entry.label, entry.path, entry.group, entry.description].join(' ');
+      return fold(text).includes(query) || fold(indexText(text)).includes(query);
+    };
+    const results = state.entries.filter(entry => (state.filter === 'all' || (state.filter === 'local' ? entry.type === 'local' : entry.type === 'external' || entry.sourceHref)) && (!query || matches(entry)));
     const pages = Math.max(1, Math.ceil(results.length / PAGE_SIZE));
     state.page = Math.min(state.page, pages - 1);
     $('result-count').textContent = hasCounts ? `${results.length.toLocaleString('zh-CN')} 条记录` : state.status === 'unavailable' ? '索引未同步' : loading ? '正在载入…' : '读取失败';
@@ -75,14 +83,14 @@
     $('empty-state').hidden = results.length > 0;
     if (!results.length) {
       $('empty-heading').textContent = state.status === 'loading' ? '正在载入资料索引' : state.status === 'unavailable' ? '来源索引暂不可用' : state.status === 'error' ? '索引载入失败' : '没有找到匹配的记录';
-      $('empty-description').textContent = state.status === 'loading' ? '页面正在读取已发布的索引，请稍候。' : state.reason || '试试其他关键词或筛选条件。';
+      $('empty-description').textContent = state.status === 'loading' ? '页面正在读取已发布的索引，请稍候。' : publicText(state.reason) || '试试其他关键词或筛选条件。';
     }
     for (const entry of results.slice(state.page * PAGE_SIZE, (state.page + 1) * PAGE_SIZE)) {
       const record = element('article', `record ${entry.type}`), body = element('div', 'record-body');
       record.append(element('div', 'record-icon', entry.type === 'external' ? '↗' : entry.directory ? '▱' : '▤'));
       body.append(element('h3', '', entry.label));
       if (entry.description) body.append(element('p', 'record-description', entry.description));
-      const path = element('p', 'record-path', entry.path); path.title = entry.path; body.append(path);
+      const path = element('p', 'record-path', entry.path); path.title = indexText(entry.path); body.append(path);
       if (entry.group) body.append(element('span', 'record-status', entry.group));
       if (entry.type === 'external') body.append(externalLink(entry.href, '打开网站 ↗'));
       else body.append(element('span', 'record-notice', '附件未发布'));

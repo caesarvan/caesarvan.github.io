@@ -1,5 +1,5 @@
 /* Snapshot-backed visual summary. Counts describe recorded items, never a life score. */
-import { loadLifeData, lifeDate, lifeEscape as esc, lifeIcon, LIFE_KINDS, LIFE_STATUS } from './life-overview.js?v=20261105-collections';
+import { loadLifeData, lifeDate, lifeEscape as esc, lifeIcon, LIFE_KINDS, LIFE_STATUS } from './life-overview.js?v=20261209-labels';
 
 const DOMAIN = Object.freeze({
   family: { color: '#c84c37', soft: '#fff0e9', label: 'FAMILY' },

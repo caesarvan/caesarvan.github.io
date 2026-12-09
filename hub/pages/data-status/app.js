@@ -1,6 +1,6 @@
 const HUB = new URL('../../', import.meta.url);
 const RELATED_MODULES = { 'household-budget': ['household-budget', 'finance'] };
-const LABELS = { finance: '历史财务查询快照', 'finance-unified': '统一财务账库', 'household-budget': '家庭财务与共同预算', webank: '微众资产快照', investment: '投资账户与持仓', travel: '旅行快照', icloud: 'iCloud 资料索引', onedrive: 'OneDrive 资料索引', outlook: 'Outlook 附件索引', mail: '邮件归档索引', youtube: 'YouTube 收藏', family: '家庭协作摘要', health: '健康与训练摘要', knowledge: '知识与决策摘要', system: '系统运行摘要', devices: '设备与家庭科技', projects: '项目与实验', culture: '灵感与文化清单' };
+const LABELS = { finance: '历史财务查询快照', 'finance-unified': '个人财务账库', 'household-budget': '家庭财务与共同预算', webank: '微众资产快照', investment: '个人投资账户与持仓', travel: '旅行快照', icloud: 'iCloud 资料索引', onedrive: 'OneDrive 资料索引', outlook: 'Outlook 附件索引', mail: '邮件归档索引', youtube: 'YouTube 收藏', family: '家庭协作摘要', health: '健康与训练摘要', knowledge: '知识与决策摘要', system: '系统运行摘要', devices: '设备与家庭科技', projects: '项目与实验', culture: '灵感与文化清单' };
 const TYPE_LABELS = { snapshot: '业务快照', ledger: '账库记录', index: '资料索引', digest: '有限摘要', collection: '有限专题' };
 const PALETTE = ['#c84c37', '#007f6c', '#7944dd', '#3266d6', '#a7660a'];
 const esc = value => String(value ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));

@@ -1,4 +1,5 @@
-import { LIFE_KINDS, LIFE_STATUS, lifeEscape as esc, lifeText, lifeDate, lifeFreshness, lifeIcon, lifeStatusVisual, loadLifeData } from '../../life-overview.js?v=20261105-collections';
+import { publicText } from "../../display-text.js";
+import { LIFE_KINDS, LIFE_STATUS, lifeEscape as esc, lifeText, lifeDate, lifeFreshness, lifeIcon, lifeStatusVisual, loadLifeData } from '../../life-overview.js?v=20261209-labels';
 
 const root = document.documentElement;
 const kind = new URLSearchParams(location.search).get('kind') || root.dataset.lifeKind || 'family';
@@ -80,7 +81,7 @@ function render(data) {
   const config = LIFE_KINDS[kind], freshness = lifeFreshness(data.sourceAsOf);
   const statusButtons = ['all', ...Object.keys(LIFE_STATUS).filter(status => data.items.some(item => item.status === status))];
   const metrics = data.metrics;
-  document.title = `${data.title} · Caesar Life OS`;
+  document.title = `${publicText(data.title)} · Life OS`;
   main.innerHTML = `<section class="lp-hero"><div class="lp-hero-heading"><span class="lp-hero-icon">${lifeIcon(config.icon)}</span><div><p class="lp-eyebrow">${config.kicker} · ${data.type==='collection'?'CURATED COLLECTION':'LIVING SUMMARY'}</p><h1>${esc(data.title)}</h1></div><span class="lp-snapshot-status">${data.status === 'partial' ? '摘要有缺口' : '已有公开摘要'}</span></div>${data.type==='collection'?'<p class="lp-chart-note">摘要锚点是单一摘要日期；各来源的真实时间分别保留在来源矩阵中，不表示全部来源同时更新。</p>':''}<p class="lp-lede">${esc(data.summary || '摘要说明待补。')}</p><div class="lp-meta"><span>${data.type==='collection'?'摘要锚点':'来源截至'} <time>${esc(lifeDate(data.sourceAsOf))}</time></span><span>摘要整理 <time>${esc(lifeDate(data.generatedAt))}</time></span><span>${esc(data.cadence)}</span><button type="button" data-life-reload>重新读取 <span aria-hidden="true">↻</span></button></div><div class="lp-freshness lp-${freshness.state}"><i aria-hidden="true"></i><span>${esc(freshness.label)}${freshness.state === 'stale' ? ' · 来源截至时间超过 48 小时；仅为展示提示，不代表采集失败。' : ' · 摘要整理时间不代表来源更新或自动化运行时间。'}</span></div></section>
     ${metrics.length ? `<dl class="lp-metrics">${metrics.map(metric => `<div><dt>${esc(metric.label)}</dt><dd>${esc(metric.value)}${metric.unit ? `<small>${esc(metric.unit)}</small>` : ''}</dd>${metric.note ? `<p>${esc(metric.note)}</p>` : ''}</div>`).join('')}</dl>` : ''}
     <div id="life-visuals" class="lp-visuals" aria-label="事项与来源可视化"></div>${kind==='family'?meetingArchive(data):''}

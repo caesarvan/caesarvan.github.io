@@ -1,5 +1,7 @@
+import { publicText } from "../../display-text.js";
+
 const $=id=>document.getElementById(id);
-const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const esc=v=>publicText(v).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const fmt=c=>Number.isSafeInteger(c)?new Intl.NumberFormat('zh-CN',{minimumFractionDigits:2,maximumFractionDigits:2}).format(c/100):'缺资料';
 const short=c=>Math.abs(c)>=1000000?(c/1000000).toFixed(1)+'万':new Intl.NumberFormat('zh-CN',{maximumFractionDigits:0}).format(c/100);
 const valid=Number.isSafeInteger;
@@ -10,7 +12,7 @@ const metric=(label,value,note='')=>'<div class="metric"><span>'+esc(label)+'</s
 const sum=values=>values.reduce((total,value)=>{const next=total+value;if(!valid(value)||!valid(next))throw Error('金额合计超出整数分范围');return next;},0);
 const median=values=>{const v=values.slice().sort((a,b)=>a-b);return v.length?Math.round(v.length%2?v[(v.length-1)/2]:(v[v.length/2-1]+v[v.length/2])/2):null;};
 const monthValid=v=>typeof v==='string'&&/^\d{4}-(0[1-9]|1[0-2])$/.test(v);
-const memberName=member=>member==='fg'?'樊高一格':member==='hyc'?'黄宇辰':'双方记录小计';
+const memberName=member=>member==='fg'?'本人':member==='hyc'?'家庭成员':'双方记录小计';
 const bothCents=r=>valid(r.fgCents)&&valid(r.hycCents)?sum([r.fgCents,r.hycCents]):null;
 const cellAmount=c=>valid(c)?(c/100).toFixed(2):'缺资料';
 function calendarDate(value){if(typeof value!=='string'||!/^\d{4}-\d{2}-\d{2}$/.test(value))return false;const date=new Date(value+'T00:00:00Z');return Number.isFinite(date.getTime())&&date.toISOString().slice(0,10)===value;}
@@ -78,7 +80,7 @@ export function validateSnapshot(next){
   const rows=(key)=>{const value=next?.queries?.[key]?.rows;require(Array.isArray(value)&&value.length>0,key+'行缺失');return value;};
   require(next?.schemaVersion==='household-budget/1.0'&&next.id==='household-budget','版本或模块');
   require(timestamp(next.generatedAt),'生成时间');
-  require(Array.isArray(next.members)&&next.members.length===2&&next.members[0]?.id==='fg'&&next.members[0]?.name==='樊高一格'&&next.members[1]?.id==='hyc'&&next.members[1]?.name==='黄宇辰','成员');
+  require(Array.isArray(next.members)&&next.members.length===2&&next.members[0]?.id==='fg'&&text(next.members[0]?.name)&&next.members[1]?.id==='hyc'&&text(next.members[1]?.name),'成员');
   const context=next.context;require(context?.currency==='CNY','仅支持人民币整数分');
   require(next.activeBudgetModel==='weekly_date_budget','现行预算模型');
   const weekly=next.weeklyDateBudget;weeklyDateBudgetModel(weekly);
@@ -129,7 +131,7 @@ export function validateSnapshot(next){
   const salaries=rows('observed_salary');require(next.queries.observed_salary.status==='bank-credits-not-payroll-components'&&text(next.queries.observed_salary.note),'工资观察口径');const salaryKeys=new Set();for(const row of salaries){require(['fg','hyc'].includes(row.member)&&calendarDate(row.date)&&(row.cents===null||(valid(row.cents)&&row.cents>=0)),'工资观察字段');const key=row.member+'|'+row.date;require(!salaryKeys.has(key),'工资观察重复');salaryKeys.add(key);}
   const utilities=rows('utilities_review');require(next.queries.utilities_review.status==='identified-payments-not-complete-monthly-bills','水电观察口径');const utilityKeys=new Set();for(const row of utilities){require(['fg','hyc'].includes(row.member)&&text(row.category)&&text(row.note)&&(row.count===null||(valid(row.count)&&row.count>=0))&&(row.cents===null||(valid(row.cents)&&row.cents>=0)),'水电金额或笔数');const key=row.member+'|'+row.category;require(!utilityKeys.has(key),'水电类别重复');utilityKeys.add(key);}
   const insights=rows('income_utilities_insights');require(next.queries.income_utilities_insights.status==='source-backed-with-explicit-gaps','收入水电结论口径');for(const row of insights)require(text(row.label)&&text(row.note)&&(row.cents===null||valid(row.cents)),'收入水电结论字段');
-  const observed=salaryObservationModel(salaries,wallet.reportedMonthlyContributions?.find(row=>row.member==='hyc')?.cents,wallet.personalMonthlyRentCashDueCents.hyc),meanInsight=insights.find(row=>row.label==='黄宇辰近三笔工资入账均值'),cashInsight=insights.find(row=>row.label.startsWith('扣自报月缴入')&&row.label.endsWith('观察均值'));require(meanInsight&&meanInsight.cents===observed.recentMeanCents&&cashInsight&&cashInsight.cents===observed.afterContributionRentCents,'工资观察均值或当前现金余量不一致');
+  const observed=salaryObservationModel(salaries,wallet.reportedMonthlyContributions?.find(row=>row.member==='hyc')?.cents,wallet.personalMonthlyRentCashDueCents.hyc),meanInsight=insights.find(row=>row.label===next.members[1].name+'近三笔工资入账均值'),cashInsight=insights.find(row=>row.label.startsWith('扣自报月缴入')&&row.label.endsWith('观察均值'));require(meanInsight&&meanInsight.cents===observed.recentMeanCents&&cashInsight&&cashInsight.cents===observed.afterContributionRentCents,'工资观察均值或当前现金余量不一致');
   return next;
 }
 export function monthlyModel(rows,member,start,end){
@@ -139,7 +141,7 @@ export function monthlyModel(rows,member,start,end){
   const known=selected.map(value).filter(valid),total=known.length?sum(known):null;
   return {selected,member,start,end,values:selected.map(value),total,mean:known.length?Math.round(total/known.length):null,median:median(known),knownMonths:known.length,missingMonths:selected.length-known.length};
 }
-export function monthlyTableModel(model){const all=model.member==='all';return {headers:all?['月份','樊高一格（元）','黄宇辰（元）','双方记录小计（元）']:['月份',memberName(model.member)+'（元）'],rows:model.selected.map((r,i)=>all?[r.month,r.fgCents,r.hycCents,model.values[i]]:[r.month,model.values[i]])};}
+export function monthlyTableModel(model){const all=model.member==='all';return {headers:all?['月份','本人（元）','家庭成员（元）','双方记录小计（元）']:['月份',memberName(model.member)+'（元）'],rows:model.selected.map((r,i)=>all?[r.month,r.fgCents,r.hycCents,model.values[i]]:[r.month,model.values[i]])};}
 export function monthlyCsv(model){const view=monthlyTableModel(model),raw=[view.headers,...view.rows.map(row=>row.map((value,i)=>i?cellAmount(value):value))];return '\uFEFF'+raw.map(row=>row.map(value=>'"'+String(value).replaceAll('"','""')+'"').join(',')).join('\r\n');}
 export function scenarioModel(baseline,budget){
   if(!valid(baseline)||!valid(budget)||budget<0)throw Error('预算金额无效');
@@ -147,7 +149,7 @@ export function scenarioModel(baseline,budget){
 }
 function trendChart(rows,member){
   const width=940,height=330,left=68,right=14,top=25,bottom=45;
-  const series=member==='all'?[{key:'fgCents',name:'樊高一格',color:'var(--fg)'},{key:'hycCents',name:'黄宇辰',color:'var(--hyc)'}]:[{key:member==='fg'?'fgCents':'hycCents',name:member==='fg'?'樊高一格':'黄宇辰',color:member==='fg'?'var(--fg)':'var(--hyc)'}];
+  const series=member==='all'?[{key:'fgCents',name:'本人',color:'var(--fg)'},{key:'hycCents',name:'家庭成员',color:'var(--hyc)'}]:[{key:member==='fg'?'fgCents':'hycCents',name:member==='fg'?'本人':'家庭成员',color:member==='fg'?'var(--fg)':'var(--hyc)'}];
   const nums=rows.flatMap(r=>series.map(s=>r[s.key])).filter(valid),min=Math.min(0,...nums),max=Math.max(100,...nums),plot=width-left-right,step=plot/Math.max(rows.length,1),bw=Math.min(29,step/(series.length+1));
   const y=v=>top+(max-v)/(max-min)*(height-top-bottom),zero=y(0);
   let svg=`<svg viewBox="0 0 ${width} ${height}" role="img" aria-label="双方已记录月度净消费，人民币元"><title>已记录月度净消费，人民币元；缺失不绘制为零</title>`;
@@ -173,12 +175,12 @@ function renderMonthly(){
   $('monthly-chart').innerHTML=trendChart(m.selected,member);
   const known=m.selected.map((r,i)=>({month:r.month,value:m.values[i]})).filter(r=>valid(r.value)).sort((a,b)=>b.value-a.value);
   $('monthly-conclusion').textContent=known.length>=2&&m.total>0?'结论：'+known.slice(0,2).map(r=>r.month.slice(5)+'月').join('与')+'是该范围记录最高的两个月，合占 '+(sum(known.slice(0,2).map(r=>r.value))/m.total*100).toFixed(1)+'%。优先为计划性大额支出预留。':known.length>=2?'结论：该范围净额不为正，退款会影响比较，暂不推导消费高峰占比。':known.length?'结论：仅一个可合计月份，暂不据此判断消费趋势。':'结论：该范围资料不足，不能按零消费处理。';
-  $('monthly-scope').textContent='金额为已记录净消费，退款按发生月；樊高一格资料最新10/28，黄宇辰最新11/3。'+(m.missingMonths?'所选范围有'+m.missingMonths+'个月资料不齐，未计入合计及均值。':'')+'双方代付、报销和重复抵销尚未完成，记录小计不等于最终家庭消费。';
+  $('monthly-scope').textContent='金额为已记录净消费，退款按发生月；本人资料最新10/28，家庭成员最新11/3。'+(m.missingMonths?'所选范围有'+m.missingMonths+'个月资料不齐，未计入合计及均值。':'')+'双方代付、报销和重复抵销尚未完成，记录小计不等于最终家庭消费。';
   const view=monthlyTableModel(m);$('monthly-table').innerHTML=table(view.headers,view.rows.map(row=>row.map((value,i)=>i?fmt(value):value)));
 }
 function renderCategories(){
   const member=$('category-member').value,rows=data.queries.categories.rows.filter(r=>r.member===member).slice().sort((a,b)=>b.valueCents-a.valueCents),total=sum(rows.map(r=>r.valueCents));
-  $('category-scope').textContent=member==='fg'?'樊高一格：2026年已记录原支付至10/28。退款尚未全部归到类别，不把本图当净支出占比。':'黄宇辰：本期支付扣对应退款后净额至11/3；微信消费保留待分类。分类为来源标签，不自动等同刚需。';
+  $('category-scope').textContent=member==='fg'?'本人：2026年已记录原支付至10/28。退款尚未全部归到类别，不把本图当净支出占比。':'家庭成员：本期支付扣对应退款后净额至11/3；微信消费保留待分类。分类为来源标签，不自动等同刚需。';
   $('category-chart').innerHTML=bars(rows.slice(0,7).map(r=>({label:r.category,cents:r.valueCents})),{height:340,color:member==='fg'?'var(--fg)':'var(--hyc)'});
   const pending=rows.filter(r=>/待分类/.test(r.category)).reduce((a,b)=>a+b.valueCents,0);
   $('category-conclusion').textContent=total<=0?'结论：该口径合计不为正，暂不计算消费类别占比。':member==='fg'?'结论：待分类占原支付 '+(pending/total*100).toFixed(1)+'%；先核清分类和报销，再对旅行、餐饮与购物设额度。':'结论：待分类占净消费 '+(pending/total*100).toFixed(1)+'%；先补微信类别，再判断哪些支出可以减少。';
@@ -200,24 +202,24 @@ function renderSharedWallet(){
     $('wallet-breakdown').innerHTML=table(['共同常规项目（提案）','数量','单价（元）','月试算（元）'],m.routineRows.map(r=>[r.label,r.count+r.unit,fmt(r.unitCents),fmt(r.cents)]));
     $('wallet-reserves').innerHTML=table(['共同专项预留（提案）','月预留（元）'],wallet.proposal.reserveRows.map(r=>[r.label,fmt(r.cents)]));
     const reported=m.contributionMode==='reported',approx=reported?'约 ':'',basis=reported?'用户自报通常月缴入；流水未核':'本人税后实收 × 50%，按分舍入';
-    $('wallet-contributions').innerHTML=metric(reported?'樊高一格自报月缴入':'樊高一格50%核验试算',valid(m.fgContributionCents)?approx+fmt(m.fgContributionCents)+' 元':'待核',basis)+metric(reported?'黄宇辰自报月缴入':'黄宇辰50%核验试算',valid(m.hycContributionCents)?approx+fmt(m.hycContributionCents)+' 元':'待核',basis)+metric(reported?'自报合计缴入情景 C':'双方50%核验合计 C',valid(m.contributionCents)?approx+fmt(m.contributionCents)+' 元／月':'待核',reported?'用户自报约数；非独立流水核验':'各自四舍五入至分后相加');
-    const unknown=[];if(!valid(m.fgContributionCents))unknown.push('樊高一格税后实收');if(!valid(m.hycContributionCents))unknown.push('黄宇辰税后实收');
+    $('wallet-contributions').innerHTML=metric(reported?'本人自报月缴入':'本人50%核验试算',valid(m.fgContributionCents)?approx+fmt(m.fgContributionCents)+' 元':'待核',basis)+metric(reported?'家庭成员自报月缴入':'家庭成员50%核验试算',valid(m.hycContributionCents)?approx+fmt(m.hycContributionCents)+' 元':'待核',basis)+metric(reported?'自报合计缴入情景 C':'双方50%核验合计 C',valid(m.contributionCents)?approx+fmt(m.contributionCents)+' 元／月':'待核',reported?'用户自报约数；非独立流水核验':'各自四舍五入至分后相加');
+    const unknown=[];if(!valid(m.fgContributionCents))unknown.push('本人税后实收');if(!valid(m.hycContributionCents))unknown.push('家庭成员税后实收');
     const prefix=reported?'按用户自报近似缴入测算，':'按50%核验输入情景，';
     $('wallet-result').textContent=unknown.length?'条件余量待核：请核实'+unknown.join('、')+'。未填项不按0处理，不由缴入反推净薪。':m.fixedObligationsCents===null?prefix+(m.beforeFixedObligationsCents>=0?'未扣F的条件空间'+approx+fmt(m.beforeFixedObligationsCents)+' 元／月。':'未扣F已出现共同安排缺口'+approx+fmt(-m.beforeFixedObligationsCents)+' 元／月。')+'F仍待核，尚不能给出扣F后的条件余量，更不是实际结余或储蓄。':m.conditionalRemainderCents>=0?prefix+'每月条件余量'+approx+fmt(m.conditionalRemainderCents)+' 元（C − 共同常规 − 专项预留 − F）。仍需按实际缴入与支出核验，不是已实现储蓄。':prefix+'每月共同安排缺口'+approx+fmt(-m.conditionalRemainderCents)+' 元。需复核共同支出和专项安排，不能将负数称为储蓄。';
     const facts=[['流水核验的月缴入',wallet.actualMonthlyContributionCents,'待流水核验'],['流水核验的共同支出',wallet.actualCommonSpendingCents,'共同用途尚未完整识别'],['流水核验的当前余额',wallet.currentBalanceCents,'待余额核验']];
     if(valid(wallet.reportedContributionTotalCents))facts.unshift(['用户自报通常月缴入',wallet.reportedContributionTotalCents,'约数；非独立核验']);
     $('wallet-actual').innerHTML=table(['小荷包信息','金额（元）','依据与状态'],facts.map(([label,cents,note])=>[label,valid(cents)?fmt(cents):'待核',note]));
-    $('wallet-scope').textContent=wallet.scope+'。用户自报与流水核验分列，实际信息不由历史消费、资产或输入情景反推。';
+    $('wallet-scope').textContent=publicText(wallet.scope)+'。用户自报与流水核验分列，实际信息不由历史消费、资产或输入情景反推。';
     const rent=wallet.personalMonthlyRentCents,personal=[];
-    if(rent){personal.push(['樊高一格月租合同／参考成本',fmt(rent.fg)+' 元','成本参考，与当前现金应付分列'],['黄宇辰月租合同／参考成本',fmt(rent.hyc)+' 元','参考成本保留；不能再按月重复扣已预付现金'],['双方月租参考成本合计',fmt(sum([rent.fg,rent.hyc]))+' 元','非当前现金应付合计，不自动扣入共同池']);}
-    const cashRent=wallet.personalMonthlyRentCashDueCents,prepay=wallet.rentPrepayment;personal.push(['樊高一格当前房租现金应付',fmt(cashRent.fg)+' 元','当前现金安排参考；个人住房不扣共同池'],['黄宇辰当前房租现金应付',fmt(cashRent.hyc)+' 元','用户确认樊高一格已预付；0不是缺失补值'],['当前房租现金应付合计',fmt(sum([cashRent.fg,cashRent.hyc]))+' 元','用于当前现金预算对照，不代表租赁成本消失']);
+    if(rent){personal.push(['本人月租合同／参考成本',fmt(rent.fg)+' 元','成本参考，与当前现金应付分列'],['家庭成员月租合同／参考成本',fmt(rent.hyc)+' 元','参考成本保留；不能再按月重复扣已预付现金'],['双方月租参考成本合计',fmt(sum([rent.fg,rent.hyc]))+' 元','非当前现金应付合计，不自动扣入共同池']);}
+    const cashRent=wallet.personalMonthlyRentCashDueCents,prepay=wallet.rentPrepayment;personal.push(['本人当前房租现金应付',fmt(cashRent.fg)+' 元','当前现金安排参考；个人住房不扣共同池'],['家庭成员当前房租现金应付',fmt(cashRent.hyc)+' 元','用户确认本人已预付；0不是缺失补值'],['当前房租现金应付合计',fmt(sum([cashRent.fg,cashRent.hyc]))+' 元','用于当前现金预算对照，不代表租赁成本消失']);
     for(const [member,cents] of Object.entries(wallet.reportedGrossSalaryCents||{}))personal.push([memberName(member)+'自报税前月薪',fmt(cents)+' 元','税前口径；不能作为实发或由缴入反推净薪']);
     $('personal-costs').innerHTML=personal.length?table(['个人成本与收入参考','用户自报金额','口径'],personal):'<p class="note">个人成本参考资料待补。</p>';
-    $('rent-prepayment-note').textContent='用户确认：樊高一格已于'+prepay.paymentMonth+'为黄宇辰预付房租，覆盖至'+prepay.coverageThroughMonth+'；覆盖起月'+(prepay.coverageStartMonth===null?'待核':prepay.coverageStartMonth)+'，预付总额'+(prepay.amountCents===null?'待核':fmt(prepay.amountCents)+'元')+'，'+(prepay.transactionMatched?'来源标记已匹配流水':'尚未匹配具体流水')+'。当前黄宇辰现金应付按0处理，月租参考成本仍保留。预付现金发生在5月，按期租赁成本仍可存在；不能因此称全年租金消失、增加收入；不认定黄宇辰欠款。';
+    $('rent-prepayment-note').textContent='用户确认：本人已于'+prepay.paymentMonth+'为家庭成员预付房租，覆盖至'+prepay.coverageThroughMonth+'；覆盖起月'+(prepay.coverageStartMonth===null?'待核':prepay.coverageStartMonth)+'，预付总额'+(prepay.amountCents===null?'待核':fmt(prepay.amountCents)+'元')+'，'+(prepay.transactionMatched?'来源标记已匹配流水':'尚未匹配具体流水')+'。当前家庭成员现金应付按0处理，月租参考成本仍保留。预付现金发生在5月，按期租赁成本仍可存在；不能因此称全年租金消失、增加收入；不认定家庭成员欠款。';
     const prior=wallet.priorAgreements;
-    $('personal-obligation-scope').textContent=prior?'按'+prior.sourceDate+'既有约定，个人住房、水电、家电、清洁及个人单独旅行属个人范围。房贷车贷由樊高一格个人承担；黄宇辰房租按最新用户确认已由樊高一格预付，不在当前共同池或个人现金预算重复扣除。代付不自动形成双方债务；其他例外需共同确认。':(wallet.obligationScope||'个人与共同义务范围待核')+'。个人贷款和已预付房租不在共同池重复扣除；未明确共同承担的项目不自动计入F。';
+    $('personal-obligation-scope').textContent=prior?'按'+prior.sourceDate+'既有约定，个人住房、水电、家电、清洁及个人单独旅行属个人范围。房贷车贷由本人个人承担；家庭成员房租按最新用户确认已由本人预付，不在当前共同池或个人现金预算重复扣除。代付不自动形成双方债务；其他例外需共同确认。':(publicText(wallet.obligationScope)||'个人与共同义务范围待核')+'。个人贷款和已预付房租不在共同池重复扣除；未明确共同承担的项目不自动计入F。';
     if(prior){
-      $('prior-agreements').innerHTML='<h3>'+esc(prior.sourceDate)+'已记录的共同约定</h3>'+table(['既有约定','沿用规则'],[['共同范围','共同活动、共同采购与双方共同旅行；个人单独旅行不属共同'],['个人承担','个人住房、水电、家电、清洁由个人承担'],['支出评审门槛','不超过'+fmt(prior.reviewThresholdCents)+'元默认可付；超过须评审'],['共同池缴入日','黄宇辰每月'+prior.hycContributionDay+'日；樊高一格每月'+prior.fgContributionDay+'日'],['周转金余额目标',fmt(prior.workingCapitalTargetCents)+'元：目标存量，不是已存余额或每月另扣支出'],['双方共同旅行全年上限',fmt(prior.annualTravelBudgetCapCents)+'元：支出上限，不等于必须花满']]);
+      $('prior-agreements').innerHTML='<h3>'+esc(prior.sourceDate)+'已记录的共同约定</h3>'+table(['既有约定','沿用规则'],[['共同范围','共同活动、共同采购与双方共同旅行；个人单独旅行不属共同'],['个人承担','个人住房、水电、家电、清洁由个人承担'],['支出评审门槛','不超过'+fmt(prior.reviewThresholdCents)+'元默认可付；超过须评审'],['共同池缴入日','家庭成员每月'+prior.hycContributionDay+'日；本人每月'+prior.fgContributionDay+'日'],['周转金余额目标',fmt(prior.workingCapitalTargetCents)+'元：目标存量，不是已存余额或每月另扣支出'],['双方共同旅行全年上限',fmt(prior.annualTravelBudgetCapCents)+'元：支出上限，不等于必须花满']]);
       const travel=wallet.proposal.reserveRows.find(r=>/旅行/.test(r.label)),fullCapMonthly=Math.round(prior.annualTravelBudgetCapCents/12);
       $('prior-travel-scope').textContent='若按全年旅行上限满额预留，月均需约'+fmt(fullCapMonthly)+'元；'+(travel?'当前每月旅行'+fmt(travel.cents)+'元仅为新增试算，未覆盖全年上限。':'当前专项未核全年旅行预留。')+'需另核已备款与行程；不自动把全年上限当必须支出或额外F。周转金目标与月专项预留分别核对；月机动金额不改变既有支出评审门槛。';
     }else{$('prior-agreements').innerHTML='<p class="note">既有共同约定来源待补，新增试算不替代原已决规则。</p>';$('prior-travel-scope').textContent='旅行专项仅为试算；年度上限、已备款和行程仍需核对。';}
@@ -233,14 +235,14 @@ function renderSharedWallet(){
 }
 function renderSupporting(){
   const rows=data.queries.management.rows;$('management').innerHTML=table(['项目','已记录信息','处理'],rows.map(r=>[r.label,r.value,r.note]));
-  $('sources').innerHTML='<p>此前全部已有资料归属樊高一格；新增三份支付及银行资料归属黄宇辰，依据2026年11月4日用户明确确认。</p>'+table(['来源','数据截止','覆盖说明'],data.sources.map(r=>[r.label,r.asOf,r.coverage]))+'<p class="note">金额以整数分计算。消费、退款、还款、资金转移及投资分别处理；未把中行付款重复加入支付渠道消费。来源缺失不填零，不跨币种或不同时点拼成当前总资产。每周约会上限已确认，轮换组合与历史情景仅作参考。</p>';
+  $('sources').innerHTML='<p>此前全部已有资料归属本人；新增三份支付及银行资料归属家庭成员，依据2026年11月4日用户明确确认。</p>'+table(['来源','数据截止','覆盖说明'],data.sources.map(r=>[r.label,r.asOf,r.coverage]))+'<p class="note">金额以整数分计算。消费、退款、还款、资金转移及投资分别处理；未把中行付款重复加入支付渠道消费。来源缺失不填零，不跨币种或不同时点拼成当前总资产。每周约会上限已确认，轮换组合与历史情景仅作参考。</p>';
 }
 function renderIncomeUtilities(){
   const salary=data.queries.observed_salary,wallet=data.sharedWallet,observed=salaryObservationModel(salary.rows,wallet.reportedMonthlyContributions.find(row=>row.member==='hyc').cents,wallet.personalMonthlyRentCashDueCents.hyc);
   $('salary-metrics').innerHTML=metric('近三笔工资入账均值',fmt(observed.recentMeanCents)+' 元','观察值；工资条组成和所属期缺失')+metric('自报月缴入及当前房租应付',fmt(sum([wallet.reportedMonthlyContributions.find(row=>row.member==='hyc').cents,wallet.personalMonthlyRentCashDueCents.hyc]))+' 元','缴入约数；本期已预付租金不再扣')+metric('扣当前现金两项后观察均值',fmt(observed.afterContributionRentCents)+' 元','仍需个人水电、生活与其他义务');
-  $('salary-table').innerHTML=table(['入账日（非工资所属期）','成员','已观察工资入账（元）'],salary.rows.map(row=>[row.date,memberName(row.member),fmt(row.cents)]));$('salary-scope').textContent=salary.note+'。7月起记录的是入账日期，不代表工资所属月份；这些银行入账不能据此确认标准净薪，不自动填入50%收入核验栏，也不作未来稳定收入预测。';
+  $('salary-table').innerHTML=table(['入账日（非工资所属期）','成员','已观察工资入账（元）'],salary.rows.map(row=>[row.date,memberName(row.member),fmt(row.cents)]));$('salary-scope').textContent=publicText(salary.note)+'。7月起记录的是入账日期，不代表工资所属月份；这些银行入账不能据此确认标准净薪，不自动填入50%收入核验栏，也不作未来稳定收入预测。';
   const utilities=data.queries.utilities_review.rows,categories=[...new Set(utilities.map(row=>row.category))];
-  $('utilities-table').innerHTML=table(['类别','樊高一格已识别付款（元）','笔数','黄宇辰已识别付款（元）','笔数','账期与覆盖说明'],categories.map(category=>{const fg=utilities.find(row=>row.member==='fg'&&row.category===category),hyc=utilities.find(row=>row.member==='hyc'&&row.category===category);return [category,fg?.cents===null||!fg?'未识别':fmt(fg.cents),valid(fg?.count)?fg.count:'未知',hyc?.cents===null||!hyc?'未识别':fmt(hyc.cents),valid(hyc?.count)?hyc.count:'未知',[fg?'樊高一格：'+fg.note:'樊高一格资料缺失',hyc?'黄宇辰：'+hyc.note:'黄宇辰资料缺失'].join('；')];}));
+  $('utilities-table').innerHTML=table(['类别','本人已识别付款（元）','笔数','家庭成员已识别付款（元）','笔数','账期与覆盖说明'],categories.map(category=>{const fg=utilities.find(row=>row.member==='fg'&&row.category===category),hyc=utilities.find(row=>row.member==='hyc'&&row.category===category);return [category,fg?.cents===null||!fg?'未识别':fmt(fg.cents),valid(fg?.count)?fg.count:'未知',hyc?.cents===null||!hyc?'未识别':fmt(hyc.cents),valid(hyc?.count)?hyc.count:'未知',[fg?'本人：'+fg.note:'本人资料缺失',hyc?'家庭成员：'+hyc.note:'家庭成员资料缺失'].join('；')];}));
   $('income-utilities-insights').innerHTML=table(['观察与解释','金额（元）','限制'],data.queries.income_utilities_insights.rows.map(row=>[row.label,fmt(row.cents),row.note]));
 }
 export async function load(){
@@ -252,7 +254,7 @@ export async function load(){
     const request=(async()=>{const response=await fetch(new URL('../../data/household-budget.json',import.meta.url),{cache:'no-cache',credentials:'omit',redirect:'error',signal:controller.signal});if(!response.ok)throw Error('HTTP '+response.status);return response.json();})();
     const next=validateSnapshot(await Promise.race([request,timeout]));if(sequence!==loadSequence)return;data=next;monthly=data.queries.monthly.rows;
     const options=monthly.map(r=>'<option value="'+esc(r.month)+'">'+esc(r.month)+'</option>').join('');$('start').innerHTML=options;$('end').innerHTML=options;$('start').value=data.context.comparisonStart;$('end').value=data.context.comparisonEnd;
-    $('data-date').textContent='樊高一格记录截至2026/10/28；黄宇辰截至2026/11/3 · 整理 '+new Intl.DateTimeFormat('zh-CN',{timeZone:'Asia/Shanghai',dateStyle:'short',timeStyle:'short'}).format(new Date(data.generatedAt));
+    $('data-date').textContent='本人记录截至2026/10/28；家庭成员截至2026/11/3 · 整理 '+new Intl.DateTimeFormat('zh-CN',{timeZone:'Asia/Shanghai',dateStyle:'short',timeStyle:'short'}).format(new Date(data.generatedAt));
     $('baseline').textContent=fmt(data.context.baselineMonthlyCents);
     $('budget-table').innerHTML=table(['消费方案（提案）','月上限（元）','较基线少支出／月（元）','持续12个月差额（元）'],data.queries.budgets.rows.map(r=>[r.label,fmt(r.budgetCents),fmt(r.differenceCents),fmt(r.differenceCents*12)]));
     $('common-days').value=data.sharedWallet.proposal.commonDays;$('reunions').value=data.sharedWallet.proposal.reunions;$('fg-income').value='';$('hyc-income').value='';$('shared-fixed').value=data.sharedWallet.sharedFixedObligationsCents===null?'':cellAmount(data.sharedWallet.sharedFixedObligationsCents);const hasReported=Array.isArray(data.sharedWallet.reportedMonthlyContributions);$('contribution-mode').innerHTML='<option value="reported"'+(hasReported?'':' disabled')+'>用户自报通常缴入（约数）</option><option value="income">按税后实收50%核验</option>';$('contribution-mode').value=hasReported?'reported':'income';

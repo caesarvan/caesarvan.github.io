@@ -3,15 +3,15 @@
 <head>
   <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="color-scheme" content="light dark">
-  <title>共同预算与历史消费 · 樊高一格与黄宇辰</title>
+  <title>家庭共同预算 · Life OS</title>
   <link rel="stylesheet" href="style.css"><link rel="stylesheet" href="../../embed.css">
-  <script src="../../embed.js" defer></script><script type="module" src="app.js"></script>
+  <script src="../../embed.js" defer></script><script type="module" src="app.js?v=20261209-labels"></script>
 </head>
 <body>
   <a class="skip" href="#main">跳到分析</a>
   <header data-life-hub-global><a href="../../#/home">Life OS</a><span>共同预算与历史消费</span><a href="../../#/finance">按成员看财务 ↗</a></header>
   <main id="main">
-    <div class="title-row"><div><h1>每周约会预算1,000元</h1><p>樊高一格 · 黄宇辰 · 小荷包</p></div><button id="reload" type="button">重读快照</button></div>
+    <div class="title-row"><div><h1>每周约会预算1,000元</h1><p>本人 · 家庭成员 · 小荷包</p></div><button id="reload" type="button">重读快照</button></div>
     <p id="data-date" class="muted"></p>
     <div id="status" role="status" aria-live="polite">正在读取已发布数据…</div>
     <div id="analysis" hidden>
@@ -26,7 +26,7 @@
         <div id="weekly-rotations" class="weekly-rotations"></div>
         <p id="weekly-conclusion" class="conclusion" aria-live="polite"></p>
         <p class="note">旅行及其他共同支出按已确定计划另行安排；实际花费、余额与储蓄仍待流水核对。</p>
-        <details><summary>沿用的约定与个人住房安排</summary><p>既有100元支出评审、15日/30日缴入及5,000元周转金余额目标继续保留。房贷、车贷和樊高一格个人房租另留足；黄宇辰至2027年5月房租已由樊高一格预付，当前不重复扣租金。</p><p id="weekly-annual-scope" class="note"></p></details>
+        <details><summary>沿用的约定与个人住房安排</summary><p>既有100元支出评审、15日/30日缴入及5,000元周转金余额目标继续保留。房贷、车贷和本人个人房租另留足；家庭成员至2027年5月房租已由本人预付，当前不重复扣租金。</p><p id="weekly-annual-scope" class="note"></p></details>
       </section>
       <details id="superseded-wallet" class="superseded-wallet"><summary>已替代的7,300元／12,300元旧提案与计算参考</summary>
       <p class="note">本折叠区保留历史讨论过程。现行规则见上方每周1,000元约会总上限，以下旧常规与专项均不自动叠加。</p>
@@ -43,7 +43,7 @@
         <h3>选择缴入口径，核对尚未覆盖的共同义务</h3>
         <label class="contribution-mode">缴入测算依据<select id="contribution-mode"><option value="reported">用户自报通常缴入（约数）</option><option value="income">按税后实收50%核验</option></select></label>
         <p class="note">默认按用户自报双方通常各月缴10,000元、合计约20,000元测算，无需强填未知收入。自报不是独立流水核验；不能把月缴10,000元反推成税后月薪20,000元。</p>
-        <div id="income-verification" hidden><div class="cash-inputs wallet-inputs"><label>樊高一格税后月实收（元）<input id="fg-income" type="number" min="0" step="0.01" placeholder="待核；0需明确填写" inputmode="decimal"></label><label>黄宇辰税后月实收（元）<input id="hyc-income" type="number" min="0" step="0.01" placeholder="待工资条实发核对" inputmode="decimal"></label></div><p class="note">核验模式按每人税后实收50%分别四舍五入到分，再相加；不自动用税前工资或通常缴入填净收入。</p></div>
+        <div id="income-verification" hidden><div class="cash-inputs wallet-inputs"><label>本人税后月实收（元）<input id="fg-income" type="number" min="0" step="0.01" placeholder="待核；0需明确填写" inputmode="decimal"></label><label>家庭成员税后月实收（元）<input id="hyc-income" type="number" min="0" step="0.01" placeholder="待工资条实发核对" inputmode="decimal"></label></div><p class="note">核验模式按每人税后实收50%分别四舍五入到分，再相加；不自动用税前工资或通常缴入填净收入。</p></div>
         <div class="cash-inputs wallet-inputs"><label>未被常规／专项覆盖的共同固定义务 F（元／月）<input id="shared-fixed" type="number" min="0" step="0.01" placeholder="未知留空；确认为0再填写" inputmode="decimal"></label></div>
         <p class="note">空白是未知，明确输入0才按0计算；输入只用于本页情景，不保存或上传。收入波动和未核金额不外推。</p>
         <p class="note">双方缴入属于家庭内部资金转移，不新增家庭收入、消费或储蓄；个人支付后报销到共同池时，按最终共同用途核对一次。</p>
@@ -73,16 +73,16 @@
       <details id="history-reference" class="history-reference"><summary>历史全量消费参考：含个人与共同用途，不能当共同池基线</summary>
       <p class="note">以下保留双方原记录的月度与分类分析，尚未完成小荷包交易识别和家庭抵销。历史28,899.20元月均不能作为共同预算基线，历史差额也不能当小荷包储蓄。</p>
       <section aria-labelledby="monthly-title">
-        <div class="section-head"><h2 id="monthly-title">历史全量记录的月度高峰</h2><div class="controls"><label>成员<select id="member"><option value="all">全选（双方记录小计）</option><option value="fg">樊高一格</option><option value="hyc">黄宇辰</option></select></label><label>开始月<select id="start"></select></label><label>结束月<select id="end"></select></label></div></div>
+        <div class="section-head"><h2 id="monthly-title">历史全量记录的月度高峰</h2><div class="controls"><label>成员<select id="member"><option value="all">全选（双方记录小计）</option><option value="fg">本人</option><option value="hyc">家庭成员</option></select></label><label>开始月<select id="start"></select></label><label>结束月<select id="end"></select></label></div></div>
         <div id="consumption-metrics" class="metrics"></div>
-        <div id="monthly-legend" class="legend"><span><i class="fg"></i>樊高一格</span><span><i class="hyc"></i>黄宇辰</span></div>
+        <div id="monthly-legend" class="legend"><span><i class="fg"></i>本人</span><span><i class="hyc"></i>家庭成员</span></div>
         <div id="monthly-chart" class="chart"></div>
         <p id="monthly-conclusion" class="conclusion" aria-live="polite"></p>
         <p id="monthly-scope" class="note"></p>
         <details><summary>查看本图逐月金额与导出</summary><button type="button" id="export-monthly" disabled>导出当前成员与月份 CSV</button><div id="monthly-table" class="table-wrap"></div></details>
       </section>
       <section aria-labelledby="category-title">
-        <div class="section-head"><h2 id="category-title">历史来源类别参考</h2><label>成员<select id="category-member"><option value="fg">樊高一格 · 原支付</option><option value="hyc">黄宇辰 · 对应退款后净额</option></select></label></div>
+        <div class="section-head"><h2 id="category-title">历史来源类别参考</h2><label>成员<select id="category-member"><option value="fg">本人 · 原支付</option><option value="hyc">家庭成员 · 对应退款后净额</option></select></label></div>
         <p id="category-scope" class="note"></p><div id="category-chart" class="chart"></div>
         <p id="category-conclusion" class="conclusion"></p>
         <details><summary>查看完整分类金额</summary><div id="category-table" class="table-wrap"></div></details>
@@ -104,7 +104,7 @@
       </section>
       </details></details>
       <details class="management"><summary>后续财务管理：大额资金流、收入、资产、债务与投资</summary><div id="management"></div><p class="conclusion">这些项目会影响真正可储蓄的资金，应在消费预算后单独核对，不能与消费机械相加。</p></details>
-      <details><summary>数据来源、归属与计算口径</summary><div id="sources"></div><p class="conclusion">樊高一格与黄宇辰已显性区分；资料覆盖与家庭内部抵销仍影响最终合计。</p></details>
+      <details><summary>数据来源、归属与计算口径</summary><div id="sources"></div><p class="conclusion">页面按成员展示资料；资料覆盖与家庭内部抵销仍影响最终合计。</p></details>
     </div>
   </main>
 </body></html>

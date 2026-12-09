@@ -84,22 +84,22 @@ function pnlChart(accounts) {
 
 
 function renderHousehold(data,card) {
-  if(data.schemaVersion!=='household-budget/1.0'||data.members?.map(x=>x.name).join('|')!=='樊高一格|黄宇辰')throw Error('共同预算资料结构不完整。');
+  if(data.schemaVersion!=='household-budget/1.0'||data.members?.map(x=>x.id).join('|')!=='fg|hyc')throw Error('共同预算资料结构不完整。');
   const p=data.weeklyDateBudget;
   if(data.activeBudgetModel!=='weekly_date_budget'||!p||p.weeklyCapCents!==100000||p.monthlyDepositPlanCents!==2000000||p.fourDatesCents!==p.weeklyCapCents*4||p.fiveDatesCents!==p.weeklyCapCents*5)throw Error('每周约会预算资料不完整。');
   const rows=query(data,'monthly').map(r=>({month:r.month,fg:Number.isSafeInteger(r.fgCents)?r.fgCents/100:null,hyc:Number.isSafeInteger(r.hycCents)?r.hycCents/100:null}));
   card.querySelector('.ov-body').innerHTML=`<p class="ov-date">用户确认计划 2026-11-04 · 共同月缴计划与实际流水分列</p>
     <div class="ov-metrics">${metric('每月合计缴入计划',fmt(p.monthlyDepositPlanCents/100),'CNY','计划金额；实际缴入待账单核对')}${metric('每周约会总上限',fmt(p.weeklyCapCents/100),'CNY','两人合计，餐饮、活动、交通和购物轮换')}${metric('每月约会额度',`${fmt(p.fourDatesCents/100)} / ${fmt(p.fiveDatesCents/100)}`,'CNY','分别对应4个 / 5个约会周末')}</div>
     <p class="ov-note"><strong>每周约会合计最多1,000元，没用完的钱留在小荷包。</strong>正餐、活动、下午茶和购物按周轮换，购物预留包含在周上限内。旅行及其他共同用途按已定计划另计；历史结余不自动增加下个月约会额度。每周查看共同花费和余额积累，月底核对实际结余。</p>
-    <div class="ov-chart-heading"><h3>双方已记录消费 · 历史参考 · CNY</h3><span class="ov-legend"><i style="--mark:#278774"></i>樊高一格 <i style="--mark:#426fd0"></i>黄宇辰</span></div>
-    <div class="ov-chart-area">${lineChart(rows,'month',[{key:'fg',label:'樊高一格',color:'#278774'},{key:'hyc',label:'黄宇辰',color:'#426fd0'}],'双方已记录消费历史，包含个人用途，非小荷包消费基线',{unit:'CNY'})}<div class="ov-tooltip" role="tooltip" hidden></div></div>
-    <p class="ov-note">樊高一格记录截至10/28，黄宇辰截至11/3；家庭内部抵销及共同池流水仍待核。约会预算是上限，月缴是计划，均不代表已实现储蓄。房贷车贷与樊高一格当前月租5,450由樊高一格个人承担；黄宇辰房租已预付至2027年5月，覆盖期内当前待付款为0。</p>
-    ${table(['月份','樊高一格 CNY','黄宇辰 CNY'],rows.map(r=>[r.month,fmt(r.fg),fmt(r.hyc)]))}
-    ${sourceDetails('household-budget',data,'此前已有财务资料归属樊高一格，本次支付及银行三份归属黄宇辰。本轮用户确认每月共同缴入计划20000元、每周两人约会总上限1000元，项目轮换；4/5个约会周末分别4000/5000元，按52个约会周末换算全年52000元和月均4333.33元，月均仅供换算。旧7300及12300为已替代估算，不自动叠加旧专项。既有超过100元评审、15/30日缴入、5000元周转目标存量及旅行全年上限100000元保留。实际缴入、消费和储蓄未核，不以计划差额替代实际结余。')}`;
+    <div class="ov-chart-heading"><h3>双方已记录消费 · 历史参考 · CNY</h3><span class="ov-legend"><i style="--mark:#278774"></i>本人 <i style="--mark:#426fd0"></i>家庭成员</span></div>
+    <div class="ov-chart-area">${lineChart(rows,'month',[{key:'fg',label:'本人',color:'#278774'},{key:'hyc',label:'家庭成员',color:'#426fd0'}],'双方已记录消费历史，包含个人用途，非小荷包消费基线',{unit:'CNY'})}<div class="ov-tooltip" role="tooltip" hidden></div></div>
+    <p class="ov-note">本人记录截至10/28，家庭成员截至11/3；家庭内部抵销及共同池流水仍待核。约会预算是上限，月缴是计划，均不代表已实现储蓄。房贷车贷与本人当前月租5,450由本人个人承担；家庭成员房租已预付至2027年5月，覆盖期内当前待付款为0。</p>
+    ${table(['月份','本人 CNY','家庭成员 CNY'],rows.map(r=>[r.month,fmt(r.fg),fmt(r.hyc)]))}
+    ${sourceDetails('household-budget',data,'此前已有财务资料归属本人，本次支付及银行三份归属家庭成员。本轮用户确认每月共同缴入计划20000元、每周两人约会总上限1000元，项目轮换；4/5个约会周末分别4000/5000元，按52个约会周末换算全年52000元和月均4333.33元，月均仅供换算。旧7300及12300为已替代估算，不自动叠加旧专项。既有超过100元评审、15/30日缴入、5000元周转目标存量及旅行全年上限100000元保留。实际缴入、消费和储蓄未核，不以计划差额替代实际结余。')}`;
 }
 
 const FINANCE_MEMBERS_KEY = 'lifeos-finance-members';
-const FINANCE_MEMBERS = [{id:'fg',name:'樊高一格',key:'fgCents',color:'#278774'},{id:'hyc',name:'黄宇辰',key:'hycCents',color:'#426fd0'}];
+const FINANCE_MEMBERS = [{id:'fg',name:'本人',key:'fgCents',color:'#278774'},{id:'hyc',name:'家庭成员',key:'hycCents',color:'#426fd0'}];
 function storedFinanceMembers() {
   try {
     const value=JSON.parse(localStorage.getItem(FINANCE_MEMBERS_KEY));
@@ -196,7 +196,7 @@ export function fileSummary(id,data) {
 export function mountOverview(container, {modules=[]}={}) {
   if (!(container instanceof Element)) throw Error('首页摘要需要有效容器。');
   let destroyed=false; const controllers=new Set(), cards=new Map();
-  const definitions=[{id:'household-budget',label:'家庭共同预算',icon:'⌂',wide:true,subtitle:'樊高一格与黄宇辰 · 共同筹资、消费与留存'},{id:'finance',label:'家庭财务',icon:'◫',wide:true,subtitle:'按姓名或全选，查看已记录消费'},{id:'investment',label:'樊高一格投资',icon:'↗',subtitle:'账户权益与盈亏的同屏视图'},{id:'webank',label:'樊高一格微众资产',icon:'▤',subtitle:'资产构成与独立报告口径'},{id:'travel',label:'旅行手记',icon:'✈',subtitle:'下一程与过去的足迹'},{id:'files',label:'资料与收藏',icon:'▱',subtitle:'知识、附件与收藏的统一入口'}];
+  const definitions=[{id:'household-budget',label:'家庭共同预算',icon:'⌂',wide:true,subtitle:'共同筹资、消费与留存'},{id:'finance',label:'家庭财务',icon:'◫',wide:true,subtitle:'按成员查看已记录消费'},{id:'investment',label:'个人投资',icon:'↗',subtitle:'账户权益与盈亏的同屏视图'},{id:'webank',label:'微众资产',icon:'▤',subtitle:'资产构成与独立报告口径'},{id:'travel',label:'旅行手记',icon:'✈',subtitle:'下一程与过去的足迹'},{id:'files',label:'资料与收藏',icon:'▱',subtitle:'知识、附件与收藏的统一入口'}];
   const enabled=id=>modules.length===0 || modules.some(m=>m.id===id && m.enabled!==false);
   const active=definitions.filter(d=>d.id==='files'?['icloud','onedrive','outlook','mail','youtube'].some(enabled):enabled(d.id));
   container.classList.add('ov-overview'); container.innerHTML=`<div class="ov-overview-status"><span>各领域摘要 · 数据截止见各卡片</span><span class="ov-snapshot-label"><i></i> 已发布快照</span></div><div class="ov-overview-grid">${active.map(d=>`<article class="ov-card${d.wide?' ov-wide':''} ov-${d.id}" data-ov-card="${d.id}" aria-label="${esc(d.label)}首页摘要"><div class="ov-card-top"><div class="ov-card-title"><span class="ov-icon" aria-hidden="true">${d.icon}</span><div><h2>${esc(d.label)}</h2><p>${esc(d.subtitle)}</p></div></div>${d.id!=='files'?`<a class="ov-enter" href="#/${d.id}" aria-label="进入${esc(d.label)}">查看详情 <span aria-hidden="true">↗</span></a>`:''}</div><div class="ov-body"><div class="ov-loading" role="status"><span></span>正在读取已发布数据…</div></div>${['finance','webank','investment'].includes(d.id)?related(['finance','webank','investment'].filter(id=>id!==d.id),modules):''}</article>`).join('')}</div><p class="ov-global-note">每个领域保留自己的来源与数据截止。不同币种、平台单位及统计日期的资产分别展示。</p>`;
