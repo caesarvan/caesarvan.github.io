@@ -9,9 +9,9 @@
       "file": "./finance.json",
       "status": "ready",
       "generatedAt": "2026-12-09T10:54:11+08:00",
-      "records": 15190,
-      "bytes": 6613548,
-      "sha256": "a8f7076297a20e0ab745afdc581964c62a2d3fc0d70754cc4984566b9ae0d40c"
+      "records": 15188,
+      "bytes": 6613916,
+      "sha256": "6c55bc4389a024c0c9d1d515536a7686eec7c69fc326c5a9794282349dc9b0c3"
     },
     {
       "id": "finance-unified",
@@ -21,7 +21,7 @@
       "generatedAt": "2026-12-09T10:54:11+08:00",
       "records": 36268,
       "bytes": 4445,
-      "sha256": "bcb7bc42d28ffcd22ac961265749b65e4503a03e77cd7b8cd0ed258c45ab9873"
+      "sha256": "578eded7d65239d64d14186fefb0e4d832056d5c2a43983a3f1af98c3e1e3bc4"
     },
     {
       "id": "webank",
