@@ -9,9 +9,9 @@
       "file": "./finance.json",
       "status": "ready",
       "generatedAt": "2026-12-09T10:54:11+08:00",
-      "records": 15249,
-      "bytes": 6641102,
-      "sha256": "8348557d963eee4ad7d11a11988b9e91bd8e2587b3dd066a3fab41f52313b6db"
+      "records": 15190,
+      "bytes": 6613325,
+      "sha256": "96e3a05f93dfd6cbdbbb5558cc13a783a67d7ed2397231d82ac6bb86464aa4cf"
     },
     {
       "id": "finance-unified",
