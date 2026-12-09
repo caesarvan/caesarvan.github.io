@@ -48,10 +48,10 @@
       "type": "snapshot",
       "file": "./travel.json",
       "status": "ready",
-      "generatedAt": "2026-11-04T00:41:34+08:00",
+      "generatedAt": "2026-12-09T12:34:26+08:00",
       "records": 136,
-      "bytes": 105806,
-      "sha256": "efb6db39ab11e4292010d00f37ef728012a5bccbb324c46b00ab1f0b3d31fde8"
+      "bytes": 109348,
+      "sha256": "780f32459ec19f18a7b1113d24e3046b2b989271f8187a5222296c856ef9d316"
     },
     {
       "id": "icloud",
