@@ -1,7 +1,7 @@
 {
   "version": 1,
   "publicationMode": "authorized-public-snapshots",
-  "preparedAt": "2026-12-10T11:16:26+08:00",
+  "preparedAt": "2026-12-10T23:23:43+08:00",
   "datasets": [
     {
       "id": "finance",
@@ -135,11 +135,11 @@
       "file": "./knowledge.json",
       "status": "ready",
       "coverage": "partial",
-      "generatedAt": "2026-12-09T12:33:40+08:00",
+      "generatedAt": "2026-12-10T23:23:16.968642+08:00",
       "sourceAsOf": "2026-12-07T09:40:54+08:00",
-      "records": 9,
-      "bytes": 8211,
-      "sha256": "fab6cdde9a7ec5343dcaf6de6fa21483a450474bf8659803999bcace35e87177"
+      "records": 10,
+      "bytes": 9125,
+      "sha256": "9cd3696705e55a0d06cd177be13e20a02013173f738b9d94e3482692060ab930"
     },
     {
       "id": "system",
@@ -147,11 +147,11 @@
       "file": "./system.json",
       "status": "ready",
       "coverage": "partial",
-      "generatedAt": "2026-12-10T11:15:50.016607+08:00",
-      "sourceAsOf": "2026-12-10T11:11:17.249981+08:00",
+      "generatedAt": "2026-12-10T23:23:16.968642+08:00",
+      "sourceAsOf": "2026-12-10T23:15:48.362061+08:00",
       "records": 24,
-      "bytes": 16682,
-      "sha256": "7b77913cb59e5dff601c692ce55f0863caf47fcaca254844413ce933f36dfdf8"
+      "bytes": 16661,
+      "sha256": "738a336bef730a535371c705b5fa47b18d287aa1fba1e2a46438e55aa3d87d10"
     },
     {
       "id": "household-budget",
