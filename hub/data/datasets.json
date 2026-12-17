@@ -1,7 +1,7 @@
 {
   "version": 1,
   "publicationMode": "authorized-public-snapshots",
-  "preparedAt": "2026-12-10T23:23:43+08:00",
+  "preparedAt": "2026-12-17T23:20:45+08:00",
   "datasets": [
     {
       "id": "finance",
@@ -123,11 +123,11 @@
       "file": "./health.json",
       "status": "ready",
       "coverage": "partial",
-      "generatedAt": "2026-12-10T11:15:50.016607+08:00",
-      "sourceAsOf": "2026-12-10T09:29:00+08:00",
-      "records": 7,
-      "bytes": 5911,
-      "sha256": "a6ec06255bcd70b2a884f35ea8e2937f95eddd3df9c4f0aaacbf62980119f3e9"
+      "generatedAt": "2026-12-17T23:19:41.904074+08:00",
+      "sourceAsOf": "2026-12-17T09:25:00+08:00",
+      "records": 8,
+      "bytes": 6234,
+      "sha256": "e04dbaac559dbb83f9ab97f5c8c1efb66ba7f95160f8ac2bc78cd3324692cd76"
     },
     {
       "id": "knowledge",
@@ -135,11 +135,11 @@
       "file": "./knowledge.json",
       "status": "ready",
       "coverage": "partial",
-      "generatedAt": "2026-12-10T23:23:16.968642+08:00",
+      "generatedAt": "2026-12-17T23:19:41.904074+08:00",
       "sourceAsOf": "2026-12-07T09:40:54+08:00",
-      "records": 10,
-      "bytes": 9125,
-      "sha256": "9cd3696705e55a0d06cd177be13e20a02013173f738b9d94e3482692060ab930"
+      "records": 11,
+      "bytes": 10173,
+      "sha256": "43bc0a401011b02dde247e5457e7adae71dd78260b8ae36281b69e8c032b6e89"
     },
     {
       "id": "system",
@@ -147,11 +147,11 @@
       "file": "./system.json",
       "status": "ready",
       "coverage": "partial",
-      "generatedAt": "2026-12-10T23:23:16.968642+08:00",
-      "sourceAsOf": "2026-12-10T23:15:48.362061+08:00",
-      "records": 24,
-      "bytes": 16661,
-      "sha256": "738a336bef730a535371c705b5fa47b18d287aa1fba1e2a46438e55aa3d87d10"
+      "generatedAt": "2026-12-17T23:19:41.904074+08:00",
+      "sourceAsOf": "2026-12-17T23:15:33.226625+08:00",
+      "records": 25,
+      "bytes": 17088,
+      "sha256": "46f5b6eeeca32a2810e5bb821ed4825cf89150dd38175372a40ece99cd24b6dc"
     },
     {
       "id": "household-budget",
