@@ -92,8 +92,11 @@
       ? '权益待核（源端计算质量 degraded）。' : '源端报告。';
     const warning = review.calculation_quality === 'degraded'
       ? '源端数值不可用来判断资金转出或全部损失。' : '';
+    const accountClockBasis = review.account_observation_basis === 'batch_completion_upper_bound_not_exact_account_response'
+      ? '本批采集完成时刻，确切响应时刻未知'
+      : '原件持久化记录，确切响应时刻未知';
     return 'Vergex 合计权益：' + shown + '。' + status + warning
-      + ' 账户摘要观察上界：' + review.account_observation_upper_bound + '（原件持久化记录，确切响应时刻未知）。'
+      + ' 账户摘要观察上界：' + review.account_observation_upper_bound + '（' + accountClockBasis + '）。'
       + ' 仓位采集结束：' + review.position_collection_completed_at + '。';
   }
   function badge(value, tone = '') { return node('span','badge' + (tone ? ' '+tone : ''),value); }
@@ -223,8 +226,12 @@
     fact(grid,'来源覆盖',d.source_coverage || d.coverage);
     if (record.source_system === 'vergex') {
       if (record.source?.observed_at) {
-        const label = record.source.observation_basis === 'original_record_persistence_upper_bound'
-          ? '账户摘要观察上界' : '源文件采集记录';
+        const basis = record.source.observation_basis;
+        const summaryUpperBound = basis === 'original_record_persistence_upper_bound'
+          || basis === 'batch_completion_upper_bound_not_exact_account_response';
+        const label = summaryUpperBound ? '摘要观察上界'
+          : basis === 'source_position_page_response_observation' ? '仓位页源时间'
+          : '源文件采集记录';
         fact(grid,label,record.source.observed_at);
       }
       const revision = d.source_revision;
