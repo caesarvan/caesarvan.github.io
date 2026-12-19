@@ -1,1 +1,204 @@
-{"version":1,"publicationMode":"authorized-public-snapshots","preparedAt":"2026-12-17T23:20:45+08:00","datasets":[{"id":"finance","type":"snapshot","file":"./finance.json","status":"ready","generatedAt":"2026-12-09T10:54:11+08:00","records":15221,"bytes":6628970,"sha256":"7098f8e4bb78b669b814004e019955e57c88229fcba95940cb1a07c5b16b727c"},{"id":"finance-unified","type":"ledger","file":"./finance-unified.json","status":"ready","generatedAt":"2026-12-09T10:54:11+08:00","records":37255,"bytes":6264,"sha256":"110a9b4560187e9bd656d4c7cfe8c7a0c06427e22f1b45076f77e5aaad01a459"},{"id":"webank","type":"snapshot","file":"./webank.json","status":"ready","generatedAt":"2026-10-31T03:21:37+08:00","records":1331,"bytes":577202,"sha256":"fabb1c8c28916ada8277f260b9a9848b2cd4ba7047cbc49685f7402d9dd9fdac"},{"id":"investment","type":"snapshot","file":"./investment.json","status":"ready","generatedAt":"2026-12-16T01:27:27.180573+08:00","records":5886,"bytes":1285807,"sha256":"bee529540972faf54baf1cd66e52e1429122aa728d7d15540ad736a9614b3273"},{"id":"travel","type":"snapshot","file":"./travel.json","status":"ready","generatedAt":"2026-12-09T12:34:26+08:00","records":136,"bytes":109348,"sha256":"780f32459ec19f18a7b1113d24e3046b2b989271f8187a5222296c856ef9d316"},{"id":"icloud","type":"index","file":"./icloud.json","status":"ready","generatedAt":"2026-10-22T15:36:41.182410+00:00","records":15663,"bytes":3716211,"sha256":"2b1a24c61eb2b39bf8efd8b255ae8ec2ffa640c7d166f7f6cf660c408f3359d0"},{"id":"onedrive","type":"index","file":"./onedrive.json","status":"unavailable","generatedAt":"2026-10-22T15:36:41.182410+00:00","records":0,"bytes":284,"sha256":"cd100efad450afd3da9bc60019e94defd5285f42515a24d2063d36bc0a4bc028","reason":"源索引仍是云占位文件，15 秒内无法读取；尚未提取内容，待源文件在本机可读后重新生成。"},{"id":"outlook","type":"index","file":"./outlook.json","status":"ready","generatedAt":"2026-10-22T15:36:41.182410+00:00","records":808,"bytes":501732,"sha256":"8ed03f6940837072fe8da8cc260bdf759fb58d6e43a24255804c6fd13f1fb5fc"},{"id":"mail","type":"index","file":"./mail.json","status":"unavailable","generatedAt":"2026-10-22T15:36:41.182410+00:00","records":0,"bytes":277,"sha256":"92a809677b201040b3c6f982a47db353f3526c78672a2c98093e70596817e0bd","reason":"源索引仍是云占位文件，15 秒内无法读取；尚未提取内容，待源文件在本机可读后重新生成。"},{"id":"youtube","type":"index","file":"./youtube.json","status":"ready","generatedAt":"2026-10-22T15:36:41.182410+00:00","records":89,"bytes":15312,"sha256":"52bd32db0816897701b6151d62524f410754148f8cdc1e1368ec9fd6a7d12b9a"},{"id":"family","type":"digest","file":"./family.json","status":"ready","coverage":"partial","generatedAt":"2026-11-05T23:23:39.474545+08:00","sourceAsOf":"2026-11-04T00:49:28+08:00","records":6,"bytes":6956,"sha256":"62c35c5a002dc179b0967de52fb88af417ae04a94169f83ebd9c698b9725609e"},{"id":"health","type":"digest","file":"./health.json","status":"ready","coverage":"partial","generatedAt":"2026-12-17T23:19:41.904074+08:00","sourceAsOf":"2026-12-17T09:25:00+08:00","records":8,"bytes":6234,"sha256":"e04dbaac559dbb83f9ab97f5c8c1efb66ba7f95160f8ac2bc78cd3324692cd76"},{"id":"knowledge","type":"digest","file":"./knowledge.json","status":"ready","coverage":"partial","generatedAt":"2026-12-17T23:19:41.904074+08:00","sourceAsOf":"2026-12-07T09:40:54+08:00","records":11,"bytes":10173,"sha256":"43bc0a401011b02dde247e5457e7adae71dd78260b8ae36281b69e8c032b6e89"},{"id":"system","type":"digest","file":"./system.json","status":"ready","coverage":"partial","generatedAt":"2026-12-17T23:19:41.904074+08:00","sourceAsOf":"2026-12-17T23:15:33.226625+08:00","records":25,"bytes":17088,"sha256":"46f5b6eeeca32a2810e5bb821ed4825cf89150dd38175372a40ece99cd24b6dc"},{"id":"household-budget","type":"snapshot","file":"./household-budget.json","status":"ready","coverage":"partial","generatedAt":"2026-11-04T23:40:14+08:00","records":103,"bytes":28053,"sha256":"16f8590ac57e0e87a397207b7851e8014e38874930e861acfa3aee1f71613072"},{"id":"devices","file":"./devices.json","type":"collection","status":"ready","coverage":"partial","records":7,"generatedAt":"2026-11-05T01:31:30+08:00","sourceAsOf":"2026-11-05T00:55:50+08:00","bytes":5651,"sha256":"0bb96694b085af4f126ae3f4910c6ede271d8cf8d8953556a20c1f4c5d9176ce"},{"id":"projects","file":"./projects.json","type":"collection","status":"ready","coverage":"partial","records":7,"generatedAt":"2026-11-05T01:31:30+08:00","sourceAsOf":"2026-10-30","bytes":5785,"sha256":"0ffa749f49fa1430fb10b63f444e706a729b4c8a875c0e02649cc31648b11add"},{"id":"culture","file":"./culture.json","type":"collection","status":"ready","coverage":"partial","records":7,"generatedAt":"2026-11-05T01:31:30+08:00","sourceAsOf":"2026-11-04","bytes":5309,"sha256":"2189b3c90bc92d128da52b97d39aac28a9782c15a1ff5b4d5ef8f518255b2ba7"}]}
+{
+  "version": 1,
+  "publicationMode": "authorized-public-snapshots",
+  "preparedAt": "2026-12-19T23:13:06+08:00",
+  "datasets": [
+    {
+      "id": "finance",
+      "type": "snapshot",
+      "file": "./finance.json",
+      "status": "ready",
+      "generatedAt": "2026-12-09T10:54:11+08:00",
+      "records": 15221,
+      "bytes": 6628970,
+      "sha256": "7098f8e4bb78b669b814004e019955e57c88229fcba95940cb1a07c5b16b727c"
+    },
+    {
+      "id": "finance-unified",
+      "type": "ledger",
+      "file": "./finance-unified.json",
+      "status": "ready",
+      "generatedAt": "2026-12-09T10:54:11+08:00",
+      "records": 37255,
+      "bytes": 6264,
+      "sha256": "110a9b4560187e9bd656d4c7cfe8c7a0c06427e22f1b45076f77e5aaad01a459"
+    },
+    {
+      "id": "webank",
+      "type": "snapshot",
+      "file": "./webank.json",
+      "status": "ready",
+      "generatedAt": "2026-10-31T03:21:37+08:00",
+      "records": 1331,
+      "bytes": 577202,
+      "sha256": "fabb1c8c28916ada8277f260b9a9848b2cd4ba7047cbc49685f7402d9dd9fdac"
+    },
+    {
+      "id": "investment",
+      "type": "snapshot",
+      "file": "./investment.json",
+      "status": "ready",
+      "generatedAt": "2026-12-16T01:27:27.180573+08:00",
+      "records": 5886,
+      "bytes": 1285807,
+      "sha256": "bee529540972faf54baf1cd66e52e1429122aa728d7d15540ad736a9614b3273"
+    },
+    {
+      "id": "travel",
+      "type": "snapshot",
+      "file": "./travel.json",
+      "status": "ready",
+      "generatedAt": "2026-12-09T12:34:26+08:00",
+      "records": 136,
+      "bytes": 109348,
+      "sha256": "780f32459ec19f18a7b1113d24e3046b2b989271f8187a5222296c856ef9d316"
+    },
+    {
+      "id": "icloud",
+      "type": "index",
+      "file": "./icloud.json",
+      "status": "ready",
+      "generatedAt": "2026-10-22T15:36:41.182410+00:00",
+      "records": 15663,
+      "bytes": 3716211,
+      "sha256": "2b1a24c61eb2b39bf8efd8b255ae8ec2ffa640c7d166f7f6cf660c408f3359d0"
+    },
+    {
+      "id": "onedrive",
+      "type": "index",
+      "file": "./onedrive.json",
+      "status": "unavailable",
+      "generatedAt": "2026-10-22T15:36:41.182410+00:00",
+      "records": 0,
+      "bytes": 284,
+      "sha256": "cd100efad450afd3da9bc60019e94defd5285f42515a24d2063d36bc0a4bc028",
+      "reason": "源索引仍是云占位文件，15 秒内无法读取；尚未提取内容，待源文件在本机可读后重新生成。"
+    },
+    {
+      "id": "outlook",
+      "type": "index",
+      "file": "./outlook.json",
+      "status": "ready",
+      "generatedAt": "2026-10-22T15:36:41.182410+00:00",
+      "records": 808,
+      "bytes": 501732,
+      "sha256": "8ed03f6940837072fe8da8cc260bdf759fb58d6e43a24255804c6fd13f1fb5fc"
+    },
+    {
+      "id": "mail",
+      "type": "index",
+      "file": "./mail.json",
+      "status": "unavailable",
+      "generatedAt": "2026-10-22T15:36:41.182410+00:00",
+      "records": 0,
+      "bytes": 277,
+      "sha256": "92a809677b201040b3c6f982a47db353f3526c78672a2c98093e70596817e0bd",
+      "reason": "源索引仍是云占位文件，15 秒内无法读取；尚未提取内容，待源文件在本机可读后重新生成。"
+    },
+    {
+      "id": "youtube",
+      "type": "index",
+      "file": "./youtube.json",
+      "status": "ready",
+      "generatedAt": "2026-10-22T15:36:41.182410+00:00",
+      "records": 89,
+      "bytes": 15312,
+      "sha256": "52bd32db0816897701b6151d62524f410754148f8cdc1e1368ec9fd6a7d12b9a"
+    },
+    {
+      "id": "family",
+      "type": "digest",
+      "file": "./family.json",
+      "status": "ready",
+      "coverage": "partial",
+      "generatedAt": "2026-11-05T23:23:39.474545+08:00",
+      "sourceAsOf": "2026-11-04T00:49:28+08:00",
+      "records": 6,
+      "bytes": 6956,
+      "sha256": "62c35c5a002dc179b0967de52fb88af417ae04a94169f83ebd9c698b9725609e"
+    },
+    {
+      "id": "health",
+      "type": "digest",
+      "file": "./health.json",
+      "status": "ready",
+      "coverage": "partial",
+      "generatedAt": "2026-12-19T23:12:46.332783+08:00",
+      "sourceAsOf": "2026-12-19T09:31:00+08:00",
+      "records": 8,
+      "bytes": 6311,
+      "sha256": "dbcf945266cfb1d83f81fcad9f96296a2fdf97aaf45c769e1d48b512c39f39ef"
+    },
+    {
+      "id": "knowledge",
+      "type": "digest",
+      "file": "./knowledge.json",
+      "status": "ready",
+      "coverage": "partial",
+      "generatedAt": "2026-12-17T23:19:41.904074+08:00",
+      "sourceAsOf": "2026-12-07T09:40:54+08:00",
+      "records": 11,
+      "bytes": 10173,
+      "sha256": "43bc0a401011b02dde247e5457e7adae71dd78260b8ae36281b69e8c032b6e89"
+    },
+    {
+      "id": "system",
+      "type": "digest",
+      "file": "./system.json",
+      "status": "ready",
+      "coverage": "partial",
+      "generatedAt": "2026-12-19T23:12:46.332783+08:00",
+      "sourceAsOf": "2026-12-19T22:43:36.982847+08:00",
+      "records": 26,
+      "bytes": 17499,
+      "sha256": "590b45a0e59ea6a52a3d4172f3853900a9c7fc1679e4d4cfbb8b575a3f8e605e"
+    },
+    {
+      "id": "household-budget",
+      "type": "snapshot",
+      "file": "./household-budget.json",
+      "status": "ready",
+      "coverage": "partial",
+      "generatedAt": "2026-11-04T23:40:14+08:00",
+      "records": 103,
+      "bytes": 28053,
+      "sha256": "16f8590ac57e0e87a397207b7851e8014e38874930e861acfa3aee1f71613072"
+    },
+    {
+      "id": "devices",
+      "file": "./devices.json",
+      "type": "collection",
+      "status": "ready",
+      "coverage": "partial",
+      "records": 7,
+      "generatedAt": "2026-11-05T01:31:30+08:00",
+      "sourceAsOf": "2026-11-05T00:55:50+08:00",
+      "bytes": 5651,
+      "sha256": "0bb96694b085af4f126ae3f4910c6ede271d8cf8d8953556a20c1f4c5d9176ce"
+    },
+    {
+      "id": "projects",
+      "file": "./projects.json",
+      "type": "collection",
+      "status": "ready",
+      "coverage": "partial",
+      "records": 7,
+      "generatedAt": "2026-11-05T01:31:30+08:00",
+      "sourceAsOf": "2026-10-30",
+      "bytes": 5785,
+      "sha256": "0ffa749f49fa1430fb10b63f444e706a729b4c8a875c0e02649cc31648b11add"
+    },
+    {
+      "id": "culture",
+      "file": "./culture.json",
+      "type": "collection",
+      "status": "ready",
+      "coverage": "partial",
+      "records": 7,
+      "generatedAt": "2026-11-05T01:31:30+08:00",
+      "sourceAsOf": "2026-11-04",
+      "bytes": 5309,
+      "sha256": "2189b3c90bc92d128da52b97d39aac28a9782c15a1ff5b4d5ef8f518255b2ba7"
+    }
+  ]
+}
