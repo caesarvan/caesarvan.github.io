@@ -1,14 +1,6 @@
 {
-  "schemaVersion": 1,
-  "id": "knowledge",
-  "title": "知识与决策",
-  "summary": "12月18日知识增量正式写入并本地回读验收1张数字生活排查主题知识卡，12月21日完成例行增量观察回执（新增0条，正式写入0条）。聊天归档锚点仍保持12月7日09:40:54，5条待核事项与分页续读游标保留，OneDrive云端同步未验。",
-  "sourceAsOf": "2026-12-07T09:40:54+08:00",
-  "generatedAt": "2026-12-28T23:23:38.656541+08:00",
   "cadence": "每日23:15汇总",
-  "status": "partial",
   "coverage": {
-    "summary": "正式聊天归档锚点保持12月7日09:40；12月18日知识卡正式写入与12月21日观察回执各自保留独立来源水位，不以本次汇总时间替代业务截止。",
     "gaps": [
       "本批另有2条内容待补齐，局部归档不代表目标日完整。",
       "历史仍有274项正文缺口，不可读附件和其他分页缺口继续保留。",
@@ -18,94 +10,189 @@
       "12月10日本地知识地图和阅读索引读取超时，云端同步未验。",
       "Orca仅完成一页读取，下一页与1条候选结论、去重仍待核对；其他入口未取得合格交接，不等于没有历史知识。",
       "12月17日仍有7条事项待核、两段续读游标保留；关联补充已验收不代表所有入口或全部历史完整。",
-      "12月21日观察仅覆盖局部首页与收件箱可见项，5条待核事项及后续分页游标待续，云端同步未验。"
-    ]
+      "12月21日观察仅覆盖局部首页与收件箱可见项，5条待核事项及后续分页游标待续，云端同步未验。",
+      "12月29日新增1张工程验收知识卡并完成本地回读，5条待核事项与分页续读游标仍保留，云端同步未验。"
+    ],
+    "summary": "正式聊天归档锚点保持12月7日09:40；12月18日与12月29日知识卡正式写入及12月21日观察回执各自保留独立来源水位，不以本次汇总时间替代业务截止。"
   },
-  "sources": [
+  "generatedAt": "2026-12-29T23:21:03.994692+08:00",
+  "id": "knowledge",
+  "items": [
     {
-      "id": "knowledge-fastmodel",
-      "label": "虚拟平台学习讨论",
-      "asOf": "2026-11-03",
-      "kind": "discussion",
-      "readStatus": "read"
+      "date": "2026-11-04",
+      "id": "knowledge-hub-decision",
+      "sourceId": "decision-hub-expansion",
+      "status": "confirmed",
+      "summary": "已明确建设家庭协作、健康与训练、知识与决策、系统运行状态四类模块，并使用既有自动化每日向公开主页推送最新摘要。此处记录已确认方向，持续运行效果另行验收。",
+      "tags": [
+        "已确认决定",
+        "信息中枢"
+      ],
+      "title": "已确认的信息中枢建设决定"
     },
     {
-      "id": "knowledge-linux-boot",
-      "label": "Linux启动资料学习讨论",
-      "asOf": "2026-11-03",
-      "kind": "discussion",
-      "readStatus": "read"
+      "date": "2026-11-03",
+      "id": "knowledge-virtual-platform",
+      "sourceId": "knowledge-fastmodel",
+      "status": "confirmed",
+      "summary": "近期讨论涉及FastModel及虚拟平台的用途，并区分模型内功能观察与真实硬件验证。此处记录学习主题，未声称完成实验。",
+      "tags": [
+        "虚拟平台",
+        "验证边界"
+      ],
+      "title": "虚拟硬件模型与验证边界"
     },
     {
-      "id": "knowledge-config-review",
-      "label": "配置与执行对比讨论",
-      "asOf": "2026-11-03",
-      "kind": "discussion",
-      "readStatus": "partial"
+      "date": "2026-11-03",
+      "id": "knowledge-linux-boot-files",
+      "sourceId": "knowledge-linux-boot",
+      "status": "confirmed",
+      "summary": "近期已讨论内核镜像、设备树与根文件系统的分工，可继续整理为通用学习索引；未据此认定某个环境已经启动成功。",
+      "tags": [
+        "Linux",
+        "启动过程"
+      ],
+      "title": "Linux启动资料的职责分工"
     },
     {
-      "id": "knowledge-layered-method",
-      "label": "分层定位方法主题笔记",
-      "asOf": "2026-11-02",
-      "kind": "report",
-      "readStatus": "read"
+      "date": "2026-11-03",
+      "id": "knowledge-config-comparison",
+      "sourceId": "knowledge-config-review",
+      "status": "needs_verification",
+      "summary": "对比预期配置、实际输入、接口回读与业务验证的方法已讨论；原附件未在本轮重读，具体结论仍需原始证据复核。",
+      "tags": [
+        "配置核对",
+        "证据"
+      ],
+      "title": "脚本预期与实际执行交叉核对"
     },
     {
-      "id": "knowledge-archive",
-      "label": "聊天归档续接记录",
-      "asOf": "2026-12-07T09:40:54+08:00",
-      "kind": "report",
-      "readStatus": "read"
+      "date": "2026-11-02",
+      "id": "knowledge-layered-diagnosis",
+      "sourceId": "knowledge-layered-method",
+      "status": "confirmed",
+      "summary": "已有主题笔记整理沿调用边界对照输入输出、区分接口成功与实际状态的方法。案例保留用户报告属性，未在本轮重跑。",
+      "tags": [
+        "定位方法",
+        "复盘"
+      ],
+      "title": "分层定位与多层证据对照"
     },
     {
-      "id": "decision-hub-expansion",
-      "label": "信息中枢建设决定",
-      "asOf": "2026-11-04",
-      "kind": "discussion",
-      "readStatus": "read"
+      "date": "2026-12-07",
+      "id": "knowledge-archive-continuation",
+      "sourceId": "knowledge-archive",
+      "status": "in_progress",
+      "summary": "本批新增1条可读来源消息和2份本地文件，82条双链及编码哈希通过；补齐1处历史分页缺口，另2条内容及其他历史缺口待续。",
+      "tags": [
+        "归档",
+        "待补"
+      ],
+      "title": "聊天归档分批补缺"
     },
     {
-      "id": "knowledge-incremental-pilot-receipts-2026-12-09",
-      "label": "知识增量试点配置读回与隔离验收回执",
-      "asOf": "2026-12-09T02:02:07.127497+08:00",
-      "kind": "report",
-      "readStatus": "read"
+      "date": "2026-12-04",
+      "id": "knowledge-camera-layering",
+      "sourceId": "knowledge-archive",
+      "status": "confirmed",
+      "summary": "已整理连接、系统识别和应用权限等分层排查主题笔记；笔记完成不代表具体设备故障已解决。",
+      "tags": [
+        "主题笔记",
+        "排查方法"
+      ],
+      "title": "摄像头问题分层排查"
     },
     {
+      "date": "2026-12-04",
+      "id": "knowledge-phone-camera",
+      "sourceId": "knowledge-archive",
+      "status": "confirmed",
+      "summary": "已整理手机摄像头在电脑中使用的通用主题笔记；实际设备兼容与连接效果需另行验证。",
+      "tags": [
+        "主题笔记",
+        "设备协作"
+      ],
+      "title": "手机摄像头接入电脑"
+    },
+    {
+      "date": "2026-12-09",
+      "id": "knowledge-incremental-pilot-acceptance-item45-2026-12-09",
+      "sourceId": "knowledge-incremental-pilot-receipts-2026-12-09",
+      "status": "confirmed",
+      "summary": "既有每日 09:20 任务已接入知识增量流程，桌面调度器读回同一配置版本。隔离复测通过 19 项，含 11 项原有检查及 8 项新增检查。首次真实定时运行验收待取得回执。",
+      "tags": [
+        "知识增量",
+        "试点验收"
+      ],
+      "title": "知识增量试点通过配置读回和隔离验收"
+    },
+    {
+      "date": "2026-12-10",
       "id": "knowledge-incremental-observation-20261210",
-      "label": "知识增量实际触发与观察回执",
-      "asOf": "2026-12-10T11:15:04.043460+08:00",
-      "kind": "report",
-      "readStatus": "read"
+      "sourceId": "knowledge-incremental-observation-20261210",
+      "status": "completed",
+      "summary": "12月10日实际触发后，观察状态保存和读回已核验，正式知识新增0条；分页候选、知识地图及索引去重和正式归档仍待续。",
+      "tags": [
+        "增量流程",
+        "观察验收"
+      ],
+      "title": "首次实际触发的观察回执已保存"
     },
     {
+      "date": "2026-12-17",
       "id": "knowledge-linked-evidence-20261217",
-      "label": "知识卡关联补充本地验收回执",
-      "asOf": "2026-12-17T09:22:34.738394+08:00",
-      "kind": "report",
-      "readStatus": "read"
+      "sourceId": "knowledge-linked-evidence-20261217",
+      "status": "completed",
+      "summary": "已将12月15日既有实测的响应状态、完成信号和模型一致性证据追加到知识卡，并核验本地文件与双链；不是新增聊天归档或持续服务验收。",
+      "tags": [
+        "关联补充",
+        "证据验收"
+      ],
+      "title": "实测证据已关联到既有知识卡"
     },
     {
-      "id": "knowledge-card-20261218",
-      "label": "知识增量新卡写入与回读回执",
-      "asOf": "2026-12-18T09:21:53.368283+08:00",
-      "kind": "report",
-      "readStatus": "read"
+      "date": "2026-12-18",
+      "id": "knowledge-card-audio-input-20261218",
+      "sourceId": "knowledge-card-20261218",
+      "status": "completed",
+      "summary": "12月18日增量流程正式写入1张通用音频外设输入确认方法卡并完成状态回读；仅记录通用排查结论，云端同步未验。",
+      "tags": [
+        "知识卡",
+        "排查方法"
+      ],
+      "title": "音频外设输入排查方法已沉淀为知识卡"
     },
     {
+      "date": "2026-12-21",
       "id": "knowledge-incremental-observation-20261221",
-      "label": "知识增量例行观察与游标回执",
-      "asOf": "2026-12-21T09:25:29.863066+08:00",
-      "kind": "report",
-      "readStatus": "read"
+      "sourceId": "knowledge-incremental-observation-20261221",
+      "status": "completed",
+      "summary": "12月21日例行观察完成收件箱与单页头部核对，新候选与正式写入均为0；既有待核事项、分页游标与12月7日归档锚点保留。",
+      "tags": [
+        "增量流程",
+        "观察回执"
+      ],
+      "title": "12月21日增量例行观察无新增候选"
+    },
+    {
+      "date": "2026-12-29",
+      "id": "knowledge-card-retry-clear-20261229",
+      "sourceId": "knowledge-card-20261229",
+      "status": "completed",
+      "summary": "12月29日增量流程正式写入1张异常重试服务重启或停用后的清零验收方法卡，同步更新知识地图并完成本地状态回读；仅记录通用工程验收方法，云端同步未验。",
+      "tags": [
+        "知识卡",
+        "验收方法"
+      ],
+      "title": "异常重试服务清零验收方法已沉淀为知识卡"
     }
   ],
   "metrics": [
     {
       "label": "近期主题",
-      "value": 6,
+      "note": "仅计本页已读取的主题。",
       "unit": "类",
-      "note": "仅计本页已读取的主题。"
+      "value": 6
     },
     {
       "label": "归档状态",
@@ -113,191 +200,39 @@
     },
     {
       "label": "本批可读消息",
-      "value": 1,
+      "note": "12月7日正式归档批次的有限新增，不代表12月10日增量观察或全天。",
       "unit": "条",
-      "note": "12月7日正式归档批次的有限新增，不代表12月10日增量观察或全天。"
+      "value": 1
     },
     {
       "label": "新增本地文件",
-      "value": 2,
+      "note": "12月7日正式批次2份文件及82条双链检查通过；12月10日观察未推进正式归档，云同步未验。",
       "unit": "份",
-      "note": "12月7日正式批次2份文件及82条双链检查通过；12月10日观察未推进正式归档，云同步未验。"
+      "value": 2
     },
     {
       "label": "12月10日增量正式知识新增",
-      "value": 0,
+      "note": "12月10日实际触发的观察范围，未正式写入知识卡或日档；不是当天无聊天。",
       "unit": "条",
-      "note": "12月10日实际触发的观察范围，未正式写入知识卡或日档；不是当天无聊天。"
+      "value": 0
     },
     {
       "label": "本轮知识卡关联补充",
-      "value": 1,
+      "note": "12月17日为既有卡追加的关联补充；新知识卡0，聊天归档水位未推进。",
       "unit": "条",
-      "note": "12月17日为既有卡追加的关联补充；新知识卡0，聊天归档水位未推进。"
+      "value": 1
     },
     {
       "label": "12月18日新增知识卡",
-      "value": 1,
+      "note": "12月18日增量流程正式写入并完成本地回读；12月21日观察新增0条，云同步未验。",
       "unit": "张",
-      "note": "12月18日增量流程正式写入并完成本地回读；12月21日观察新增0条，云同步未验。"
-    }
-  ],
-  "items": [
-    {
-      "id": "knowledge-hub-decision",
-      "title": "已确认的信息中枢建设决定",
-      "summary": "已明确建设家庭协作、健康与训练、知识与决策、系统运行状态四类模块，并使用既有自动化每日向公开主页推送最新摘要。此处记录已确认方向，持续运行效果另行验收。",
-      "status": "confirmed",
-      "date": "2026-11-04",
-      "sourceId": "decision-hub-expansion",
-      "tags": [
-        "已确认决定",
-        "信息中枢"
-      ]
+      "value": 1
     },
     {
-      "id": "knowledge-virtual-platform",
-      "title": "虚拟硬件模型与验证边界",
-      "summary": "近期讨论涉及FastModel及虚拟平台的用途，并区分模型内功能观察与真实硬件验证。此处记录学习主题，未声称完成实验。",
-      "status": "confirmed",
-      "date": "2026-11-03",
-      "sourceId": "knowledge-fastmodel",
-      "tags": [
-        "虚拟平台",
-        "验证边界"
-      ]
-    },
-    {
-      "id": "knowledge-linux-boot-files",
-      "title": "Linux启动资料的职责分工",
-      "summary": "近期已讨论内核镜像、设备树与根文件系统的分工，可继续整理为通用学习索引；未据此认定某个环境已经启动成功。",
-      "status": "confirmed",
-      "date": "2026-11-03",
-      "sourceId": "knowledge-linux-boot",
-      "tags": [
-        "Linux",
-        "启动过程"
-      ]
-    },
-    {
-      "id": "knowledge-config-comparison",
-      "title": "脚本预期与实际执行交叉核对",
-      "summary": "对比预期配置、实际输入、接口回读与业务验证的方法已讨论；原附件未在本轮重读，具体结论仍需原始证据复核。",
-      "status": "needs_verification",
-      "date": "2026-11-03",
-      "sourceId": "knowledge-config-review",
-      "tags": [
-        "配置核对",
-        "证据"
-      ]
-    },
-    {
-      "id": "knowledge-layered-diagnosis",
-      "title": "分层定位与多层证据对照",
-      "summary": "已有主题笔记整理沿调用边界对照输入输出、区分接口成功与实际状态的方法。案例保留用户报告属性，未在本轮重跑。",
-      "status": "confirmed",
-      "date": "2026-11-02",
-      "sourceId": "knowledge-layered-method",
-      "tags": [
-        "定位方法",
-        "复盘"
-      ]
-    },
-    {
-      "id": "knowledge-archive-continuation",
-      "title": "聊天归档分批补缺",
-      "summary": "本批新增1条可读来源消息和2份本地文件，82条双链及编码哈希通过；补齐1处历史分页缺口，另2条内容及其他历史缺口待续。",
-      "status": "in_progress",
-      "date": "2026-12-07",
-      "sourceId": "knowledge-archive",
-      "tags": [
-        "归档",
-        "待补"
-      ]
-    },
-    {
-      "id": "knowledge-camera-layering",
-      "title": "摄像头问题分层排查",
-      "summary": "已整理连接、系统识别和应用权限等分层排查主题笔记；笔记完成不代表具体设备故障已解决。",
-      "status": "confirmed",
-      "date": "2026-12-04",
-      "sourceId": "knowledge-archive",
-      "tags": [
-        "主题笔记",
-        "排查方法"
-      ]
-    },
-    {
-      "id": "knowledge-phone-camera",
-      "title": "手机摄像头接入电脑",
-      "summary": "已整理手机摄像头在电脑中使用的通用主题笔记；实际设备兼容与连接效果需另行验证。",
-      "status": "confirmed",
-      "date": "2026-12-04",
-      "sourceId": "knowledge-archive",
-      "tags": [
-        "主题笔记",
-        "设备协作"
-      ]
-    },
-    {
-      "id": "knowledge-incremental-pilot-acceptance-item45-2026-12-09",
-      "title": "知识增量试点通过配置读回和隔离验收",
-      "summary": "既有每日 09:20 任务已接入知识增量流程，桌面调度器读回同一配置版本。隔离复测通过 19 项，含 11 项原有检查及 8 项新增检查。首次真实定时运行验收待取得回执。",
-      "status": "confirmed",
-      "date": "2026-12-09",
-      "sourceId": "knowledge-incremental-pilot-receipts-2026-12-09",
-      "tags": [
-        "知识增量",
-        "试点验收"
-      ]
-    },
-    {
-      "id": "knowledge-incremental-observation-20261210",
-      "title": "首次实际触发的观察回执已保存",
-      "summary": "12月10日实际触发后，观察状态保存和读回已核验，正式知识新增0条；分页候选、知识地图及索引去重和正式归档仍待续。",
-      "status": "completed",
-      "date": "2026-12-10",
-      "sourceId": "knowledge-incremental-observation-20261210",
-      "tags": [
-        "增量流程",
-        "观察验收"
-      ]
-    },
-    {
-      "id": "knowledge-linked-evidence-20261217",
-      "title": "实测证据已关联到既有知识卡",
-      "summary": "已将12月15日既有实测的响应状态、完成信号和模型一致性证据追加到知识卡，并核验本地文件与双链；不是新增聊天归档或持续服务验收。",
-      "status": "completed",
-      "date": "2026-12-17",
-      "sourceId": "knowledge-linked-evidence-20261217",
-      "tags": [
-        "关联补充",
-        "证据验收"
-      ]
-    },
-    {
-      "id": "knowledge-card-audio-input-20261218",
-      "title": "音频外设输入排查方法已沉淀为知识卡",
-      "summary": "12月18日增量流程正式写入1张通用音频外设输入确认方法卡并完成状态回读；仅记录通用排查结论，云端同步未验。",
-      "status": "completed",
-      "date": "2026-12-18",
-      "sourceId": "knowledge-card-20261218",
-      "tags": [
-        "知识卡",
-        "排查方法"
-      ]
-    },
-    {
-      "id": "knowledge-incremental-observation-20261221",
-      "title": "12月21日增量例行观察无新增候选",
-      "summary": "12月21日例行观察完成收件箱与单页头部核对，新候选与正式写入均为0；既有待核事项、分页游标与12月7日归档锚点保留。",
-      "status": "completed",
-      "date": "2026-12-21",
-      "sourceId": "knowledge-incremental-observation-20261221",
-      "tags": [
-        "增量流程",
-        "观察回执"
-      ]
+      "label": "12月29日新增知识卡",
+      "note": "12月29日增量流程正式写入并完成知识地图与本地回读，聊天归档锚点仍为12月7日，云同步未验。",
+      "unit": "张",
+      "value": 1
     }
   ],
   "nextActions": [
@@ -305,5 +240,96 @@
     "将可复用方法整理为主题索引，并保留原始来源。",
     "实验结论另附复现条件、日志与验证回执后再标记完成。"
   ],
-  "publicScope": "仅公开通用学习主题、方法摘要与归档覆盖状态；不含聊天全文、工作附件、内部配置、设备标识、原始案例细节或私有链接。"
+  "publicScope": "仅公开通用学习主题、方法摘要与归档覆盖状态；不含聊天全文、工作附件、内部配置、设备标识、原始案例细节或私有链接。",
+  "schemaVersion": 1,
+  "sourceAsOf": "2026-12-07T09:40:54+08:00",
+  "sources": [
+    {
+      "asOf": "2026-11-03",
+      "id": "knowledge-fastmodel",
+      "kind": "discussion",
+      "label": "虚拟平台学习讨论",
+      "readStatus": "read"
+    },
+    {
+      "asOf": "2026-11-03",
+      "id": "knowledge-linux-boot",
+      "kind": "discussion",
+      "label": "Linux启动资料学习讨论",
+      "readStatus": "read"
+    },
+    {
+      "asOf": "2026-11-03",
+      "id": "knowledge-config-review",
+      "kind": "discussion",
+      "label": "配置与执行对比讨论",
+      "readStatus": "partial"
+    },
+    {
+      "asOf": "2026-11-02",
+      "id": "knowledge-layered-method",
+      "kind": "report",
+      "label": "分层定位方法主题笔记",
+      "readStatus": "read"
+    },
+    {
+      "asOf": "2026-12-07T09:40:54+08:00",
+      "id": "knowledge-archive",
+      "kind": "report",
+      "label": "聊天归档续接记录",
+      "readStatus": "read"
+    },
+    {
+      "asOf": "2026-11-04",
+      "id": "decision-hub-expansion",
+      "kind": "discussion",
+      "label": "信息中枢建设决定",
+      "readStatus": "read"
+    },
+    {
+      "asOf": "2026-12-09T02:02:07.127497+08:00",
+      "id": "knowledge-incremental-pilot-receipts-2026-12-09",
+      "kind": "report",
+      "label": "知识增量试点配置读回与隔离验收回执",
+      "readStatus": "read"
+    },
+    {
+      "asOf": "2026-12-10T11:15:04.043460+08:00",
+      "id": "knowledge-incremental-observation-20261210",
+      "kind": "report",
+      "label": "知识增量实际触发与观察回执",
+      "readStatus": "read"
+    },
+    {
+      "asOf": "2026-12-17T09:22:34.738394+08:00",
+      "id": "knowledge-linked-evidence-20261217",
+      "kind": "report",
+      "label": "知识卡关联补充本地验收回执",
+      "readStatus": "read"
+    },
+    {
+      "asOf": "2026-12-18T09:21:53.368283+08:00",
+      "id": "knowledge-card-20261218",
+      "kind": "report",
+      "label": "知识增量新卡写入与回读回执",
+      "readStatus": "read"
+    },
+    {
+      "asOf": "2026-12-21T09:25:29.863066+08:00",
+      "id": "knowledge-incremental-observation-20261221",
+      "kind": "report",
+      "label": "知识增量例行观察与游标回执",
+      "readStatus": "read"
+    },
+    {
+      "asOf": "2026-12-29T09:27:14.957469+08:00",
+      "id": "knowledge-card-20261229",
+      "kind": "report",
+      "label": "12月29日知识增量新卡写入与回读回执",
+      "readStatus": "read"
+    }
+  ],
+  "status": "partial",
+  "summary": "12月29日知识增量正式写入并本地回读验收1张异常重试服务清零验收方法知识卡（知识地图同步更新）；此前12月18日写入1张数字生活排查知识卡、12月21日观察新增0条。聊天归档锚点保持12月7日09:40:54，5条待核事项与分页续读游标保留，OneDrive云端同步未验。",
+  "title": "知识与决策"
 }
